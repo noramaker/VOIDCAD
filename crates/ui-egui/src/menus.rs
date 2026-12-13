@@ -366,6 +366,7 @@ fn run_language_command(app: &mut CadApp, id: &str, params: &Value) -> Option<Re
     let shown = app.language();
     if shown != preference.resolve(&app.system_languages) {
         app.set_status(match preference.resolve(&app.system_languages) {
+            "ja" => "No Japanese font found. Install Yu Gothic, Meiryo or Noto Sans CJK to display Japanese.",
             "ko" => {
                 "No font covers the Korean interface, so it stays in English. Install a Hangul font (Malgun Gothic or Nanum Gothic), or build with a Hang/Kore craft-fonts face."
             }

@@ -1,0 +1,2666 @@
+# CADCraft Japanese UI — original translations from English.
+# SPDX-License-Identifier: MIT OR Apache-2.0
+# context<TAB>English source<TAB>Japanese
+	  Cancel  	  キャンセル  
+	  OK  	  OK  
+	 or [	 または[
+	% of all commits	全コミットに占める割合(%)
+	(1, 2, 4, 8, 16, 32, 64, 128, or 256)	(1、2、4、8、16、32、64、128、256)
+	(select)	（選択）
+	* Wildcard Match	*ワイルドカード一致
+	*VARIES*	*各種*
+	+  |  Top  |  2D Wireframe	+ | 上面 | 2Dワイヤフレーム
+	+Bin	+Bin
+	+LOC	+LOC
+	1 Viewport	1ビューポート
+	2 Points	2点
+	2 Viewports	2ビューポート
+	2D Solid	2Dソリッド
+	2D Wireframe	2Dワイヤフレーム
+	3 Point	3点
+	3 Points	3点
+	3 Viewports	3ビューポート
+	3D Face	3D面
+	3D Mouse	3Dマウス
+	3D Mouse Navigation	3Dマウス操作
+	3D Mouse...	3Dマウス...
+	3D Operations	3D操作
+	3D Polyline	3Dポリライン
+	3D Views	3Dビュー
+	3D mouse busy, possibly 3DxWare or missing device permissions	3Dマウスは使用中です。3DxWareまたはアクセス権を確認してください
+	3D mouse connected	3Dマウス接続済み
+	3D mouse disconnected	3Dマウス切断
+	3D mouse input could not be started	3Dマウス入力を開始できませんでした
+	3D mouse input is unavailable on this platform	この環境では3Dマウスを使用できません
+	4 Viewports	4ビューポート
+	< Less than	<未満
+	<> Not Equal	<>等しくない
+	<Offset>	<オフセット>
+	<style overrides>	<スタイル優先設定>
+	= Equals	=等しい
+	> Greater than	>より大きい
+	>> Expression	>>式
+	A built-in table: editing it keeps an edited copy in the drawing.	組み込みの表です。編集したコピーは図面に保存されます。
+	A dimension style with this name already exists.	同名の寸法スタイルが既にあります。
+	A drawing opened from a file keeps that file's format.	既存図面は元のファイル形式で保存します。
+	A file path is required.	ファイルパスを指定してください。
+	A recovery copy of the open drawing with unsaved changes was autosaved.	未保存の変更を含む図面の復旧用コピーを自動保存しました。
+	A segment is too small for the tile capture precision.	タイルの取得精度に対して短すぎる線分があります。
+	A shortcut you give wins over CADCraft's own. Changes apply at once and are kept for next time.	設定したショートカットがCADCraft標準より優先され、すぐに反映・保存されます。
+	A variable name starts with a letter and has only letters, digits and _	変数名は英字で始め、英数字と下線のみ使用できます
+	ACIS File...	ACISファイル...
+	AI apps reach the open CADCraft window once ArtCraft Launcher › Settings › AI agents is available on this computer. Until then they work with CADCraft without a window.	このPCでArtCraft Launcherの「Settings」→「AI agents」が利用可能になるとAIアプリがCADCraftのウィンドウに接続できます。それまでは画面なしで連携します。
+	AI apps work with the desktop app; the web version has no connection for them.	AIアプリとの連携はデスクトップ版のみ対応しています。
+	ATTEDIT: another command is still active.	ATTEDIT：別のコマンドが実行中です。
+	ATTSYNC block {value}?	ブロック「{value}」の属性を同期しますか？
+	About	バージョン情報
+	About CADCraft	CADCraftについて
+	Above	上
+	Above text	文字の上
+	Absolute	絶対
+	Accessibility	アクセシビリティ
+	Add	追加
+	Add Current Scale	現在の尺度を追加
+	Add Leader	引出線を追加
+	Add Vertex	頂点追加
+	Add a drawing file as a block library	図面ファイルをブロックライブラリに追加
+	Add a folder of drawings or a drawing file to use its blocks.	図面フォルダまたは図面ファイルを追加してブロックを利用できます。
+	Add line family	線群を追加
+	Add to Working Set	作業セットに追加
+	Add/Delete Scales...	尺度の追加/削除...
+	Add: Pick points	追加：点を指定
+	Add: Select objects	追加：オブジェクトを選択
+	Additional Tools	追加ツール
+	Additional angles	追加角度
+	Add…	追加…
+	Adjust Distance	距離を調整
+	Alias	エイリアス
+	Alias file: {file}	別名ファイル：{file}
+	Alias files (PGP)	別名ファイル(PGP)
+	Aliases are saved in your CADCraft profile and survive restarts.	別名はCADCraftプロファイルに保存され、再起動後も維持されます。
+	Align	位置合わせ
+	Align Multileaders	マルチ引出線を整列
+	Align Text	文字位置合わせ
+	Align block with object?	ブロックをオブジェクトに合わせますか？
+	Aligned	平行寸法
+	All	すべて
+	All Annotation Objects	すべての注釈
+	All Scales	すべての尺度
+	All Used Layers	使用中の全画層
+	All files	すべてのファイル
+	All properties of {style}	{style}の全プロパティ
+	All styles	全スタイル
+	Alt enabled	換算単位を使用
+	Alt format	換算形式
+	Alt precision	換算精度
+	Alt prefix	換算接頭辞
+	Alt prefix and suffix	換算接頭辞と接尾辞
+	Alt round	換算丸め
+	Alt scale factor	換算係数
+	Alt suffix	換算接尾辞
+	Alt zero suppression	換算値のゼロ省略
+	Alternate Units	換算単位
+	An array that would create more objects than this is refused.	この数を超える配列複写は実行できません。
+	Analyze Shapes	形状を分析
+	Analyze Usage	使用状況を分析
+	Angle	角度
+	Angle between	項目間角度
+	Angle format	角度形式
+	Angle precision	角度精度
+	Angle tolerance (degrees)	角度許容差（度）
+	Angstroms	オングストローム
+	Angular	角度寸法
+	Angular zero suppression	角度のゼロ省略
+	Animation Effects	アニメーション効果
+	Animation effects	アニメーション効果
+	Annotation	注釈
+	Annotation Visibility	注釈の表示
+	Annotation scale	注釈尺度
+	Annotative	異尺度対応
+	Annotative Object Scale	異尺度対応オブジェクト尺度
+	Annotative Update	異尺度対応を更新
+	Another program or person saved this file after you opened it. Overwrite replaces their changes with this drawing.	開いた後にほかのユーザーまたはアプリが保存しました。上書きするとその変更は失われます。
+	Apparent Intersection	仮想交点
+	Append to current selection set	現在の選択セットに追加
+	Apply	適用
+	Apply changes to existing references	既存の参照に変更を適用
+	Apply to Layout	レイアウトに適用
+	Apply to:	適用先：
+	Apply true color	トゥルーカラーを適用
+	Arc	円弧
+	Arc Length	弧長
+	Arc length symbol	弧長記号
+	Architectural	建築図面
+	Architectural stacked	建築用スタック
+	Architectural tick	建築用斜線
+	Are you sure?	よろしいですか？
+	Area	面積
+	Arrange Panel	パネル配置
+	Array	配列複写
+	Arrow 1	矢印1
+	Arrow 2	矢印2
+	Arrow size	矢印サイズ
+	Arrowheads	矢印
+	Arrows	矢印
+	Associate	関連付け
+	Associate the hatch with the new boundary?	ハッチングを新しい境界に関連付けますか？
+	Associative	自動調整
+	Associative dimension priority	自動調整寸法を優先
+	Astronomical Units	天文単位
+	At Ext Line 1	補助線1側
+	At Ext Line 2	補助線2側
+	At least	最小
+	Attach	アタッチ
+	Attach DWG...	DWGをアタッチ...
+	Attach...	アタッチ...
+	Attribute	属性
+	Attribute Definition	属性定義
+	Attribute Display	属性表示
+	Attribute Editor	属性エディタ
+	Attribute {value}: enter property to change	属性「{value}」の変更するプロパティを入力
+	Attributes	属性
+	Audit	監査
+	Auto (system language)	自動（システム言語）
+	Auto Constrain	自動拘束
+	AutoConstrain	自動拘束
+	AutoLISP (LSP)	AutoLISP (LSP)
+	Automatic save every	自動保存間隔
+	Automatic save file location	自動保存ファイルの場所
+	Autosave failed	自動保存に失敗
+	Axis, End	軸、端点
+	B	B
+	Back	背面
+	Back to CADCraft's shortcut	CADCraft標準のショートカットに戻す
+	Backup copies are off, so the current file will be replaced.	バックアップが無効のため現在のファイルは上書きされます。
+	Backup copy	バックアップ
+	Backwards	左右反転
+	Base	基点
+	Base point	基点
+	Baseline	並列寸法
+	Baseline spacing	並列寸法間隔
+	Batch Publish	一括パブリッシュ
+	Batch Publish...	一括パブリッシュ...
+	Before text	文字の前
+	Below	下
+	Best fit	最適
+	Binary assets added	追加バイナリ数
+	Binary assets removed	削除バイナリ数
+	Bind	バインド
+	Bind...	バインド...
+	Black	黒
+	Blend	ブレンド
+	Block	ブロック
+	Block "{value}" already exists. Redefine it?	ブロック「{value}」は定義済みです。再定義しますか？
+	Block Attribute Manager	ブロック属性管理
+	Block Attribute Manager...	ブロック属性管理...
+	Block Description...	ブロックの説明...
+	Block Editor	ブロックエディタ
+	Block Libraries	ブロックライブラリ
+	Block Library	ブロックライブラリ
+	Block Name	ブロック名
+	Block Reference	ブロック参照
+	Block name:	ブロック名：
+	Block to create or edit	作成または編集するブロック
+	Block {value}: enter an option	ブロック「{value}」のオプションを入力
+	Block...	ブロック...
+	Block:	ブロック：
+	Blocks	ブロック
+	Blocks Palette	ブロックパレット
+	Blue	青
+	Bold	太字
+	Boolean	ブール演算
+	Both	両方
+	Bottom	底面
+	Bottom center	下中央
+	Bottom left	左下
+	Bottom right	右下
+	Boundaries	境界
+	Boundaries picked: {n}	選択した境界：{n}
+	Boundary	境界
+	Boundary...	境界...
+	Box	直方体
+	Box blank	白四角
+	Box filled	黒四角
+	Break	部分削除
+	Break At Point	点で部分削除
+	Break-line Symbol	破断線記号
+	Breakline extension distance	破断線の延長長さ
+	Breakline symbol size	破断線記号のサイズ
+	Bring Above Objects	指定オブジェクトの前面へ
+	Bring Annotations to Front	注釈を最前面へ
+	Bring every reference in line with these definitions	すべての参照をこの定義に合わせる
+	Bring to Front	最前面へ移動
+	Bring to front	最前面へ移動
+	Brown	茶
+	Bulleted list	箇条書き
+	ByBlock	ByBlock
+	ByColor	ByColor
+	ByLayer	ByLayer
+	CADCraft	CADCraft
+	CADCraft Help	CADCraftヘルプ
+	CADCraft could not write a recovery copy, so recent changes would be lost if the app stopped now.	復旧用コピーを書き込めませんでした。今終了すると直近の変更が失われます。
+	CADCraft did not close normally. These drawings were autosaved:	CADCraftが正常に終了しませんでした。以下の図面が自動保存されています。
+	CADCraft has to close	CADCraftを終了します
+	CADCraft is up to date.	CADCraftは最新です。
+	CADCraft keeps these preferences, object snap modes and drafting toggles for your user account and restores them when it starts.	環境設定、オブジェクトスナップ、作図補助の状態はユーザーごとに保存され、起動時に復元されます。
+	Calculate rectangle dimensions based on	長方形の寸法の算出基準を指定
+	Calibrate	調整
+	Calibrate 3D Mouse	3Dマウスを調整
+	Camera	カメラ
+	Can't open the plot styles folder: {why}	印刷スタイルフォルダを開けません：{why}
+	Cancel	キャンセル
+	Cancel operation	操作をキャンセル
+	Capture hatch tile	ハッチングタイルを取得
+	Capture square tile from drawing	図面から正方形タイルを取得
+	Cartesian (x, y)	直交座標(x,y)
+	Center	中心
+	Center Line	中心線
+	Center Mark	中心マーク
+	Center X	中心X
+	Center Y	中心Y
+	Center Z	中心Z
+	Center mark size	中心マークサイズ
+	Center the plot	用紙中央に印刷
+	Center, Diameter	中心、直径
+	Center, Radius	中心、半径
+	Center, Start, Angle	中心、始点、角度
+	Center, Start, End	中心、始点、終点
+	Center, Start, Length	中心、始点、長さ
+	Centered	中央揃え
+	Centimeters	センチメートル
+	Chamfer	面取り
+	Change	変更
+	Change Properties	プロパティ変更
+	Change Space	空間変更
+	Change to Current Layer	現在の画層に変更
+	Changed: {n}	変更：{n}
+	Changes apply at once and are kept for next time.	変更はすぐに反映され、次回も維持されます。
+	Check for Updates…	更新を確認…
+	Check for updates when CADCraft starts	CADCraft起動時に更新を確認
+	Check the pattern name, spacing and dash values.	パターン名、間隔、破線の値を確認してください。
+	Choose mode for selected object conversion	選択したオブジェクトの変換モードを選択
+	Choose one of the options.	オプションを1つ選択してください。
+	Choose the command the alias starts.	別名で実行するコマンドを選択してください。
+	Circle	円
+	Circumference	円周
+	Clear	クリア
+	Clear Command History	コマンド履歴をクリア
+	Clear History	履歴をクリア
+	Clear Menu	メニューをクリア
+	Clear Recent Files	最近使ったファイルをクリア
+	Clear selection	選択解除
+	Click a block, then pick its insertion point.	ブロックをクリックし、挿入位置を指定してください。
+	Click the ruler to add a tab stop, right-click to remove one	ルーラーをクリックしてタブ位置を追加、右クリックで削除
+	Click to set new origin	クリックして新しい原点を設定
+	Clip	クリップ
+	Clip Viewport	ビューポートをクリップ
+	Clip Xref	外部参照をクリップ
+	Clipboard	クリップボード
+	Close	閉じる
+	Close All	すべて閉じる
+	Close All Other Drawings	ほかの図面をすべて閉じる
+	Close Array Editing	配列編集を終了
+	Close Block Editor	ブロックエディタを閉じる
+	Close CADCraft	CADCraftを終了
+	Close Comparison	比較を終了
+	Close panel	パネルを閉じる
+	Close {panel}	{panel}を閉じる
+	Closed	閉じる
+	Closed blank	白抜き矢印
+	Closed filled	黒塗り矢印
+	Coincident	一致
+	Collapse Palettes	パレットを折りたたむ
+	Collapse Tool Sets	ツールセットを折りたたむ
+	Collect	収集
+	Collect Multileaders	マルチ引出線をまとめる
+	Collinear	同一直線上
+	Color	色
+	Color 1	色1
+	Color 2	色2
+	Color 8	色8
+	Color 9	色9
+	Color Index	色番号
+	Color Selector	色選択
+	Color-dependent	色従属
+	Color-dependent (.ctb): a style for each color	色従属(.ctb)：色ごとにスタイルを指定
+	Color...	色...
+	Column spacing	列間隔
+	Columns	列
+	Combine collinear objects that meet end to end	端点が接する同一直線上の図形を結合
+	Combine collinear objects that partially overlap	一部が重なる同一直線上の図形を結合
+	Combine identical rows?	同一行を結合しますか？
+	Combine layer property changes into one undo step?	画層プロパティの変更をまとめて元に戻しますか？
+	Combine text into a single MTEXT?	文字を1つのMTEXTにまとめますか？
+	Combine zooms and pans into one undo step?	ズームと画面移動をまとめて元に戻しますか？
+	Combined arc segments form a circle.  Convert to circle?	結合した円弧が円になります。円に変換しますか？
+	Comma	カンマ
+	Command	コマンド
+	Command Aliases	コマンドエイリアス
+	Command History	コマンド履歴
+	Command Line	コマンドライン
+	Command Line History Lines	コマンド履歴行数
+	Command Mode	コマンドモード
+	Command Reference	コマンドリファレンス
+	Command line history	コマンド履歴
+	Commits	コミット
+	Company	会社
+	Compare	比較
+	Compare Dimension Styles	寸法スタイルを比較
+	Compare Drawings...	図面比較...
+	Compare...	比較...
+	Computer-aided design and drafting: an open-source, clean-room CAD application written in pure Rust.	Rustのみで独自に開発された、設計・製図用のオープンソースCADです。
+	Concentric	同心
+	Conceptual	コンセプト
+	Cone	円錐
+	Constant	定数
+	Constant?	固定値
+	Constrained Orbit	拘束オービット
+	Constraint Bars	拘束バー
+	Constraint Settings	拘束設定
+	Constraint bar transparency (%)	拘束バーの透過性(%)
+	Constraint types AUTOCONSTRAIN applies	AUTOCONSTRAINで適用する拘束の種類
+	Construction Geometry	補助図形
+	Construction Line	構築線
+	Contents	内容
+	Continue	直列寸法
+	Continuous	実線
+	Contributors	貢献者
+	Control Vertices	制御点
+	Convert	変換
+	Convert Lines and Arcs to polylines	線分と円弧をポリラインに変換
+	Convert Text to Mtext	文字をマルチテキストに変換
+	Convert to Arc	円弧に変換
+	Convert to Line	線分に変換
+	Converting the DWG	DWGを変換中
+	Coordinate	座標
+	Coordinate system	座標系
+	Coordinates	座標
+	Copy	複写
+	Copy Full File Path	ファイルのフルパスをコピー
+	Copy History	履歴を複写
+	Copy Layout	レイアウト複写
+	Copy Nested Objects	ネストしたオブジェクトを複写
+	Copy Selection	選択範囲をコピー
+	Copy as JSON	JSONでコピー
+	Copy with Base Point	基点を指定してコピー
+	Could not check for updates.	更新を確認できませんでした。
+	Count	数
+	Count List	集計一覧
+	Count Table	集計表
+	Create	作成
+	Create Block	ブロック作成
+	Create New Dimension Style	寸法スタイルを新規作成
+	Create a custom hatch pattern	カスタムハッチングパターンを作成
+	Create a plot style table and use it here	印刷スタイル表を作成してここで使用
+	Create annotative dimension style	異尺度対応の寸法スタイルを作成
+	Create associative array	自動調整配列複写を作成
+	Create backup copy with each save	保存時に毎回バックアップを作成
+	Create separate hatches	ハッチングを個別に作成
+	Creates a user parameter	ユーザーパラメータを作成
+	Crosshair size	十字カーソルサイズ
+	Crossing selection color:	交差選択の色：
+	Ctrl+Enter to apply	Ctrl+Enterで適用
+	Ctrl+Enter to finish	Ctrl+Enterで終了
+	Current	現在
+	Current Drawing	現在の図面
+	Current Scale Only	現在の尺度のみ
+	Current UCS	現在のUCS
+	Current dimension style: {style}	現在の寸法スタイル：{style}
+	Current layer	現在の画層
+	Current selection	現在の選択
+	Current:	現在：
+	Current: {color}	現在：{color}
+	Curved	曲線
+	Custom	カスタム
+	Customize	カスタマイズ
+	Cut	切り取り
+	Cut with Base Point	基点を指定して切り取り
+	Cyan	シアン
+	Cylinder	円柱
+	DView	ダイナミックビュー
+	DWG	DWG
+	DWG Compare...	DWG比較...
+	DWG Reference...	DWG参照...
+	DXF	DXF
+	DXF 2007 and later keep them. Use Save As to keep them in the drawing.	保持するには「名前を付けて保存」でDXF 2007以降を選択してください。
+	DXF 2010 and earlier keep them. Use Save As to keep them in the drawing.	保持するには「名前を付けて保存」でDXF 2010以前を選択してください。
+	DXF 2013 and later keep them. Use Save As to keep them in the drawing.	保持するには「名前を付けて保存」でDXF 2013以降を選択してください。
+	DXF keeps them. Use Save As to keep them in the drawing.	保持するには「名前を付けて保存」でDXFを選択してください。
+	Dark	ダーク
+	Dash	破線
+	Dashdot	一点鎖線
+	Dashed	破線
+	Dashes	破線
+	Data Extraction...	データ書き出し...
+	Data Link...	データリンク...
+	Datum triangle	データム三角記号
+	Datum triangle filled	データム三角記号（塗り潰し）
+	Decameters	デカメートル
+	Decimal	十進数
+	Decimal Degrees	十進表記（度）
+	Decimal degrees	十進表記（度）
+	Decimal separator	小数点記号
+	Decimeters	デシメートル
+	Default	既定
+	Default Mode	既定モード
+	Default Save Format	既定の保存形式
+	Default Save Version	既定の保存バージョン
+	Default save version	既定の保存バージョン
+	Default template	既定のテンプレート
+	Default to boundary extents	境界範囲を既定にする
+	Define Attributes	属性定義
+	Define Attributes...	属性定義...
+	Define each corner of the selection window with a separate click.	選択窓の各コーナーを個別にクリックして指定します。
+	Defined width	定義幅
+	Deg/Min/Sec	度/分/秒
+	Degree	次数
+	Degrees Minutes Seconds	度分秒
+	Degrees of Freedom	自由度
+	Degrees of freedom: {n}	自由度：{n}
+	Delete	削除
+	Delete Column	列を削除
+	Delete Constraints	拘束を削除
+	Delete Current Scale	現在の尺度を削除
+	Delete Dimension Style	寸法スタイル削除
+	Delete Duplicate Objects	重複オブジェクトを削除
+	Delete Layer	画層削除
+	Delete Layer State	画層状態を削除
+	Delete Layout	レイアウト削除
+	Delete Row	行を削除
+	Delete Text Style	文字スタイル削除
+	Delete old boundary(s)?	元の境界を削除しますか？
+	Delete the saved configuration	保存済みの設定を削除
+	Delete {name}?	{name}を削除しますか？
+	Delete...	削除...
+	Delta X	X増分
+	Delta Y	Y増分
+	Describe Properties	プロパティ情報
+	Description	説明
+	Deselect All	選択解除
+	Destination	書き出し先
+	Detach	アタッチ解除
+	Details	詳細
+	Diagonal stacking	斜線スタック
+	Diameter	直径
+	Dim line color	寸法線色
+	Dim line ext	寸法線延長長さ
+	Dim line forced	寸法線を強制表示
+	Dim line linetype	寸法線の線種
+	Dim line lineweight	寸法線の太さ
+	Dim prefix	寸法接頭辞
+	Dim roundoff	寸法丸め
+	Dim scale linear	長さ寸法尺度
+	Dim scale overall	寸法全体の尺度
+	Dim style	寸法スタイル
+	Dim suffix	寸法接尾辞
+	Dim units	寸法単位
+	Dimension	寸法
+	Dimension Break	寸法マスク
+	Dimension Edit	寸法編集
+	Dimension Objects Only	寸法のみ
+	Dimension Space	寸法間隔
+	Dimension Style	寸法スタイル
+	Dimension Style Manager	寸法スタイル管理
+	Dimension Style Override	寸法スタイル優先設定
+	Dimension Style Overrides	寸法スタイル優先設定
+	Dimension Style...	寸法スタイル...
+	Dimension Text Edit	寸法値編集
+	Dimension style	寸法スタイル
+	Dimensional	寸法拘束
+	Dimensional Constraint	寸法拘束
+	Dimensional Constraint Parameters	寸法拘束パラメータ
+	Dimensional Constraints	寸法拘束
+	Dimensions	寸法
+	Disassociate Dimensions	寸法の関連付けを解除
+	Discard	破棄
+	Discard Changes	変更を破棄
+	Dismiss	閉じる
+	Display	表示
+	Display name	表示名
+	Display plot styles	印刷スタイルを表示
+	Displayed layers	表示画層
+	Distance	距離
+	Distance from the printable area's lower-left corner; values range from −100000 to 100000 mm	印刷可能領域の左下からの距離（−100000～100000 mm）
+	Distance tolerance	距離許容差
+	Divide	ディバイダ書き込み
+	Do not plot (click: plot)	印刷しない（クリックで印刷）
+	Don't Save	保存しない
+	Donut	ドーナツ
+	Dot	点
+	Dot blank	白丸
+	Dot small	点（小）
+	Dotted	点線
+	Double hatch area?	クロスハッチングにしますか？
+	Double-click to edit the description	ダブルクリックして説明を編集
+	Down	下へ
+	Drafting	製図
+	Drafting Settings	作図補助設定
+	Drafting Settings...	作図補助設定...
+	Drafting mode?	製図モード
+	Drag Dynamic Grip	ダイナミックグリップをドラッグ
+	Draw	作図
+	Draw Order	表示順序
+	Draw new objects with the selected linetype	選択した線種で新しいオブジェクトを作図
+	Drawing	図面
+	Drawing (DWG)	図面(DWG)
+	Drawing (DXF)	図面(DXF)
+	Drawing Exchange Binary...	バイナリDXF...
+	Drawing Limits	図面範囲
+	Drawing Recovery	図面の復旧
+	Drawing Recovery Manager...	図面修復管理...
+	Drawing Recovery offers them at the next start.	次回起動時に「図面の復旧」から復元できます。
+	Drawing Template (DWT)	図面テンプレート(DWT)
+	Drawing Units	図面単位
+	Drawing Utilities	図面ユーティリティ
+	Drawing as bytes	図面バイト列
+	Drawings (DWG, DXF)	図面(DWG,DXF)
+	Drawings with no file yet are saved in the default version. 0 minutes turns automatic save off.	未保存の図面には既定バージョンを使用します。0分で自動保存を無効にします。
+	Dynamic	ダイナミック
+	Dynamic Block Data	ダイナミックブロックデータ
+	Dynamic Block Grips	ダイナミックブロックグリップ
+	Dynamic Block Reference	ダイナミックブロック参照
+	Dynamic Dimensions	ダイナミック寸法
+	Dynamic Input	ダイナミック入力
+	Dynamic Input (F12)	ダイナミック入力(F12)
+	E	E
+	ENTER	ENTER
+	Edit	編集
+	Edit Array	配列複写を編集
+	Edit Attributes	属性編集
+	Edit Attributes...	属性編集...
+	Edit Block Definition	ブロック定義編集
+	Edit Command Aliases (PGP)...	コマンドエイリアス編集(PGP)...
+	Edit Mode	編集モード
+	Edit Multileader	マルチ引出線編集
+	Edit Reference	参照編集
+	Edit Reference In-Place	参照をインプレイス編集
+	Edit Table Cell	表のセルを編集
+	Edit Text	文字編集
+	Edit Text...	文字編集...
+	Edit Xref in Place	外部参照をインプレイス編集
+	Edit attributes one at a time?	属性を個別に編集しますか？
+	Edit only attributes visible on screen?	画面に表示された属性のみ編集しますか？
+	Edit path for which xref(s)	パスを編集する外部参照を指定
+	Edit this plot style table in the Plot Style Manager	印刷スタイル管理でこの表を編集
+	Edit...	編集...
+	Edit…	編集…
+	Elevation	高度
+	Ellipse	楕円
+	Elliptical Arc	楕円弧
+	Enable 3D mouse navigation	3Dマウス操作を有効化
+	Enable Dynamic Input (F12)	ダイナミック入力を有効化(F12)
+	End	終点
+	End Object Isolation	選択表示を終了
+	End Width	終点幅
+	End X	終点X
+	End Y	終点Y
+	End angle	終了角度
+	Endpoint	端点
+	Engineering	工業図面
+	Enter	入力
+	Enter Full Screen	全画面表示
+	Enter Top, Zero or Bottom.	Top、Zero、Bottomのいずれかを入力。
+	Enter Trim mode option	トリムモードを入力
+	Enter UCS name(s) to delete	削除するUCS名を入力
+	Enter UCS name(s) to list	一覧表示するUCS名を入力
+	Enter UNDO Auto mode	UNDOの自動モードを入力
+	Enter X scale factor, specify opposite corner	X尺度係数を入力、または対角コーナーを指定
+	Enter Y scale factor	Y尺度係数を入力
+	Enter Yes or No.	YesまたはNoを入力してください。
+	Enter a base point option for scaling	尺度変更の基点オプションを入力
+	Enter a boundary loop number to remove (starting at 1)	削除する境界ループの番号を入力（1から）
+	Enter a configuration option	設定オプションを入力
+	Enter a copy mode option	複写モードを入力
+	Enter a default viewport visibility option	VPの既定の表示設定を入力
+	Enter a dimension style name, [?] or <select dimension>	寸法スタイル名を入力、[?]または<寸法を選択>
+	Enter a dimension style name, [?] or <select dimensions>	寸法スタイル名を入力、[?]または<寸法を複数選択>
+	Enter a dimension style option	寸法スタイルのオプションを入力
+	Enter a fit data option	フィットデータのオプションを入力
+	Enter a group description	グループの説明を入力
+	Enter a group name	グループ名を入力
+	Enter a group option	グループオプションを入力
+	Enter a hatch option	ハッチングオプションを入力
+	Enter a justification option	位置合わせのオプションを入力
+	Enter a loaded linetype name	ロード済み線種名を入力
+	Enter a name for the new plotter	新しいプロッタ名を入力
+	Enter a new name for the group	新しいグループ名を入力
+	Enter a pattern name	パターン名を入力
+	Enter a plotter option	プロッタオプションを入力
+	Enter a plotting preference	印刷設定を入力
+	Enter a positive boundary loop number.	境界ループ番号に正の整数を入力してください。
+	Enter a projection option	投影オプションを入力
+	Enter a property to turn on or off	オン/オフするプロパティを入力
+	Enter a ratio such as 1:50.	1:50のように比率を入力してください。
+	Enter a scale factor (nX or nXP)	尺度係数を入力(nXまたはnXP)
+	Enter a text edit mode option	文字編集モードを入力
+	Enter a trim mode option	トリムモードを入力
+	Enter a vertex editing option	頂点編集オプションを入力
+	Enter alignment [TL/TC/TR/ML/MC/MR/BL/BC/BR]	位置合わせを入力[TL/TC/TR/ML/MC/MR/BL/BC/BR]
+	Enter an UNDO control option	UNDOの制御方法を入力
+	Enter an annotation option	注釈オプションを入力
+	Enter an extend mode option	延長モードを入力
+	Enter an implied edge extension mode	仮想延長モードを入力
+	Enter an option	オプションを入力
+	Enter an option [Add/Remove] <Add>	オプションを入力[Add/Remove] <Add>
+	Enter an option [Distribute/make segments Parallel/Specify spacing/Use current spacing]: type D, P, S or U.	オプションを入力[Distribute/make segments Parallel/Specify spacing/Use current spacing]：D、P、S、Uから選択。
+	Enter an option to change	変更するオプションを入力
+	Enter angle of xline	構築線の角度を入力
+	Enter angle of xline (0)	構築線の角度を入力(0)
+	Enter angle of xline (0) or	構築線の角度を入力(0)、または
+	Enter area of rectangle in current units	現在の単位で長方形の面積を入力
+	Enter array type	配列の種類を入力
+	Enter attribute prompt	属性プロンプトを入力
+	Enter attribute tag	属性タグを入力
+	Enter attribute tag name	属性タグ名を入力
+	Enter attribute tag specification	属性タグの条件を入力
+	Enter attribute value	属性値を入力
+	Enter attribute value specification	属性値の条件を入力
+	Enter attribute values	属性値を入力
+	Enter attribute visibility setting	属性の表示設定を入力
+	Enter block name	ブロック名を入力
+	Enter block name or select a block reference	ブロック名を入力、またはブロック参照を選択
+	Enter block name or select a block reference [?]	ブロック名を入力、またはブロック参照を選択[?]
+	Enter block name specification	ブロック名の条件を入力
+	Enter block names to extract	抽出するブロック名を入力
+	Enter block(s) to list	一覧表示するブロックを入力
+	Enter cell margin	セルの余白を入力
+	Enter cell style name of table style {value}	表スタイル「{value}」のセルスタイル名を入力
+	Enter choice, 1 to 5	1～5から選択
+	Enter clipping option	クリップオプションを入力
+	Enter color name or number (1-255)	色名または番号を入力(1-255)
+	Enter column type	列の種類を入力
+	Enter constraint type	拘束の種類を入力
+	Enter continuity	連続性を入力
+	Enter data format [General/Decimal/Percent/Text]	データ形式を入力[General/Decimal/Percent/Text]
+	Enter datum reference {value}	データム参照{value}を入力
+	Enter decimal places of accuracy (0 to 16)	小数点以下の桁数を入力(0～16)
+	Enter default attribute value	属性の既定値を入力
+	Enter degree of spline	スプラインの次数を入力
+	Enter delta angle	増分角度を入力
+	Enter delta length	増分長さを入力
+	Enter delta length or	増分長さを入力、または
+	Enter denominator of smallest fraction to display	表示する最小分数の分母を入力
+	Enter dimension style(s) to list	一覧表示する寸法スタイルを入力
+	Enter dimension text	寸法値を入力
+	Enter dimension text (<> = measurement)	寸法値を入力（<>は計測値）
+	Enter dimension value or [name=expression]	寸法値を入力、または[name=expression]
+	Enter dimension variable name to override	優先設定する寸法変数名を入力
+	Enter direction for angle {value}	角度{value}の方向を入力
+	Enter distance between rows or specify unit cell (---)	行間隔を入力、または単位セルを指定(---)
+	Enter file name	ファイル名を入力
+	Enter fill color or None	塗り潰し色またはNoneを入力
+	Enter first angle constraint	1つ目の角度拘束を入力
+	Enter first line of annotation text	注釈の1行目を入力
+	Enter first line of annotation text or	注釈の1行目を入力、または
+	Enter first tolerance value	1つ目の許容差を入力
+	Enter fit tolerance	フィット許容差を入力
+	Enter fuzz distance	許容距離を入力
+	Enter geometric characteristic	幾何特性を入力
+	Enter group description	グループの説明を入力
+	Enter group name	グループ名を入力
+	Enter group name(s) to list	一覧表示するグループ名を入力
+	Enter inspection rate	検査率を入力
+	Enter inspection shape	検査枠の形状を入力
+	Enter justification	位置合わせを入力
+	Enter justification type	位置合わせの種類を入力
+	Enter knot parameterization	ノットのパラメータ化方法を入力
+	Enter label (press ENTER for none)	ラベルを入力（なしはENTER）
+	Enter layer description	画層の説明を入力
+	Enter layer name	画層名を入力
+	Enter layer name to make current	現在に設定する画層名を入力
+	Enter layer name(s) for this plot preference	この印刷設定を適用する画層名を入力
+	Enter layer name(s) to change default viewport visibility	VPの既定の表示を変更する画層名を入力
+	Enter layer name(s) to list	一覧表示する画層名を入力
+	Enter layer option for offset objects	オフセット先の画層オプションを入力
+	Enter layout name for copy	複写先のレイアウト名を入力
+	Enter layout name(s) to list	一覧表示するレイアウト名を入力
+	Enter layout option	レイアウトオプションを入力
+	Enter layout to make current	現在に設定するレイアウトを入力
+	Enter layout to plot or [?]	印刷するレイアウトを入力、または[?]
+	Enter layout to rename	名前を変更するレイアウトを入力
+	Enter layout to save to template	テンプレートに保存するレイアウトを入力
+	Enter layout to set up or [?]	設定するレイアウトを入力、または[?]
+	Enter leader format option	引出線の書式を入力
+	Enter leader text	引出線の文字を入力
+	Enter line spacing factor or distance	行間係数または距離を入力
+	Enter line spacing type	行間の種類を入力
+	Enter linetype(s) to load	ロードする線種を入力
+	Enter lineweight (0.0mm - 2.11mm)	線の太さを入力(0.0mm～2.11mm)
+	Enter magnification or height	倍率または高さを入力
+	Enter maximum part height	各部分の最大高さを入力
+	Enter mline editing option	マルチライン編集オプションを入力
+	Enter mline scale	マルチライン尺度を入力
+	Enter mline style name or [?]	マルチラインスタイル名を入力、または[?]
+	Enter mode	モードを入力
+	Enter name for new dimension style or [?]	新規寸法スタイル名を入力、または[?]
+	Enter name for new layer (becomes the current layer)	新規画層名を入力（現在の画層に設定）
+	Enter name for new scale	新しい尺度名を入力
+	Enter name for new viewport configuration	新規ビューポート設定名を入力
+	Enter name list for new layer(s)	新規画層名のリストを入力
+	Enter name list of layer(s) to apply description	説明を適用する画層名を入力
+	Enter name list of layer(s) to freeze	フリーズする画層名を入力
+	Enter name list of layer(s) to lock	ロックする画層名を入力
+	Enter name list of layer(s) to thaw	フリーズ解除する画層名を入力
+	Enter name list of layer(s) to turn off	非表示にする画層名を入力
+	Enter name list of layer(s) to turn on	表示する画層名を入力
+	Enter name list of layer(s) to unlock	ロック解除する画層名を入力
+	Enter name of LISP file to load	ロードするLISPファイル名を入力
+	Enter name of UCS to restore	復元するUCS名を入力
+	Enter name of block to insert	挿入するブロック名を入力
+	Enter name of block to manage	管理するブロック名を入力
+	Enter name of block to sync	同期するブロック名を入力
+	Enter name of breakline symbol block (. for the built-in symbol)	破断線記号のブロック名を入力（組み込み記号は.）
+	Enter name of drawing file to recover	修復する図面ファイル名を入力
+	Enter name of existing block	既存のブロック名を入力
+	Enter name of file to attach	アタッチするファイル名を入力
+	Enter name of file to overlay	オーバーレイするファイル名を入力
+	Enter name of layout to copy	複写するレイアウト名を入力
+	Enter name of layout to delete	削除するレイアウト名を入力
+	Enter name of linetype file	線種ファイル名を入力
+	Enter name of new dimension style	新規寸法スタイル名を入力
+	Enter name of new layout	新規レイアウト名を入力
+	Enter name of output file	出力ファイル名を入力
+	Enter name of scale to delete	削除する尺度名を入力
+	Enter name of script file	スクリプトファイル名を入力
+	Enter name of viewport configuration to restore	復元するビューポート設定名を入力
+	Enter name to save current UCS	現在のUCSの保存名を入力
+	Enter name(s) of new layers frozen in all viewports	すべてのVPでフリーズする新規画層名を入力
+	Enter name(s) of viewport configurations to delete	削除するビューポート設定名を入力
+	Enter name(s) of viewport configurations to list	一覧表示するビューポート設定名を入力
+	Enter name(s) to purge	削除する名前を入力
+	Enter named scale to add	追加する尺度名を入力
+	Enter named scale to delete	削除する名前付き尺度を入力
+	Enter new attribute value	新しい属性値を入力
+	Enter new color	新しい色を入力
+	Enter new default value	新しい既定値を入力
+	Enter new dimension text	新しい寸法値を入力
+	Enter new group name	新しいグループ名を入力
+	Enter new layer name	新しい画層名を入力
+	Enter new layer state name	新しい画層状態名を入力
+	Enter new layout name	新しいレイアウト名を入力
+	Enter new linetype name	新しい線種名を入力
+	Enter new linetype scale factor	新しい線種尺度係数を入力
+	Enter new lineweight	新しい線の太さを入力
+	Enter new order	新しい順序を入力
+	Enter new path for "{value}"	「{value}」の新しいパスを入力
+	Enter new prompt	新しいプロンプトを入力
+	Enter new string	新しい文字列を入力
+	Enter new tag	新しいタグを入力
+	Enter new text	新しい文字を入力
+	Enter new text height	新しい文字高さを入力
+	Enter new text insertion point	文字の新しい挿入位置を入力
+	Enter new text rotation angle	文字の新しい回転角を入力
+	Enter new text style	新しい文字スタイルを入力
+	Enter new value for CONSTRAINTINFER	CONSTRAINTINFERの新しい値を入力
+	Enter new value for MENUBAR	MENUBARの新しい値を入力
+	Enter new value for PICKSTYLE	PICKSTYLEの新しい値を入力
+	Enter new value for THICKNESS	THICKNESSの新しい値を入力
+	Enter new value for XCLIPFRAME	XCLIPFRAMEの新しい値を入力
+	Enter new value for dimension variable {value}	寸法変数{value}の新しい値を入力
+	Enter new value for {value}	{value}の新しい値を入力
+	Enter new weight (current = {value})	新しい重みを入力（現在値：{value}）
+	Enter next line of annotation text	注釈の次の行を入力
+	Enter next line of text (empty line to finish)	次の行を入力（空行で終了）
+	Enter next point	次の点を入力
+	Enter number of actions	操作数を入力
+	Enter number of columns	列数を入力
+	Enter number of columns (|||)	列数を入力(|||)
+	Enter number of data rows	データ行数を入力
+	Enter number of digits to right of decimal point (0 to 8)	小数点以下の桁数を入力(0～8)
+	Enter number of fractional places for display of angles (0 to 8)	角度表示の小数点以下の桁数を入力(0～8)
+	Enter number of items	項目数を入力
+	Enter number of items along path	パスに沿った項目数を入力
+	Enter number of items in array	配列の項目数を入力
+	Enter number of items to array	配列複写する項目数を入力
+	Enter number of rows (---)	行数を入力(---)
+	Enter number of sides	辺の数を入力
+	Enter number of turns	巻き数を入力
+	Enter object ordering option	表示順序のオプションを入力
+	Enter object type to rename	名前を変更するオブジェクトの種類を入力
+	Enter obliquing angle (press ENTER for none)	傾斜角を入力（なしはENTER）
+	Enter old group name	変更前のグループ名を入力
+	Enter old layer name	変更前の画層名を入力
+	Enter one of CC OC MC CT OT MT CJ AV DV CS CA WA.	CC OC MC CT OT MT CJ AV DV CS CA WAのいずれかを入力してください。
+	Enter option	オプションを入力
+	Enter option [Save/Discard reference changes] <Save>	オプションを入力[Save/Discard reference changes] <Save>
+	Enter output device or [?]	出力デバイスを入力、または[?]
+	Enter output file name	出力ファイル名を入力
+	Enter page setup to plot with	印刷に使うページ設定を入力
+	Enter paper size or [?]	用紙サイズを入力、または[?]
+	Enter percentage length	長さの比率(%)を入力
+	Enter pick mode	選択モードを入力
+	Enter plot style table or [?] (. for none)	印刷スタイル表を入力、または[?]（なしは.）
+	Enter polyline linetype generation option	ポリラインの線種生成方法を入力
+	Enter precision (0-8)	精度を入力(0-8)
+	Enter properties to match (SELECTSIMILARMODE bit code)	一致させるプロパティを入力（SELECTSIMILARMODEのビット値）
+	Enter property to change	変更するプロパティを入力
+	Enter rectangle length	長方形の長さを入力
+	Enter rectangle width	長方形の幅を入力
+	Enter scale factor	尺度係数を入力
+	Enter scale ratio (paper units:drawing units)	尺度を入力（用紙単位:図面単位）
+	Enter second angle constraint	2つ目の角度拘束を入力
+	Enter second tolerance value	2つ目の許容差を入力
+	Enter spline creation method	スプラインの作成方法を入力
+	Enter states to change	変更する状態を入力
+	Enter string to change	変更する文字列を入力
+	Enter style name	スタイル名を入力
+	Enter symbol type to bind	バインドするシンボルの種類を入力
+	Enter target layer name	対象画層名を入力
+	Enter template file name	テンプレートファイル名を入力
+	Enter text	文字を入力
+	Enter text (use \P for new paragraphs)	文字を入力（改段落は\P）
+	Enter text (use \\P for new paragraphs)	文字を入力（改段落は\P）
+	Enter text color (name, index or ByBlock)	文字色を入力（色名、番号またはByBlock）
+	Enter text for cell {value} (=formula)	セル{value}の文字を入力（=数式）
+	Enter text height	文字高さを入力
+	Enter text style name	文字スタイル名を入力
+	Enter the distance between rows or specify unit cell (---)	行間隔を入力、または単位セルを指定(---)
+	Enter the drawing to compare with (an open drawing's name or a file path)	比較する図面を入力（開いている図面名またはファイルパス）
+	Enter the maximum points for leader line	引出線の最大点数を入力
+	Enter the name of the block to replace	置換するブロック名を入力
+	Enter the number of columns	列数を入力
+	Enter the number of columns (|||)	列数を入力(|||)
+	Enter the number of items in the array	配列の項目数を入力
+	Enter the number of levels	レベル数を入力
+	Enter the number of operations to undo	元に戻す操作数を入力
+	Enter the number of rows	行数を入力
+	Enter the number of rows (---)	行数を入力(---)
+	Enter the number of segments	分割数を入力
+	Enter the output	出力先を入力
+	Enter the paper name	用紙名を入力
+	Enter the paper width,height in mm	用紙の幅,高さをmmで入力
+	Enter the plotter to add a paper size to	用紙サイズを追加するプロッタを入力
+	Enter the plotter to delete	削除するプロッタを入力
+	Enter the type of array	配列の種類を入力
+	Enter tolerance location	幾何公差の位置を入力
+	Enter tool bar option	ツールバーのオプションを入力
+	Enter transparency value	透過性の値を入力
+	Enter transparency value (0-90)	透過性を入力(0-90)
+	Enter trim method	トリム方法を入力
+	Enter twist direction of helix	らせんの巻き方向を入力
+	Enter type of dimension editing	寸法編集の種類を入力
+	Enter type of unused objects to purge	削除する未使用オブジェクトの種類を入力
+	Enter type of value modification	値の変更方法を入力
+	Enter value	値を入力
+	Enter value for {value}	{value}の値を入力
+	Enter variable name	変数名を入力
+	Enter view name	ビュー名を入力
+	Enter view name to restore	復元するビュー名を入力
+	Enter view name to save	保存するビュー名を入力
+	Enter view name(s) to delete	削除するビュー名を入力
+	Enter view name(s) to list	一覧表示するビュー名を入力
+	Enter viewport arrangement	ビューポートの配置を入力
+	Enter viewport configuration name	ビューポート設定名を入力
+	Enter what to pick	選択対象を入力
+	Enter xref(s) to list	一覧表示する外部参照を入力
+	Entire drawing	図面全体
+	Equal	等値
+	Erase	削除
+	Erase polyline?	ポリラインを削除しますか？
+	Erase source object after offsetting?	オフセット後に元のオブジェクトを削除しますか？
+	Erase source objects?	元のオブジェクトを削除しますか？
+	Evaluate	評価
+	Evaluate LISP	LISPを評価
+	Every library linetype is loaded.	ライブラリの線種はすべてロード済みです。
+	Exactly	固定値
+	Exclude from new selection set	新規選択セットから除外
+	Exclude:	除外：
+	Exit	終了
+	Explode	分解
+	Explode Attributes to Text	属性を文字に分解
+	Explode Block	ブロック分解
+	Export	書き出し
+	Export Comparison	比較結果を書き出し
+	Export Layout to Model...	レイアウトをモデルに書き出し...
+	Export Table	表を書き出し
+	Export to PDF...	PDFに書き出し...
+	Export...	書き出し...
+	Express Tools	Express Tools
+	Expression	式
+	Ext line 1 linetype	補助線1の線種
+	Ext line 2 linetype	補助線2の線種
+	Ext line color	補助線色
+	Ext line ext	補助線突出長さ
+	Ext line fixed	補助線長さ固定
+	Ext line length	補助線長さ
+	Ext line lineweight	補助線の太さ
+	Ext line offset	補助線オフセット
+	Extend	延長
+	Extended Trim	拡張トリム
+	Extension	延長線
+	Extents	図形範囲
+	External Reference	外部参照
+	External References	外部参照
+	Extra Large Icons	特大アイコン
+	Extrude	押し出し
+	Face	面
+	Feet	フィート
+	Field...	フィールド...
+	File	ファイル
+	File Tab	ファイルタブ
+	File name and path	ファイル名とパス
+	Fill angle	塗り潰し角度
+	Fillet	フィレット
+	Filter	絞り込み
+	Filters	フィルタ
+	Find All	すべて検索
+	Find and Replace	検索と置換
+	Find what:	検索文字列：
+	Find...	検索...
+	First	最初
+	First commit	初回コミット
+	First corner	1つ目のコーナー
+	First point of mid	中間点を求める1点目
+	First tracking point	最初のトラッキング点
+	Fit	フィット
+	Fit Points	フィット点
+	Fit to paper	用紙に合わせる
+	Fix	固定
+	Fix any errors detected?	検出したエラーを修復しますか？
+	Flatten Objects	オブジェクトを平面化
+	Folder or file	フォルダまたはファイル
+	Font	フォント
+	Format	形式
+	Fraction format	分数形式
+	Fractional	分数
+	Fractional stacked	分数スタック
+	Free Orbit	自由オービット
+	Freehand	フリーハンド
+	Freeze	フリーズ
+	Freeze Layer	画層をフリーズ
+	Freeze in new viewports	新規ビューポートでフリーズ
+	Freeze/Thaw	フリーズ/解除
+	Freeze/Thaw in all viewports	全VPでフリーズ/解除
+	Freeze/Thaw in the current viewport	現在のVPでフリーズ/解除
+	From	始点
+	From File...	ファイルから...
+	From Template...	テンプレートから...
+	Front	正面
+	General	一般
+	Generate Boundary	境界を生成
+	Geometric	幾何拘束
+	Geometric Center	図心
+	Geometric Constraint	幾何拘束
+	Geometric Constraints	幾何拘束
+	Geometry	ジオメトリ
+	Get Variable	変数取得
+	Get View	ビュー取得
+	Get from the Drawing	図面から取得
+	Get from the drawing or [Point/Distance/Angle/Intersection]	図面から取得、または[Point/Distance/Angle/Intersection]
+	Gigameters	ギガメートル
+	Global	全体
+	Global scale factor	グローバル尺度係数
+	Global width	グローバル幅
+	Grab bag	その他
+	Gradians	グラード
+	Gradient	グラデーション
+	Gradient...	グラデーション...
+	Grads	グラード
+	Graphics error	グラフィックスエラー
+	Gray	グレー
+	Grayscale	グレースケール
+	Green	緑
+	Grey	グレー
+	Grid	グリッド
+	Grid (F7)	グリッド(F7)
+	Grid Display	グリッド表示
+	Grid On (F7)	グリッドオン(F7)
+	Grid snap	グリッドスナップ
+	Grid spacing	グリッド間隔
+	Grip Edit	グリップ編集
+	Grip Mirror	グリップ鏡像
+	Grip Option	グリップ設定
+	Grip Rotate	グリップ回転
+	Grip Scale	グリップ尺度変更
+	Grip Stretch	グリップストレッチ
+	Grip size	グリップサイズ
+	Grips	グリップ
+	Group	グループ
+	Group Edit	グループ編集
+	Group Options	グループ設定
+	Group Selection	グループ選択
+	Groups	グループ
+	Guide crosshairs along cloud path	雲マークの経路に沿ってカーソルを移動
+	Hatch	ハッチング
+	Hatch Edit	ハッチング編集
+	Hatch Pattern	ハッチングパターン
+	Hatch Patterns	ハッチングパターン
+	Hatch Pick	ハッチング点指定
+	Hatch and Gradient	ハッチングとグラデーション
+	Hatch origin	ハッチング原点
+	Hatch...	ハッチング...
+	Hatches	ハッチング
+	Hectometers	ヘクトメートル
+	Height	高さ
+	Height:	高さ：
+	Height: {height}	高さ：{height}
+	Helix	らせん
+	Help	ヘルプ
+	Hemispherical	半球状
+	Hidden	隠線処理
+	Hide	非表示
+	Hide All	すべて非表示
+	Hide All Constraint Bars	拘束バーをすべて隠す
+	Hide All Dynamic Dimensions	全ダイナミック寸法を隠す
+	Hide CADCraft	CADCraftを隠す
+	Hide Layer List	画層一覧を隠す
+	Hide Objects	オブジェクトを非表示
+	Hide Others	ほかを非表示
+	Hide Palette	パレットを非表示
+	Hide Palettes	パレットを非表示
+	Hide UCS Icon	UCSアイコンを非表示
+	Hide ViewCube	ViewCubeを非表示
+	Hide dim line 1	寸法線1を隠す
+	Hide dim line 2	寸法線2を隠す
+	Hide ext line 1	補助線1を隠す
+	Hide ext line 2	補助線2を隠す
+	History	履歴
+	Hold Shift to add to the selection	Shiftを押しながら選択に追加
+	Home	ホーム
+	Horizontal	水平
+	Horizontal stacking	水平スタック
+	HorizontalDistance	水平距離
+	How to apply:	適用方法：
+	ID Point	点座標
+	Ignore	無視
+	Imperial (inches)	ヤードポンド系（インチ）
+	Implied Loops	暗黙のループ
+	Import	読み込み
+	Import Library Block	ライブラリブロックを読み込み
+	Import PDF	PDF読み込み
+	Import PDF...	PDF読み込み...
+	Import Page	ページを読み込む
+	Import and replace	読み込んで置換
+	Import failed: {error}	読み込み失敗：{error}
+	Import filled shapes as solid hatches	塗り潰し図形をソリッドハッチングとして読み込む
+	Import text as TEXT	文字をTEXTとして読み込む
+	Import...	読み込み...
+	Import: there is no file dialog here; run ALIASEDIT with the file's contents using its text parameter.	ここではファイルを選択できません。ファイル内容をtextパラメータに指定してALIASEDITを実行してください。
+	Importing a file replaces your {n} aliases, and any changes not applied yet.	ファイルを読み込むと{n}件の別名と未適用の変更が置き換わります。
+	Import…	読み込み…
+	In	入力
+	In-window Menu Bar	ウィンドウ内メニューバー
+	Inches	インチ
+	Include in new selection set	新規選択セットに含める
+	Increment angle	増分角度
+	Index Color	インデックスカラー
+	Index color: {index}	インデックスカラー：{index}
+	Indicate dimension point to add	追加する寸法点を指定
+	Indicate dimension point to remove	削除する寸法点を指定
+	Indicate selection area	選択領域を表示
+	Infer Constraints	拘束を推定
+	Infer geometric constraints	幾何拘束を推定
+	Inquiry	情報
+	Insert	挿入
+	Insert Block	ブロック挿入
+	Insert Column	列を挿入
+	Insert Row	行を挿入
+	Insert Table Formula	表に数式を挿入
+	Insert and Explode	挿入して分解
+	Insert tab	挿入タブ
+	Insert this block	このブロックを挿入
+	Insertion	挿入基点
+	Insertion X	挿入位置X
+	Insertion Y	挿入位置Y
+	Insertion Z	挿入位置Z
+	Insertion point	挿入位置
+	Insertion scale	挿入尺度
+	Inspect Constraints	拘束を検査
+	Inspect Drawing	図面検査
+	Inspection	検査
+	Integral	積分
+	Interface Language	表示言語
+	Interface Theme	画面テーマ
+	Interface language	表示言語
+	Interface scale	表示倍率
+	Interface theme	画面テーマ
+	Internal error	内部エラー
+	Internal error; press Enter to end the command	内部エラー。Enterでコマンドを終了
+	Intersect	交差
+	Intersection	交点
+	Invalid base X coordinate.	基点のX座標が無効です。
+	Invalid base Y coordinate.	基点のY座標が無効です。
+	Invalid captured PAT definition	取得したPAT定義が無効です
+	Inverted	反転
+	Invisible	非表示
+	Invisible?	非表示
+	Island	島
+	Island detection	島の検出
+	Island detection style	島の検出方法
+	Isolate	選択表示
+	Isolate Layer	画層を選択表示
+	Isolate Objects	オブジェクトを選択表示
+	Isometric Drafting	アイソメ作図
+	Isometric Plane	アイソメ平面
+	Isometric plane?	アイソメ平面
+	Isometric snap	アイソメスナップ
+	Italic	斜体
+	Items	項目
+	JIS	JIS
+	Jog angle	折り曲げ角度
+	Jogged	折り曲げ
+	Jogged Linear	折り曲げ長さ寸法
+	Join	結合
+	Join the ArtCraft Discord…	ArtCraftのDiscordに参加…
+	Join us on Discord	Discordに参加
+	Justification	位置合わせ
+	Justify	位置合わせ
+	Justify Text	文字位置合わせ
+	Keep an editable copy of this table in the drawing	編集可能な表のコピーを図面に保持
+	Keep associative objects	自動調整オブジェクトを保持
+	Keep dim line with text	文字と寸法線を一緒に移動
+	Keep my aliases	自分の別名を保持
+	Keep the files and ask again next time	ファイルを保持し、次回も確認する
+	Keep the system cursor visible over the drawing area	作図領域でシステムカーソルを表示
+	Kept in this drawing only.	この図面にのみ保存されています。
+	Kept in this drawing, which plots with it. The plot styles folder has a file of the same name, listed apart.	この図面に保存され、印刷に使用されます。印刷スタイルフォルダの同名ファイルは別に表示されます。
+	Keyboard Shortcuts	キーボードショートカット
+	Keyboard Shortcuts...	キーボードショートカット...
+	Kilometers	キロメートル
+	Landscape	横
+	Language	言語
+	Large Icons	大アイコン
+	Largest array	最大の配列
+	Last	最後
+	Last commit	最終コミット
+	Later	後で
+	Layer	画層
+	Layer Delete	画層削除
+	Layer Match	画層を一致
+	Layer Merge	画層を統合
+	Layer Off	画層を非表示
+	Layer Properties	画層プロパティ
+	Layer Properties Manager	画層プロパティ管理
+	Layer Properties Manager — current viewport	画層プロパティ管理（現在のVP）
+	Layer State	画層状態
+	Layer States Manager...	画層状態管理...
+	Layer Tools	画層ツール
+	Layer contains objects (double-click to make current)	オブジェクトのある画層（ダブルクリックで現在の画層に設定）
+	Layer filters	画層フィルタ
+	Layer is empty (double-click to make current)	空の画層（ダブルクリックで現在に設定）
+	Layers	画層
+	Layers Palette	画層パレット
+	Layers displayed: {shown} of {total}.   Current layer: {layer}	表示画層：{shown}/{total}　現在の画層：{layer}
+	Layout	レイアウト
+	Layout from Template...	テンプレートからレイアウト...
+	Layout list	レイアウト一覧
+	Layout paper	レイアウト用紙
+	Layout {name}: {table}	レイアウト{name}：{table}
+	Layouts	レイアウト
+	Leader	引出線
+	Leader arrow	引出線矢印
+	Leaders Only	引出線のみ
+	Leading	先頭
+	Leave the default template empty to start from a blank drawing.	白紙の図面から始めるには既定のテンプレートを空欄にします。
+	Left	左
+	Left device button: zoom extents. Right device button: calibrate.	左ボタン：図形範囲ズーム。右ボタン：調整。
+	Length	長さ
+	Length X	X方向長さ
+	Length Y	Y方向長さ
+	Lengthen	長さ変更
+	Level spacing	レベル間隔
+	Levels	レベル
+	Libraries	ライブラリ
+	Light	ライト
+	Light Glyphs	光源記号
+	Light Years	光年
+	Lights	光源
+	Limits	図面範囲
+	Line	線分
+	Line delta	線分の差分
+	Line space distance	行間距離
+	Line space factor	行間係数
+	Line space style	行間スタイル
+	Line type	線種
+	Line weight	線の太さ
+	Linear	長さ寸法
+	Lines	線
+	Lines & Arrows	線と矢印
+	Lines +/−	行数+/−
+	Lines added	追加行数
+	Lines deleted	削除行数
+	Lines of Command History	コマンド履歴行数
+	Linetype	線種
+	Linetype Manager	線種管理
+	Linetype Scale	線種尺度
+	Linetype scale	線種尺度
+	Linetype {value} is already loaded. Reload it?	線種「{value}」はロード済みです。再ロードしますか？
+	Linetype...	線種...
+	Lineweight	線の太さ
+	Lineweight Display	線の太さを表示
+	Lineweight...	線の太さ...
+	List	一覧
+	List Blocks	ブロック一覧
+	List Dimension Styles	寸法スタイル一覧
+	List Groups	グループ一覧
+	List Layer States	画層状態一覧
+	List Layouts	レイアウト一覧
+	List System Variables	システム変数一覧
+	List Text Styles	文字スタイル一覧
+	Load Application...	アプリケーションをロード...
+	Load all	すべてロード
+	Load...	ロード...
+	Loaded	読み込み済み
+	Loaded linetypes	ロード済み線種
+	Lock	ロック
+	Lock Layer	画層をロック
+	Lock the view of viewports?	ビューポートの表示をロックしますか？
+	Lock viewport	ビューポートをロック
+	Lock/Unlock	ロック/解除
+	Loft	ロフト
+	Longer click duration:	長押し時間：
+	Lower tolerance	下限許容差
+	Ltscale	線種尺度
+	LwPolyline	軽量ポリライン
+	MIT OR Apache-2.0. Not affiliated with Autodesk, Inc.	MIT OR Apache-2.0. Not affiliated with Autodesk, Inc.
+	MODEL	モデル
+	MText	マルチテキスト
+	Magenta	マゼンタ
+	Major line every	主線の間隔
+	Make Current	現在に設定
+	Make Object's Layer Current	選択オブジェクトの画層を現在に設定
+	Make it a block of this drawing, keeping its layer names	画層名を維持してこの図面のブロックに変換
+	Make it a block of this drawing; its layers become NAME$0$LAYER	この図面のブロックに変換し、画層名をNAME$0$LAYER形式に変更
+	Make...	作成...
+	Markup Import...	マークアップ読み込み...
+	Match Layer	画層を一致
+	Match Properties	プロパティコピー
+	Match case	大文字と小文字を区別
+	Materials Browser	マテリアルブラウザ
+	Measure	メジャー書き込み
+	Measure Distance	距離計測
+	Measure Geometry	ジオメトリ計測
+	Measure angles clockwise?	時計回りに角度を計測しますか？
+	Measurement	計測値
+	Medium Icons	中アイコン
+	Menu Bar	メニューバー
+	Merge Cells	セル結合
+	Merged PRs	マージ済みPR
+	Meters	メートル
+	Metric (millimetres)	メートル系（ミリメートル）
+	Microinches	マイクロインチ
+	Microns	ミクロン
+	Mid Between 2 Points	2点間中点
+	Middle	中央
+	Middle center	中央
+	Middle left	左中央
+	Middle right	右中央
+	Midpoint	中点
+	Miles	マイル
+	Millimeters	ミリメートル
+	Mils	ミル
+	Mirror	鏡像
+	Misc	その他
+	Missing captured PAT definition	PAT定義が取得されていません
+	Mode	モード
+	Model	モデル
+	Model Space	モデル空間
+	Model Space (in viewport)	モデル空間（VP内）
+	Model background	モデル背景
+	Model: {table}	モデル：{table}
+	Modeling	モデリング
+	Models	モデル
+	Modify	修正
+	Modify Dimension Style: {style}	寸法スタイルを修正：{style}
+	Modify...	修正...
+	More than {n} aliases.	別名が{n}件を超えています。
+	More toolbar commands	その他のツールバーコマンド
+	Move	移動
+	Move Down	下へ移動
+	Move Up	上へ移動
+	Move sideways to pan; push/pull or twist to zoom.	左右に動かして画面移動、押し引きまたはひねってズーム。
+	Move text, add leader	文字移動、引出線追加
+	Move text, no leader	文字移動、引出線なし
+	Move/Copy/Rotate	移動/複写/回転
+	Multileader	マルチ引出線
+	Multileader Style...	マルチ引出線スタイル...
+	Multileader style	マルチ引出線スタイル
+	Multiline	マルチライン
+	Multiline Style...	マルチラインスタイル...
+	Multiline Text	マルチテキスト
+	Multiline Text...	マルチテキスト...
+	Multiline text	マルチテキスト
+	Multiline...	マルチライン...
+	Multiline: edit it with Edit Attributes	複数行の編集には「属性編集」を使用
+	Multiple	複数
+	Multiple Insert	複数挿入
+	Multiple Point	複数点
+	My	自分
+	My properties: not available yet	個人プロパティ：未対応
+	N	N
+	NE Isometric	北東等角図
+	NW Isometric	北西等角図
+	Name	名前
+	Name (A–Z)	名前順(A–Z)
+	Named	名前付き
+	Named (.stb): styles that layers and objects name	名前付き(.stb)：画層やオブジェクトにスタイル名を指定
+	Named UCS	名前付きUCS
+	Named Viewports	名前付きビューポート
+	Named Viewports...	名前付きビューポート...
+	Named Views...	名前付きビュー...
+	Nanometers	ナノメートル
+	Nearest	近接点
+	Needs Ctrl, Alt or a function key	Ctrl、Altまたはファンクションキーが必要です
+	New	新規
+	New (metric)	新規（メートル系）
+	New CTB	新規CTB
+	New Dimension Style: {style}	新規寸法スタイル：{style}
+	New Distant Light	新規遠隔光
+	New Drawing	新規図面
+	New Drawing (⌘N)	新規図面(⌘N)
+	New Drawing...	新規図面...
+	New Layer	新規画層
+	New Layout	新規レイアウト
+	New Layout from Area...	領域から新規レイアウト...
+	New Point Light	新規点光源
+	New STB	新規STB
+	New Sheet Set...	新規シートセット...
+	New Spotlight	新規スポットライト
+	New UCS	新規UCS
+	New VP Freeze	新規VPフリーズ
+	New Viewports...	新規ビューポート...
+	New and the first drawing at startup use these units unless a default template is set (QNEWTEMPLATE).	既定のテンプレート(QNEWTEMPLATE)がない場合、新規図面と起動時の図面にこの単位を使用します。
+	New and the first drawing at startup use these units.	新規図面と起動時の最初の図面にこの単位を使用します。
+	New block	新規ブロック
+	New color	新しい色
+	New from Template...	テンプレートから新規作成...
+	New layout	新規レイアウト
+	New name	新しい名前
+	New plot style table	新規印刷スタイル表
+	New state name	新しい状態名
+	New style	新規スタイル
+	New style name	新規スタイル名
+	New...	新規...
+	Next Change	次の変更
+	Next Drawing	次の図面
+	Next point (Press ENTER to end tracking)	次の点を指定（ENTERでトラッキング終了）
+	No	いいえ
+	No alias file loaded. REINIT replaces these aliases with a file's.	別名ファイル未読込。REINITでファイルの別名に置き換えます。
+	No block matches the filter.	該当するブロックがありません。
+	No blocks defined in this drawing.	この図面にはブロック定義がありません。
+	No complete line segments in the selected tile.	選択タイルに完全な線分がありません。
+	No contributor data was built into this copy.	このビルドには貢献者情報がありません。
+	No external references are attached.	外部参照はありません。
+	No mark: undo everything?	マークがありません。すべて元に戻しますか？
+	No model credits were built into this copy.	このビルドにはモデルのクレジット情報がありません。
+	No objects selected	選択なし
+	No objects selected and no command running:	コマンド待機中、選択なし：
+	No plot style tables.	印刷スタイル表がありません。
+	No saved layer states	保存済み画層状態なし
+	No selection	選択なし
+	No supported 3D mouse found	対応する3Dマウスが見つかりません
+	No table: object properties	表なし：オブジェクトのプロパティを使用
+	Node	点
+	None	なし
+	Normal	標準
+	Not Found	見つかりません
+	Not a number or distance: {text}	数値または距離が無効です：{text}
+	Not available	使用不可
+	Not available yet	未対応
+	Not loaded	未ロード
+	Not stacked	非スタック
+	Nothing found	該当なし
+	Nothing needed autosaving.	自動保存が必要な図面はありませんでした。
+	Number of objects to move	移動するオブジェクト数
+	Numbered list	番号付きリスト
+	OK	OK
+	Object	オブジェクト
+	Object Properties	オブジェクトプロパティ
+	Object Snap	オブジェクトスナップ
+	Object Snap (F3)	オブジェクトスナップ(F3)
+	Object Snap On (F3)	オブジェクトスナップオン(F3)
+	Object Snap Settings	オブジェクトスナップ設定
+	Object Snap Tracking	オブジェクトスナップトラッキング
+	Object Snap Tracking (F11)	オブジェクトスナップトラッキング(F11)
+	Object Snap Tracking Settings	オブジェクトスナップトラッキング設定
+	Object grouping	グループ化
+	Object selected is not a polyline. Do you want to turn it into one?	選択対象はポリラインではありません。変換しますか？
+	Object selection limit for display of grips	グリップを表示する選択数の上限
+	Object snap aperture	スナップの照準枠
+	Object snap marker size	スナップマーカーサイズ
+	Object type	オブジェクトの種類
+	Object type:	オブジェクトの種類：
+	Objects	オブジェクト
+	Objects on locked layers	ロック画層上のオブジェクト
+	Objects selected and no command running:	コマンド待機中、選択あり：
+	Oblique	斜め
+	Obliquing	傾斜角
+	Off	オフ
+	Offset	オフセット
+	On	オン
+	On/Off	オン/オフ
+	One of the Crafting Apps by the ArtCraft team and community.	ArtCraftチームとコミュニティによるCrafting Appsの一つです。
+	Only in this drawing: {n}	この図面のみ：{n}
+	Only in {name}: {n}	{name}のみ：{n}
+	Only the file is renamed: drawings that keep a copy of the table keep its old name.	ファイル名のみ変更します。図面内の表のコピーは元の名前を維持します。
+	Only the first {n} are shown.	先頭の{n}件のみ表示しています。
+	Oops	消去を復元
+	Open	開く
+	Open (⌘O)	開く(⌘O)
+	Open 30	開き30度
+	Open Library...	ライブラリを開く...
+	Open Provider File	プロバイダファイルを開く
+	Open Recent	最近使ったファイル
+	Open Sample Drawing	サンプル図面を開く
+	Open Sheet Set...	シートセットを開く...
+	Open Xref	外部参照を開く
+	Open a drawing first.	先に図面を開いてください。
+	Open and Save	開く/保存
+	Open arrow	開き矢印
+	Open cancelled: {file}	開く操作をキャンセル：{file}
+	Open cancelled: {file} and {count} more	開く操作をキャンセル：{file}ほか{count}件
+	Open folder	フォルダを開く
+	Open in Block Editor	ブロックエディタで開く
+	Open sample drawing	サンプル図面を開く
+	Open...	開く...
+	Opened drawings have no file name: save them to keep them.	復旧した図面にはファイル名がありません。保存してください。
+	Operator:	演算子：
+	Opposite corner	対角コーナー
+	Optimize segments within polylines	ポリライン内のセグメントを最適化
+	Options	オプション
+	Options...	オプション...
+	Orange	オレンジ
+	Orbit	オービット
+	Ordinate	座標寸法
+	Orientation	向き
+	Origin	原点
+	Origin indicator	原点記号
+	Origin indicator 2	原点記号2
+	Origin: {x}, {y}	原点：{x},{y}
+	Ortho	直交
+	Ortho (F8)	直交(F8)
+	Ortho Mode	直交モード
+	Ortho Mode (F8)	直交モード(F8)
+	Osnap Settings...	スナップ設定...
+	Out	出力
+	Outer	外側
+	Outside	外側
+	Over Ext Line 1	補助線1の上
+	Over Ext Line 2	補助線2の上
+	Over-constrained	過剰拘束
+	Overlay	オーバーレイ
+	Overline	上線
+	Override	優先設定
+	Override Current Style: {style}	現在のスタイルを上書き：{style}
+	Override...	優先設定...
+	Overrides the dimension style. Right-click to use the style's value.	寸法スタイルより優先します。右クリックでスタイルの値を使用します。
+	Overwrite	上書き
+	PAPER	ペーパー
+	PDF Underlay...	PDFアンダーレイ...
+	PDF on the paper chosen below	下で選択した用紙サイズのPDF
+	PRs	PRs
+	Package Drawing...	図面をパッケージ化...
+	Page Setup Manager	ページ設定管理
+	Page Setup Manager...	ページ設定管理...
+	Page number	ページ番号
+	Pan	画面移動
+	Pan Down	下に移動
+	Pan Left	左に移動
+	Pan Right	右に移動
+	Pan Up	上に移動
+	Pan sensitivity	画面移動の感度
+	Paper Space	ペーパー空間
+	Paper size	用紙サイズ
+	Paper units	用紙単位
+	Paper units per drawing unit, or a ratio such as 1:50	図面1単位あたりの用紙単位、または1:50などの比率
+	Parallel	平行線
+	Parameters Manager	パラメータ管理
+	Parametric	パラメトリック
+	Parsecs	パーセク
+	Part of CADCraft failed, and the app kept running.	一部の機能でエラーが発生しました。CADCraftは動作を継続しています。
+	Part of CADCraft keeps failing, so it can't continue.	エラーが繰り返し発生したため、処理を続行できません。
+	Password	パスワード
+	Paste	貼り付け
+	Paste Table	表を貼り付け
+	Paste as Block	ブロックとして貼り付け
+	Paste to Command Line	コマンドラインに貼り付け
+	Paste to Original Coordinates	元の座標に貼り付け
+	Path Array	パス配列複写
+	Pattern	パターン
+	Pattern name	パターン名
+	Percent	パーセント
+	Perimeter	周長
+	Period	ピリオド
+	Perpendicular	垂線
+	Phantom	二点鎖線
+	Pick a table cell	表のセルを指定
+	Pick an internal point for the new boundary	新しい境界の内側の点を指定
+	Pick center	中心を指定
+	Pick first corner of tile	タイルの1つ目のコーナーを指定
+	Pick internal point	内側の点を指定
+	Pick opposite corner of tile	タイルの対角コーナーを指定
+	Pick point	点を指定
+	Pick points	点を指定
+	Pick the side away from the cutting edge.	切断エッジから離れた側を指定してください。
+	Pick the window's corners in the drawing	図面上で窓のコーナーを指定
+	Pick two opposite corners for the tile	タイルの対角の2点を指定
+	Pick two opposite corners to define the repeating tile	対角の2点を指定して繰り返しタイルを定義
+	Pickbox size	ピックボックスサイズ
+	Pink	ピンク
+	Plan View	平面図
+	Plot	印刷
+	Plot (click: do not plot)	印刷する（クリックで印刷対象外）
+	Plot Preview	印刷プレビュー
+	Plot Settings	印刷設定
+	Plot Style Manager	印刷スタイル管理
+	Plot Style Manager...	印刷スタイル管理...
+	Plot Style...	印刷スタイル...
+	Plot Styles...	印刷スタイル...
+	Plot Window	印刷窓
+	Plot area	印刷範囲
+	Plot object lineweights	線の太さを反映して印刷
+	Plot objects with their transparency (PLOTTRANSPARENCYOVERRIDE can override it)	透過性を反映して印刷（PLOTTRANSPARENCYOVERRIDEで変更可能）
+	Plot offset	印刷オフセット
+	Plot style	印刷スタイル
+	Plot style attached to	印刷設定先
+	Plot style table	印刷スタイル表
+	Plot styles folder:	印刷スタイルフォルダ：
+	Plot styles folder: every drawing can use it	印刷スタイルフォルダ：全図面で使用可能
+	Plot table type	印刷表の種類
+	Plot transparency	透過性を印刷
+	Plotter Manager	プロッタ管理
+	Plotter Manager...	プロッタ管理...
+	Plus/minus	プラス/マイナス
+	Point	点
+	Point Filters	点フィルタ
+	Point Size	点サイズ
+	Point Style	点スタイル
+	Point Style...	点スタイル...
+	Polar	極トラッキング
+	Polar (distance < angle)	極座標（距離<角度）
+	Polar Array	円形配列複写
+	Polar Tracking	極トラッキング
+	Polar Tracking (F10)	極トラッキング(F10)
+	Polar Tracking On (F10)	極トラッキングオン(F10)
+	Polar Tracking Settings	極トラッキング設定
+	Polar angle measurement	極角度の計測
+	Polar distance	極距離
+	Polar: {distance} < {angle}°	極座標：{distance} < {angle}°
+	PolarSnap	極スナップ
+	Polygon	ポリゴン
+	Polygonal	ポリゴン
+	Polygonal Viewport	ポリゴンビューポート
+	Polyline	ポリライン
+	Polyline Edit	ポリライン編集
+	Portrait	縦
+	Position	位置
+	Position X	位置X
+	Position Y	位置Y
+	Position Z	位置Z
+	Precision	精度
+	Preferences	環境設定
+	Prefix and suffix	接頭辞と接尾辞
+	Press the keys	キーを押してください
+	Preview	プレビュー
+	Preview of: {style}	プレビュー：{style}
+	Preview of: {style} (overrides)	プレビュー：{style}（優先設定）
+	Previous	前へ
+	Previous Change	前の変更
+	Previous Drawing	前の図面
+	Previous Layer	前の画層
+	Primary Units	基本単位
+	Primitives	基本立体
+	Print	印刷
+	Print...	印刷...
+	Printer/plotter	プリンタ/プロッタ
+	Profiles	プロファイル
+	Prompt	プロンプト
+	Properties	プロパティ
+	Properties Inspector	プロパティインスペクタ
+	Properties Palette	プロパティパレット
+	Properties:	プロパティ：
+	Proxy	プロキシ
+	Purge	名前削除
+	Purple	紫
+	Putting the drawing together	図面を構成中
+	Pyramid	角錐
+	Quadrant	四半円点
+	Query Entities	図形を照会
+	Query Texts	文字を照会
+	Quick	クイック
+	Quick Dimension	クイック寸法
+	Quick Leader	クイック引出線
+	Quick Properties	クイックプロパティ
+	Quick Select	クイック選択
+	Quick Select Properties	クイック選択のプロパティ
+	Quick Select...	クイック選択...
+	QuickCalc	クイック計算
+	QuickCalc Pick	クイック計算で指定
+	Quit CADCraft	CADCraftを終了
+	Radians	ラジアン
+	Radius	半径
+	Raster Image	ラスター画像
+	Raster Image Reference...	ラスター画像参照...
+	Raster Images	ラスター画像
+	Ray	放射線
+	Read the library again	ライブラリを再読み込み
+	Read-only	読み取り専用
+	Reading objects	オブジェクトを読み込み中
+	Reading the DXF	DXFを読み込み中
+	Reading the file	ファイルを読み込み中
+	Reading the library...	ライブラリを読み込み中...
+	Real name	氏名
+	Realistic	リアリスティック
+	Realtime	リアルタイム
+	Reassociate Dimensions	寸法を再関連付け
+	Recalculate Table Formulas	表の数式を再計算
+	Recent	最近使用
+	Recent Commands	最近のコマンド
+	Recent Input	最近の入力
+	Recover...	修復...
+	Rectangle	長方形
+	Rectangular	矩形
+	Rectangular Array	矩形状配列複写
+	Rectangular snap	矩形スナップ
+	Red	赤
+	Red, Green, Blue	赤、緑、青
+	Red,Green,Blue	赤,緑,青
+	Redo	やり直し
+	Redo (⇧⌘Z)	やり直し(⇧⌘Z)
+	Redraw	再描画
+	Reference Manager	参照管理
+	Reference Name	参照名
+	Reference Nesting Levels	参照のネスト階層
+	References: {n}	参照：{n}
+	Refresh	最新の情報に更新
+	Regen	再作図
+	Regen All	すべて再作図
+	Region	リージョン
+	Region/Mass Properties	リージョン/マスプロパティ
+	Reinitialize	再初期化
+	Relative	相対
+	Relative to last segment	直前の線分を基準
+	Release the 3D mouse to calibrate its resting position	3Dマウスから手を離して静止位置を調整
+	Reload	再読み込み
+	Reload All	すべて再ロード
+	Remember this plot style table for Model	この印刷スタイル表をモデル用に記憶
+	Remove	除去
+	Remove Leader	引出線を削除
+	Remove Style Overrides	スタイル優先設定を解除
+	Remove Vertex	頂点を削除
+	Remove from Working Set	作業セットから除去
+	Remove from the list	一覧から削除
+	Remove objects	オブジェクトを除去
+	Remove the viewport override	VPの優先設定を解除
+	Rename	名前変更
+	Rename Dimension Style	寸法スタイル名変更
+	Rename Layer	画層名変更
+	Rename Layer State	画層状態名変更
+	Rename Layout	レイアウト名変更
+	Rename Text Style	文字スタイル名変更
+	Rename {name}	{name}の名前を変更
+	Rename...	名前変更...
+	Render	レンダリング
+	Repeat Placement	繰り返し配置
+	Repeat last command	直前のコマンドを繰り返す
+	Repeat {command}	{command}を繰り返す
+	Replace	置換
+	Replace All	すべて置換
+	Replace Block...	ブロック置換...
+	Replace with:	置換文字列：
+	Replacement text	置換後の文字列
+	Replaces the shortcut of {commands}	{commands}のショートカットを置換
+	Requires a point (x,y, @dx,dy or @d<a).	点を指定してください(x,y、@dx,dy、@d<a)。
+	Reset	リセット
+	Reset Palettes	パレットをリセット
+	Reset Panel Layout	パネル配置をリセット
+	Reset keeps the interface language.	リセットしても表示言語は維持されます。
+	Reset the scale list to the defaults?	尺度一覧を既定値に戻しますか？
+	Reset to Defaults	既定値に戻す
+	Restore	復元
+	Restore Layer State	画層状態を復元
+	Results	結果
+	Reverse	反転
+	Reverse direction	方向を反転
+	Reverse the order	順序を反転
+	Reverse zoom direction	ズーム方向を反転
+	Revision Cloud	雲マーク
+	Revolve	回転体
+	Right	右
+	Right angle	直角
+	Right-Click Customization	右クリックのカスタマイズ
+	Right-Click Customization...	右クリックのカスタマイズ...
+	Rotate	回転
+	Rotate arrayed items?	配列項目を回転しますか？
+	Rotate arrayed objects?	配列するオブジェクトを回転しますか？
+	Rotate items	項目を回転
+	Rotation	回転角
+	Rotation angle	回転角度
+	Row elevation	行の高さ
+	Row spacing	行間隔
+	Rows	行
+	Run ALIASEDIT with the file's contents using its text parameter.	ファイル内容をtextパラメータに指定してALIASEDITを実行してください。
+	Run Script...	スクリプト実行...
+	S	S
+	SE Isometric	南東等角図
+	SVG drawings (SVG, SVGZ)	SVG図面(SVG,SVGZ)
+	SW Isometric	南西等角図
+	Sample output	出力例
+	Save	保存
+	Save (⌘S)	保存(⌘S)
+	Save Anyway	そのまま保存
+	Save As	名前を付けて保存
+	Save As and Export will write DXF and DWG files as version {version}	「名前を付けて保存」と「書き出し」ではDXFとDWGをバージョン{version}で保存します
+	Save As keeps both: this drawing goes to a new file and the file on disk stays as it is.	「名前を付けて保存」で別のファイルに保存すると、既存のファイルも維持できます。
+	Save As...	名前を付けて保存...
+	Save Block	ブロックを保存
+	Save Block As	ブロックに名前を付けて保存
+	Save Changes	変更を保存
+	Save Layer State	画層状態を保存
+	Save Layout as Template	レイアウトをテンプレートとして保存
+	Save Reference Edits	参照編集を保存
+	Save State	状態を保存
+	Save alias	別名を保存
+	Save as New Style...	新規スタイルとして保存...
+	Save cancelled: the drawing is no longer saved to {path}. Save again to check the file it uses now.	保存先が{path}から変更されたためキャンセルしました。再度保存して現在の保存先を確認してください。
+	Save cancelled: {path} was not changed.	保存をキャンセルしました。{path}に変更はありません。
+	Save changes to array?	配列の変更を保存しますか？
+	Save changes to block "{name}"?	ブロック「{name}」の変更を保存しますか？
+	Save changes to {name}?	{name}の変更を保存しますか？
+	Save in	保存先
+	Save layer settings with views?	ビューと画層設定を一緒に保存しますか？
+	Save new drawings as	新規図面の保存形式
+	Save pattern	パターンを保存
+	Save these settings in the layout's page setup	設定をレイアウトのページ設定に保存
+	Save to current style	現在のスタイルに保存
+	Save your work and restart CADCraft.	作業内容を保存し、CADCraftを再起動してください。
+	Save your work and restart CADCraft. Recovery copies are offered at the next start if needed.	作業内容を保存し、CADCraftを再起動してください。必要に応じて次回起動時に復旧できます。
+	Save your work. Autosave tries again after the SAVETIME interval; its folder is in Options.	作業内容を保存してください。SAVETIMEの間隔で再試行します。保存先は「オプション」で確認できます。
+	Saved Path	保存パス
+	Saved in the plot styles folder. A layout that chooses it takes a copy into the drawing; later changes to the file don't reach that copy.	印刷スタイルフォルダに保存されています。レイアウトで選択すると図面にコピーされ、その後のファイルの変更は反映されません。
+	Saved model space configurations to place in this layout	このレイアウトに配置する保存済みモデル空間設定
+	Saving writes {file}	保存先：{file}
+	Saving {name} will remove content	{name}を保存すると一部の内容が失われます
+	Scale	尺度
+	Scale List...	尺度一覧...
+	Scale Text	文字尺度変更
+	Scale factor	尺度係数
+	Scale objects based on alignment points?	位置合わせの点に応じて尺度を変更しますか？
+	Scientific	指数表記
+	Screen magnifiers, screen readers and recorders follow the system cursor.	拡大鏡、スクリーンリーダー、録画ツールはシステムカーソルを追跡します。
+	Screening	濃淡度
+	Search for layer	画層を検索
+	Search for parameter	パラメータを検索
+	Search for pattern	パターンを検索
+	Searches the current space.	現在の空間を検索します。
+	Second and next points:	2点目以降：
+	Second point of mid	中間点を求める2点目
+	Select	選択
+	Select 2D polyline	2Dポリラインを選択
+	Select All	すべて選択
+	Select Color	色を選択
+	Select Objects	オブジェクトを選択
+	Select Similar	類似選択
+	Select a 2D polyline.	2Dポリラインを選択してください。
+	Select a block	ブロックを選択
+	Select a block or xref reference.	ブロック参照または外部参照を選択してください。
+	Select a block reference	ブロック参照を選択
+	Select a block reference.	ブロック参照を選択してください。
+	Select a block.	ブロックを選択してください。
+	Select a circle or arc.	円または円弧を選択してください。
+	Select a closed polyline	閉じたポリラインを選択
+	Select a closed polyline, circle, ellipse or closed spline.	閉じたポリライン、円、楕円または閉じたスプラインを選択してください。
+	Select a closed polyline.	閉じたポリラインを選択してください。
+	Select a content type	内容の種類を選択
+	Select a curve as the path.	パスにする曲線を選択してください。
+	Select a dimension	寸法を選択
+	Select a dimension constraint type	寸法拘束の種類を選択
+	Select a dimension.	寸法を選択してください。
+	Select a leader type	引出線の種類を選択
+	Select a line object	線分を選択
+	Select a line object.	線分を選択してください。
+	Select a line or an arc.	線分または円弧を選択してください。
+	Select a line or polyline segment	線分またはポリラインのセグメントを選択
+	Select a line, arc or open polyline.	線分、円弧または開いたポリラインを選択してください。
+	Select a line, arc, circle, polyline, ellipse or spline as the path.	パスにする線分、円弧、円、ポリライン、楕円またはスプラインを選択してください。
+	Select a line, circle, arc or polyline segment.	線分、円、円弧またはポリラインのセグメントを選択してください。
+	Select a line, polyline segment or ellipse	線分、ポリラインのセグメントまたは楕円を選択
+	Select a line.	線分を選択してください。
+	Select a linear or aligned dimension.	長さ寸法または平行寸法を選択してください。
+	Select a multileader	マルチ引出線を選択
+	Select a multileader.	マルチ引出線を選択してください。
+	Select a multiline.	マルチラインを選択してください。
+	Select a polyline segment.	ポリラインのセグメントを選択してください。
+	Select a polyline.	ポリラインを選択してください。
+	Select a table	表を選択
+	Select a text object with the height to match	高さの基準にする文字を選択
+	Select a text, mtext, attribute definition or dimension.	文字、マルチテキスト、属性定義または寸法を選択してください。
+	Select a text, mtext, multileader, attribute definition or dimension.	文字、マルチテキスト、マルチ引出線、属性定義または寸法を選択してください。
+	Select a viewport	ビューポートを選択
+	Select a viewport.	ビューポートを選択してください。
+	Select an annotation object	注釈を選択
+	Select an annotation object or	注釈を選択、または
+	Select an arc or circle	円弧または円を選択
+	Select an arc, circle or ellipse	円弧、円または楕円を選択
+	Select an arc, circle or line.	円弧、円または線分を選択してください。
+	Select an arc, circle or polyline arc.	円弧、円またはポリラインの円弧部分を選択してください。
+	Select an arc.	円弧を選択してください。
+	Select an item in array to replace	置換する配列項目を選択
+	Select an object	オブジェクトを選択
+	Select an object on the layer to be frozen	フリーズする画層上のオブジェクトを選択
+	Select an object on the layer to be locked	ロックする画層上のオブジェクトを選択
+	Select an object on the layer to be made current	現在に設定する画層上のオブジェクトを選択
+	Select an object on the layer to be turned off	非表示にする画層上のオブジェクトを選択
+	Select an object on the layer to be unlocked	ロック解除する画層上のオブジェクトを選択
+	Select an object to change	変更するオブジェクトを選択
+	Select an object to change or	変更対象を選択、または
+	Select an object to copy	複写するオブジェクトを選択
+	Select an object to measure	計測対象を選択
+	Select an object to measure or	計測対象を選択、または
+	Select an object.	オブジェクトを選択してください。
+	Select an open curve.	開いた曲線を選択してください。
+	Select an open line, arc, polyline, ellipse arc or spline.	開いた線分、円弧、ポリライン、楕円弧またはスプラインを選択してください。
+	Select annotative objects	異尺度対応オブジェクトを選択
+	Select arc or circle	円弧または円を選択
+	Select arc or polyline arc segment	円弧またはポリラインの円弧部分を選択
+	Select arc style	円弧スタイルを選択
+	Select arc, circle, line	円弧、円、線分を選択
+	Select arcs to join to source	元の図形に結合する円弧を選択
+	Select array	配列を選択
+	Select at least two objects to join.	結合するオブジェクトを2つ以上選択してください。
+	Select attributes	属性を選択
+	Select base dimension	基準寸法を選択
+	Select base point of replacement objects	置換後のオブジェクトの基点を選択
+	Select block reference	ブロック参照を選択
+	Select boundaries to remove	削除する境界を選択
+	Select boundary edges ...	境界エッジを選択...
+	Select boundary objects (Enter finds them)	境界を選択（Enterで自動検出）
+	Select circle or arc to add center mark	中心マークを付ける円または円弧を選択
+	Select clipping object	クリップ用オブジェクトを選択
+	Select closed boundary objects to add	追加する閉じた境界を選択
+	Select closed objects (regions, closed polylines, circles).	閉じた図形（リージョン、閉じたポリライン、円）を選択してください。
+	Select cutting edges ...	切断エッジを選択...
+	Select destination object(s)	コピー先のオブジェクトを選択
+	Select dimension	寸法を選択
+	Select dimension to add jog	折り曲げを追加する寸法を選択
+	Select dimension to add/remove break	マスクを追加/削除する寸法を選択
+	Select dimensions to space	間隔を調整する寸法を選択
+	Select dominant viewport	基準ビューポートを選択
+	Select elliptical arcs to join to source	元の図形に結合する楕円弧を選択
+	Select exactly one cutting edge.	切断エッジを1つだけ選択してください。
+	Select first line	1本目の線分を選択
+	Select first line or arc	1つ目の線分または円弧を選択
+	Select first mline	1本目のマルチラインを選択
+	Select first object	1つ目のオブジェクトを選択
+	Select first object or	1つ目のオブジェクトを選択、または
+	Select first point	1点目を選択
+	Select geometry to dimension	寸法を記入する図形を選択
+	Select grip	グリップを選択
+	Select grip or <edit the hot grips>	グリップを選択、または<選択済みグリップを編集>
+	Select grip to edit array	配列編集用グリップを選択
+	Select group	グループを選択
+	Select hatch object	ハッチングを選択
+	Select item in array	配列内の項目を選択
+	Select jog to remove	削除する折り曲げを選択
+	Select mline	マルチラインを選択
+	Select multileader to align to or [Options]	整列基準のマルチ引出線を選択、または[Options]
+	Select nested objects to copy	複写するネストオブジェクトを選択
+	Select nested objects to copy or	複写するネストオブジェクトを選択、または
+	Select nesting level	ネスト階層を選択
+	Select new datum point	新しい基準点を選択
+	Select object	オブジェクトを選択
+	Select object on layer to delete	削除する画層上のオブジェクトを選択
+	Select object on layer to merge	統合する画層上のオブジェクトを選択
+	Select object on target layer	対象画層のオブジェクトを選択
+	Select object to align UCS	UCSを合わせるオブジェクトを選択
+	Select object to break dimension	寸法をマスクするオブジェクトを選択
+	Select object to clip viewport	VPのクリップに使うオブジェクトを選択
+	Select object to count or [List/Spaces]	集計対象を選択、または[List/Spaces]
+	Select object to dimension	寸法記入対象を選択
+	Select object to divide	等分するオブジェクトを選択
+	Select object to extend or release Shift to trim	延長対象を選択（Shiftを離すとトリム）
+	Select object to extend or shift-select to trim	延長するオブジェクトを選択（Shiftでトリム）
+	Select object to measure	計測対象を選択
+	Select object to offset	オフセットするオブジェクトを選択
+	Select object to trim or release Shift to extend	トリム対象を選択（Shiftを離すと延長）
+	Select object to trim or shift-select to extend	トリムするオブジェクトを選択（Shiftで延長）
+	Select object: 	オブジェクトを選択：
+	Select objects	オブジェクトを選択
+	Select objects (crossing window first corner)	オブジェクトを選択（交差窓の1点目）
+	Select objects first	先にオブジェクトを選択
+	Select objects first, then choose a command	オブジェクトを選択してからコマンドを指定
+	Select objects or	オブジェクトを選択、または
+	Select objects to add to the group	グループに追加するオブジェクトを選択
+	Select objects to array.	配列複写するオブジェクトを選択してください。
+	Select objects to erase or	削除対象を選択、または
+	Select objects to join to the spline	スプラインに結合するオブジェクトを選択
+	Select objects to remove from the group	グループから除くオブジェクトを選択
+	Select objects to stretch by crossing-window or crossing-polygon...	交差窓または交差ポリゴンでストレッチするオブジェクトを選択...
+	Select objects:	オブジェクトを選択：
+	Select one polyline (Multiple is available through the JSON form).	ポリラインを1つ選択してください（複数選択はJSON形式でMultipleを使用）。
+	Select path curve	パス曲線を選択
+	Select point	点を選択
+	Select point or object	点またはオブジェクトを選択
+	Select polyline	ポリラインを選択
+	Select polyline or	ポリラインを選択、または
+	Select reference	参照を選択
+	Select reference objects	参照オブジェクトを選択
+	Select regions to subtract ..	差し引くリージョンを選択..
+	Select regions to subtract from ..	差し引かれるリージョンを選択..
+	Select replacement objects	置換後のオブジェクトを選択
+	Select second line	2本目の線分を選択
+	Select second line or shift-select to apply corner	2本目の線分を選択（Shiftで角を作成）
+	Select second mline	2本目のマルチラインを選択
+	Select second object	2つ目のオブジェクトを選択
+	Select second object or shift-select to apply corner	2つ目のオブジェクトを選択（Shiftで角を作成）
+	Select second point	2点目を選択
+	Select source object	コピー元を選択
+	Select spline	スプラインを選択
+	Select spline-fit polylines to convert	変換するスプラインフィットポリラインを選択
+	Select symmetry line	対称軸を選択
+	Select the cutting edge (line, arc, circle, ellipse, polyline or spline)	切断エッジを選択（線分、円弧、円、楕円、ポリライン、スプライン）
+	Select two points	2点を選択
+	Select using two clicks only	2回のクリックのみで選択
+	Select viewport to clip	クリップするビューポートを選択
+	Select viewport to join	結合するビューポートを選択
+	Select viewports	ビューポートを選択
+	Select xref	外部参照を選択
+	Selected Objects Effect	選択オブジェクトの効果
+	Selection	選択
+	Selection Area Effect	選択領域の効果
+	Selection Cycling	選択の循環
+	Selection Preview Effect	選択プレビュー効果
+	Selection Preview Filter	選択プレビューフィルタ
+	Selection area opacity:	選択領域の不透明度：
+	Selection color	選択色
+	Selection effect color	選択効果の色
+	Selection modes	選択モード
+	Selection preview	選択プレビュー
+	Send Hatches to Back	ハッチングを最背面へ
+	Send Under Objects	指定オブジェクトの背面へ
+	Send to Back	最背面へ移動
+	Services	サービス
+	Set Current	現在に設定
+	Set Current Dimension Style	現在の寸法スタイルに設定
+	Set Current Text Style	現在の文字スタイルに設定
+	Set Current Viewport	現在のビューポートに設定
+	Set Dynamic Property	ダイナミックプロパティを設定
+	Set Layer Properties	画層プロパティを設定
+	Set Properties	プロパティを設定
+	Set Table Cell	表のセルを設定
+	Set Table Cell Style	表セルスタイルを設定
+	Set Variable	変数設定
+	Set View	ビュー設定
+	Set by text style "{style}", which has a fixed height. Give the style a height of 0 to use the dimension text height.	文字スタイル「{style}」の高さが固定されています。寸法値の高さを使用するにはスタイルの高さを0にします。
+	Settings	設定
+	Settings...	設定...
+	Shaded	シェーディング
+	Shaded with Edges	エッジ付きシェーディング
+	Shades of Gray	グレー階調
+	Shape	シェイプ
+	Share	共有
+	Share...	共有...
+	Sheet Books to PDF...	シートブックをPDFに変換...
+	Shortcut Menu	ショートカットメニュー
+	Shortcut Menu: always enabled	ショートカットメニュー：常に有効
+	Shortcut Menu: enabled when command options are present	ショートカットメニュー：コマンドにオプションがある場合に有効
+	Show	表示
+	Show All	すべて表示
+	Show All Constraint Bars	全拘束バーを表示
+	Show All Dynamic Dimensions	全ダイナミック寸法を表示
+	Show Annotative Objects	異尺度対応オブジェクトを表示
+	Show Layer List	画層一覧を表示
+	Show Quick Properties for selected objects	選択したオブジェクトのクイックプロパティを表示
+	Show System Cursor	システムカーソルを表示
+	Show a basic title bar for the window buttons above CADCraft's own. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme.	CADCraftの上にウィンドウ操作用タイトルバーを表示します。GNOMEではアプリのタイトルバーが描画されないためテーマは反映されません。
+	Show and hide the tools of this category	このカテゴリのツールの表示を切り替え
+	Show command prompting near the crosshairs	十字カーソル付近にプロンプトを表示
+	Show constraint bars	拘束バーを表示
+	Show dynamic constraints	ダイナミック拘束を表示
+	Show grips	グリップを表示
+	Show in Tool Sets	ツールセットに表示
+	Show/Hide Lineweight	線の太さを表示/非表示
+	Show/Hide Transparency	透過性表示切替
+	Single Line Text	単一行文字
+	Single Point	単一点
+	Single...	単一...
+	Sketchy	スケッチ風
+	Skipped: {why}	スキップ：{why}
+	Small	小
+	Small Icons	小アイコン
+	Smooth	スムーズ
+	Snap	スナップ
+	Snap Mode	スナップモード
+	Snap Mode (F9)	スナップモード(F9)
+	Snap On (F9)	スナップオン(F9)
+	Snap Overrides	スナップ優先設定
+	Snap X spacing	スナップX間隔
+	Snap and Grid	スナップとグリッド
+	Snap type	スナップの種類
+	Snap, grid, polar tracking and Dynamic Input:	スナップ、グリッド、極トラッキング、ダイナミック入力：
+	Solid	ソリッド
+	Solid Editing	ソリッド編集
+	Some of these dimensions take their text height from a fixed-height text style.	一部の寸法では高さが固定された文字スタイルを使用しています。
+	Sort	並べ替え
+	Sort text top-down?	文字を上から順に並べますか？
+	Source	書き出し元
+	Space	空白
+	Spacing	間隔
+	Specified origin	指定原点
+	Specify X scale factor	X尺度係数を指定
+	Specify Y scale factor	Y尺度係数を指定
+	Specify Z scale factor	Z尺度係数を指定
+	Specify Z scale factor or	Z尺度係数を指定、または
+	Specify a fit tolerance	フィット許容差を指定
+	Specify a point	点を指定
+	Specify a point on the arc	円弧上の点を指定
+	Specify a point on the spline <exit>	スプライン上の点を指定<exit>
+	Specify a precision	精度を指定
+	Specify a scale for the hatch pattern	ハッチングパターンの尺度を指定
+	Specify a second extension line origin	2本目の寸法補助線の起点を指定
+	Specify a spacing between the lines	線の間隔を指定
+	Specify an angle for the hatch lines	ハッチング線の角度を指定
+	Specify an angle for the hatch pattern	ハッチングパターンの角度を指定
+	Specify angle end point	角度の終点を指定
+	Specify angle for dimension text	寸法値の角度を指定
+	Specify angle of dimension line	寸法線の角度を指定
+	Specify angle of dimension text	寸法値の角度を指定
+	Specify angle start point	角度の始点を指定
+	Specify angle vertex	角の頂点を指定
+	Specify angle vertex point	角の頂点を指定
+	Specify arc length dimension location	弧長寸法の位置を指定
+	Specify axis endpoint of ellipse	楕円の軸の端点を指定
+	Specify base diameter	底面直径を指定
+	Specify base point	基点を指定
+	Specify base point of objects	オブジェクトの基点を指定
+	Specify base point or	基点を指定、または
+	Specify base point or displacement (drag with the middle mouse button for realtime pan)	基点または移動量を指定（マウス中ボタンのドラッグで画面移動）
+	Specify base radius	底面半径を指定
+	Specify base radius or	底面半径を指定、または
+	Specify block attachment	ブロックのアタッチ位置を指定
+	Specify bottom-center point of text	文字の下中央を指定
+	Specify bottom-left point of text	文字の左下を指定
+	Specify bottom-right point of text	文字の右下を指定
+	Specify break point	分割点を指定
+	Specify center location override	代替中心位置を指定
+	Specify center of donut	ドーナツの中心を指定
+	Specify center of ellipse	楕円の中心を指定
+	Specify center of isocircle	アイソメ円の中心を指定
+	Specify center of polygon	ポリゴンの中心を指定
+	Specify center of view box	ビュー枠の中心を指定
+	Specify center point	中心点を指定
+	Specify center point for circle	円の中心点を指定
+	Specify center point for rectangle	長方形の中心点を指定
+	Specify center point of arc	円弧の中心点を指定
+	Specify center point of array	配列の中心点を指定
+	Specify center point of base	底面中心を指定
+	Specify center point of text	文字の中心点を指定
+	Specify chamfer angle from the first line	1本目の線分からの面取り角度を指定
+	Specify chamfer length on the first line	1本目の線分の面取り長さを指定
+	Specify change point	変更点を指定
+	Specify clipping boundary or select invert option	クリップ境界を指定、または反転を選択
+	Specify collected multileader location or [Vertical/Horizontal/Wrap]	まとめたマルチ引出線の位置を指定、または[Vertical/Horizontal/Wrap]
+	Specify column height	列の高さを指定
+	Specify column width	列幅を指定
+	Specify control point	制御点を指定
+	Specify control point <exit>	制御点を指定<exit>
+	Specify corner of viewport	ビューポートのコーナーを指定
+	Specify corner of window, enter a scale factor (nX or nXP)	窓のコーナーを指定、または尺度係数を入力(nXまたはnXP)
+	Specify diameter	直径を指定
+	Specify diameter of circle	円の直径を指定
+	Specify diameter of isocircle	アイソメ円の直径を指定
+	Specify dimension arc line location	寸法円弧の位置を指定
+	Specify dimension line location	寸法線の位置を指定
+	Specify dimension line position	寸法線の位置を指定
+	Specify direction	方向を指定
+	Specify direction (first point)	方向を指定（1点目）
+	Specify direction (second point)	方向を指定（2点目）
+	Specify direction of chord for arc	円弧の弦の方向を指定
+	Specify direction of vertex tangent	頂点の接線方向を指定
+	Specify displacement	移動量を指定
+	Specify displacement base point	移動の基点を指定
+	Specify distance between columns (|||)	列間隔を指定(|||)
+	Specify distance between turns	らせんのピッチを指定
+	Specify distance to other axis	もう一方の軸までの距離を指定
+	Specify end angle	終了角度を指定
+	Specify end parameter	終了パラメータを指定
+	Specify end point of arc	円弧の終点を指定
+	Specify end point of arc (hold Ctrl to switch direction)	円弧の終点を指定（Ctrlで方向を切替）
+	Specify end point or length change	終点または長さの増分を指定
+	Specify end tangent	終点の接線を指定
+	Specify ending half-width	終点半幅を指定
+	Specify ending width	終点幅を指定
+	Specify ending width for next segment	次のセグメントの終点幅を指定
+	Specify endpoint of arc	円弧の終点を指定
+	Specify endpoint of axis	軸の端点を指定
+	Specify endpoint of line	線分の終点を指定
+	Specify endpoint of the arc	円弧の終点を指定
+	Specify existing fit point <exit>	既存のフィット点を指定<exit>
+	Specify feature location	形体位置を指定
+	Specify fillet radius	フィレット半径を指定
+	Specify fillet radius for rectangles	長方形のフィレット半径を指定
+	Specify first angle endpoint	角度の1つ目の端点を指定
+	Specify first break point	1つ目の分割点を指定
+	Specify first chamfer distance	1つ目の面取り距離を指定
+	Specify first chamfer distance for rectangles	長方形の1つ目の面取り距離を指定
+	Specify first constraint point	1つ目の拘束点を指定
+	Specify first corner	1つ目のコーナーを指定
+	Specify first corner of the model area to show in the layout, or press ENTER for the whole drawing	レイアウトに表示するモデル領域の1点目を指定（図面全体はENTER）
+	Specify first corner of the unit cell	単位セルの1つ目のコーナーを指定
+	Specify first corner point	1つ目のコーナーを指定
+	Specify first destination point	1点目の変換先を指定
+	Specify first end point of circle's diameter	直径の1つ目の端点を指定
+	Specify first endpoint of edge	辺の1つ目の端点を指定
+	Specify first extension line origin	1本目の寸法補助線の起点を指定
+	Specify first fence point	フェンスの始点を指定
+	Specify first leader point,	引出線の始点を指定、
+	Specify first point	1点目を指定
+	Specify first point for arc length dimension	弧長寸法の1点目を指定
+	Specify first point for breakline	破断線の1点目を指定
+	Specify first point of first line	1本目の線分の1点目を指定
+	Specify first point of mirror line	鏡像線の1点目を指定
+	Specify first point of second line	2本目の線分の1点目を指定
+	Specify first point on circle	円周上の1点目を指定
+	Specify first point on circle: _tan to	円周上の1点目を指定：_tan to
+	Specify first point or [Options]	1点目を指定、または[Options]
+	Specify first polygon point	ポリゴンの1点目を指定
+	Specify first source point	1点目の変換元を指定
+	Specify fit point	フィット点を指定
+	Specify fourth point or	4点目を指定、または
+	Specify gutter width	段間隔を指定
+	Specify height	高さを指定
+	Specify helix height	らせんの高さを指定
+	Specify helix height or	らせんの高さを指定、または
+	Specify included angle	中心角を指定
+	Specify included angle for arc	円弧の中心角を指定
+	Specify insertion base point	挿入基点を指定
+	Specify insertion point	挿入位置を指定
+	Specify insertion point of the table	表の挿入位置を指定
+	Specify inside diameter of donut	ドーナツの内径を指定
+	Specify jog location	折り曲げ位置を指定
+	Specify jog location (or press ENTER)	折り曲げ位置を指定（またはENTER）
+	Specify key point on replacement objects to use as base point	置換後のオブジェクト上で基点にする点を指定
+	Specify key point on source objects to use as base point	元のオブジェクト上で基点にする点を指定
+	Specify leader arrowhead location	引出線の矢印位置を指定
+	Specify leader arrowhead location or [Remove leaders]	引出線の矢印位置を指定、または[Remove leaders]
+	Specify leader endpoint	引出線の終点を指定
+	Specify leader landing location	引出線の参照線位置を指定
+	Specify leader start point	引出線の始点を指定
+	Specify leaders to remove	削除する引出線を指定
+	Specify leaders to remove or [Add leaders]	削除する引出線を指定、または[Add leaders]
+	Specify length for rectangles	長方形の長さを指定
+	Specify length of chord	弦の長さを指定
+	Specify length of line	線分の長さを指定
+	Specify length of segment	セグメント長を指定
+	Specify line width for rectangles	長方形の線幅を指定
+	Specify linetype name	線種名を指定
+	Specify location for break symbol	破断記号の位置を指定
+	Specify location for new vertex	新しい頂点の位置を指定
+	Specify location of the block	ブロックの位置を指定
+	Specify location of the text	文字の位置を指定
+	Specify lower left corner of window	窓の左下を指定
+	Specify maximum length of arc	円弧の最大長さを指定
+	Specify middle point of text	文字の中央を指定
+	Specify middle-left point of text	文字の左中央を指定
+	Specify middle-right point of text	文字の右中央を指定
+	Specify minimum length of arc	円弧の最小長さを指定
+	Specify new angle	新しい角度を指定
+	Specify new block insertion point	ブロックの新しい挿入位置を指定
+	Specify new block rotation angle	ブロックの新しい回転角を指定
+	Specify new circle radius	新しい円の半径を指定
+	Specify new elevation	新しい高度を指定
+	Specify new end point	新しい終点を指定
+	Specify new fit point <exit>	新しいフィット点を指定<exit>
+	Specify new height	新しい高さを指定
+	Specify new length	新しい長さを指定
+	Specify new linetype scale	新しい線種尺度を指定
+	Specify new location	新しい位置を指定
+	Specify new location for dimension text	寸法値の新しい位置を指定
+	Specify new location for marked vertex	マークした頂点の新しい位置を指定
+	Specify new origin point	新しい原点を指定
+	Specify new point on spline <exit>	スプライン上の新しい点を指定<exit>
+	Specify new rotation angle	新しい回転角を指定
+	Specify new text insertion point	文字の新しい挿入位置を指定
+	Specify new thickness	新しい厚さを指定
+	Specify new vertex point	新しい頂点を指定
+	Specify new width for all segments	全セグメントの新しい幅を指定
+	Specify next fence point	次のフェンス点を指定
+	Specify next point	次の点を指定
+	Specify number of columns	列数を指定
+	Specify offset distance	オフセット距離を指定
+	Specify offset distance or	オフセット距離を指定、または
+	Specify opposite corner	対角コーナーを指定
+	Specify opposite corner point	対角コーナーを指定
+	Specify origin of UCS	UCSの原点を指定
+	Specify other corner	もう一方のコーナーを指定
+	Specify other corner point	もう一方のコーナーを指定
+	Specify other endpoint of axis	軸のもう一方の端点を指定
+	Specify outside diameter of donut	ドーナツの外径を指定
+	Specify point	点を指定
+	Specify point location	点の位置を指定
+	Specify point on X-axis	X軸上の点を指定
+	Specify point on object for first tangent of circle	円の1つ目の接点をオブジェクト上で指定
+	Specify point on object for second tangent of circle	円の2つ目の接点をオブジェクト上で指定
+	Specify point on side to offset	オフセットする側の点を指定
+	Specify point on the XY plane	XY平面上の点を指定
+	Specify quadrant	四半円を指定
+	Specify radius	半径を指定
+	Specify radius of arc	円弧の半径を指定
+	Specify radius of circle	円の半径を指定
+	Specify radius of isocircle	アイソメ円の半径を指定
+	Specify reference angle	参照角度を指定
+	Specify reference length	参照長さを指定
+	Specify right endpoint of text baseline	文字基準線の右端を指定
+	Specify rotation angle	回転角度を指定
+	Specify rotation angle about Z axis	Z軸回りの回転角を指定
+	Specify rotation angle of text	文字の回転角を指定
+	Specify rotation angle or	回転角度を指定、または
+	Specify rotation around major axis	長軸回りの回転角を指定
+	Specify scale factor	尺度係数を指定
+	Specify scale factor for XYZ axes	XYZ軸の尺度係数を指定
+	Specify second angle endpoint	角度の2つ目の端点を指定
+	Specify second break point	2つ目の分割点を指定
+	Specify second chamfer distance	2つ目の面取り距離を指定
+	Specify second chamfer distance for rectangles	長方形の2つ目の面取り距離を指定
+	Specify second constraint point	2つ目の拘束点を指定
+	Specify second destination point	2点目の変換先を指定
+	Specify second end point of circle's diameter	直径の2つ目の端点を指定
+	Specify second endpoint of edge	辺の2つ目の端点を指定
+	Specify second extension line origin	2本目の寸法補助線の起点を指定
+	Specify second point	2点目を指定
+	Specify second point for arc length dimension	弧長寸法の2点目を指定
+	Specify second point for breakline	破断線の2点目を指定
+	Specify second point of arc	円弧の2点目を指定
+	Specify second point of first line	1本目の線分の2点目を指定
+	Specify second point of mirror line	鏡像線の2点目を指定
+	Specify second point of second line	2本目の線分の2点目を指定
+	Specify second point on arc	円弧上の2点目を指定
+	Specify second point on circle	円周上の2点目を指定
+	Specify second point on circle: _tan to	円周上の2点目を指定：_tan to
+	Specify second point or <use first point as displacement>	2点目を指定、または<1点目を移動量として使用>
+	Specify second point: 	2点目を指定：
+	Specify second source point	2点目の変換元を指定
+	Specify side to offset	オフセット側を指定
+	Specify size of view box	ビュー枠のサイズを指定
+	Specify spacing	間隔を指定
+	Specify start angle	開始角度を指定
+	Specify start parameter	開始パラメータを指定
+	Specify start point	始点を指定
+	Specify start point of arc	円弧の始点を指定
+	Specify start point of polyline	ポリラインの始点を指定
+	Specify start point of text	文字の始点を指定
+	Specify start tangent	始点の接線を指定
+	Specify starting half-width	始点半幅を指定
+	Specify starting width	始点幅を指定
+	Specify starting width for next segment	次のセグメントの始点幅を指定
+	Specify tangent direction for the start point of arc	円弧の始点での接線方向を指定
+	Specify temporary OTRACK point	一時OTRACK点を指定
+	Specify text height	文字高さを指定
+	Specify text width	文字幅を指定
+	Specify the angle between items	項目間の角度を指定
+	Specify the angle to fill (+=ccw, -=cw)	配列の全体角度を指定（+反時計回り、-時計回り）
+	Specify the distance between columns	列間隔を指定
+	Specify the distance between columns (|||)	列間隔を指定(|||)
+	Specify the distance between levels	レベル間隔を指定
+	Specify the distance between rows	行間隔を指定
+	Specify the distance between the first and last column	最初と最後の列の間隔を指定
+	Specify the distance between the first and last level	最初と最後のレベルの間隔を指定
+	Specify the distance between the first and last row	最初と最後の行の間隔を指定
+	Specify the elevation for rectangles	長方形の高度を指定
+	Specify the incrementing elevation between rows	行ごとの高度の増分を指定
+	Specify the new angle	新しい角度を指定
+	Specify the pattern origin	パターン原点を指定
+	Specify the reference angle	参照角度を指定
+	Specify the side to trim on	トリムする側を指定
+	Specify the tangent direction for the start point of arc	円弧の始点での接線方向を指定
+	Specify thickness for rectangles	長方形の厚さを指定
+	Specify third point	3点目を指定
+	Specify third point on circle	円周上の3点目を指定
+	Specify third point on circle: _tan to	円周上の3点目を指定：_tan to
+	Specify third source point or <continue>	3点目の変換元を指定、または<continue>
+	Specify through point	通過点を指定
+	Specify tolerance	許容差を指定
+	Specify top diameter	上面直径を指定
+	Specify top radius	上面半径を指定
+	Specify top radius or	上面半径を指定、または
+	Specify top-center point of text	文字の上中央を指定
+	Specify top-left point of text	文字の左上を指定
+	Specify top-right point of text	文字の右上を指定
+	Specify total angle	全体角度を指定
+	Specify total length	全長を指定
+	Specify total length or	全長を指定、または
+	Specify total width	全幅を指定
+	Specify upper right corner of window	窓の右上を指定
+	Specify view twist angle	ビューの回転角を指定
+	Specify width	幅を指定
+	Specify width for rectangles	長方形の幅を指定
+	Specify zoom scale factor	ズーム倍率を指定
+	Spelling	スペルチェック
+	Sphere	球
+	Spherical	球面
+	Spline	スプライン
+	Spline Edit	スプライン編集
+	Stack (type 1/2 then select)	スタック（1/2と入力して選択）
+	Standard	標準
+	Start	スタート
+	Start Width	始点幅
+	Start X	始点X
+	Start Y	始点Y
+	Start angle	開始角度
+	Start from	作成元
+	Start with	基準スタイル
+	Start, Center, Angle	始点、中心、角度
+	Start, Center, End	始点、中心、終点
+	Start, Center, Length	始点、中心、長さ
+	Start, End, Angle	始点、終点、角度
+	Start, End, Direction	始点、終点、方向
+	Start, End, Radius	始点、終点、半径
+	Status	状態
+	Status Bar	ステータスバー
+	Stretch	ストレッチ
+	Stretch Vertex	頂点ストレッチ
+	Style	スタイル
+	Style: Standard	スタイル：標準
+	Styles	スタイル
+	Styles in use	使用中のスタイル
+	Subtract	差
+	Suppress arrows	矢印を省略
+	Surveyor's Units	測量単位
+	Sweep	スイープ
+	Switch Drawing	図面切替
+	Switch Layout	レイアウト切替
+	Switch between model space in a viewport and paper space	VP内のモデル空間とペーパー空間を切替
+	Swivel	見回す
+	Symbols and Arrows	記号と矢印
+	Symmetric	対称
+	Sync	同期
+	Synchronize Attributes	属性を同期
+	Synchronize Multiple-scale Positions	異尺度間で位置を同期
+	TOP	上面
+	Table	表
+	Table Breaks	表の分割
+	Table Cell Style	表セルスタイル
+	Table Style...	表スタイル...
+	Table style	表スタイル
+	Table...	表...
+	Tables	表
+	Tag	タグ
+	Tag: {tag}	タグ：{tag}
+	Tan, Tan, Radius	接線、接線、半径
+	Tan, Tan, Tan	接線、接線、接線
+	Tangent	接線
+	Temporary track point	一時トラッキング点
+	Text	文字
+	Text Editor	文字エディタ
+	Text Height	文字高さ
+	Text Objects Only	文字のみ
+	Text Style	文字スタイル
+	Text Style...	文字スタイル...
+	Text alignment X	文字位置合わせX
+	Text alignment Y	文字位置合わせY
+	Text and arrows	文字と矢印
+	Text color	文字色
+	Text height	文字高さ
+	Text inside	寸法補助線内
+	Text inside align	内側の文字揃え
+	Text movement	文字の移動
+	Text offset	文字オフセット
+	Text outside align	外側の文字揃え
+	Text override	寸法値の上書き
+	Text pos hor	文字水平位置
+	Text pos vert	文字垂直位置
+	Text position X	文字位置X
+	Text position Y	文字位置Y
+	Text rotation	文字回転角
+	Text style	文字スタイル
+	Text to find	検索文字列
+	Text vertical position	文字の垂直位置
+	That name is already in use, redefine it?	同じ名前が使われています。再定義しますか？
+	Thaw All Layers	全画層をフリーズ解除
+	Thaw Layer	画層をフリーズ解除
+	The aperture is how near the cursor must come to a point for an object snap to find it.	照準枠はオブジェクトスナップが点を検出するカーソル周辺の範囲です。
+	The attributes changed while this dialog was open. Review them and apply again.	ダイアログを開いている間に属性が変更されました。確認して再適用してください。
+	The attributes changed: the value was not applied.	属性が変更されたため、値は適用されませんでした。
+	The current file doesn't look whole, so {name} stays as it is and the current file will be replaced.	現在のファイルが不完全なため、{name}は維持し、現在のファイルを上書きします。
+	The current file is kept as {name} until the next save.	現在のファイルは次の保存まで{name}として保持されます。
+	The drawing changed. Close the window and open it again.	図面が変更されました。ウィンドウを開き直してください。
+	The drawing this window was opened for is closed; nothing was imported.	対象の図面が閉じられたため、読み込まれませんでした。
+	The file could not be read to check whether someone else saved it ({reason}). Overwrite may replace their changes.	ファイルを読み取れず、ほかのユーザーによる保存を確認できませんでした（{reason}）。上書きすると変更が失われる可能性があります。
+	The file is removed from the plot styles folder. Undo doesn't bring it back. Drawings that keep a copy of the table still plot with it.	印刷スタイルフォルダからファイルを削除します。元に戻せません。表のコピーを保持する図面では引き続き印刷できます。
+	The graphics device stopped working (a driver reset or a GPU that stopped responding). CADCraft can't draw again until it restarts.	ドライバのリセットまたはGPUの応答停止により描画できません。CADCraftを再起動してください。
+	The sheet as these settings plot it	現在の設定での印刷イメージ
+	The table is removed from this drawing. Undo brings it back.	この図面から表を削除します。元に戻すことができます。
+	There is no plot styles folder here: tables are kept in the drawing.	印刷スタイルフォルダがないため、表は図面内に保存されます。
+	There is nothing here yet.	まだ項目がありません。
+	Thicken	厚み付け
+	Thickness	厚さ
+	This block is already in the drawing, so its definition is used.	図面に同名のブロックがあるため既存の定義を使用します。
+	This drawing	この図面
+	This drawing has no blocks with attributes.	この図面には属性付きブロックがありません。
+	This drawing has no blocks.	この図面にはブロックがありません。
+	This drawing has no layouts.	この図面にはレイアウトがありません。
+	This drawing has no named viewport configurations.	この図面には名前付きビューポート設定がありません。
+	This drawing only	この図面のみ
+	This drawing's layouts that use the table follow the new name.	この表を使用する図面内のレイアウトには新しい名前が反映されます。
+	This format can't keep these objects yet: {objects}.	この形式では次のオブジェクトを保持できません：{objects}。
+	This library has no drawings or blocks.	このライブラリには図面もブロックもありません。
+	Tick size	ティックサイズ
+	Time	時間
+	Time-sensitive right-click: a quick click is Enter, holding opens the menu	右クリックの時間判定：短く押すとEnter、長押しでメニュー
+	To	終点
+	To get started, create or open a drawing.	図面を新規作成するか、既存の図面を開いてください。
+	Toggle PICKADD (off: each pick replaces the selection)	PICKADD切替（オフ：選択を毎回置換）
+	Toggle PICKADD (on: picks add to the selection)	PICKADD切替（オン：選択に追加）
+	Tolerance height	許容差高さ
+	Tolerance pos vert	許容差の垂直位置
+	Tolerance precision	許容差精度
+	Tolerance zero suppression	許容差のゼロ省略
+	Tolerance...	幾何公差...
+	Tolerances	許容差
+	Tool Bar	ツールバー
+	Tool Sets	ツールセット
+	Tools	ツール
+	Top	上面
+	Top center	上中央
+	Top left	左上
+	Top right	右上
+	Torus	トーラス
+	Trace	太線
+	Track orthogonally only	直交方向のみトラッキング
+	Track using all polar angle settings	すべての極角度設定でトラッキング
+	Trailing	末尾
+	Transparency	透過性
+	Trim	トリム
+	True Color	トゥルーカラー
+	Turn All Layers On	全画層を表示
+	Turn Off Layer	画層を非表示
+	Turn On Layer	画層を表示
+	Turn Quick Properties off (QPMODE)	クイックプロパティをオフ(QPMODE)
+	Turn on time-sensitive right-click	右クリックの長押し判定を有効化
+	Turned off, CADCraft never offers an update on its own; Help ▸ Check for Updates… still looks.	オフの場合も「ヘルプ」から「更新を確認…」で手動確認できます。
+	Turned off, a right-click while a command runs always opens the shortcut menu.	オフの場合、コマンド実行中の右クリックで常にショートカットメニューを開きます。
+	Turned off, a right-click while a command runs does what Right-Click Customization sets for Command mode.	オフの場合、コマンド実行中の右クリックは「右クリックのカスタマイズ」のコマンドモード設定に従います。
+	Type	種類
+	Type a command	コマンドを入力
+	Type an alias name.	別名を入力してください。
+	Type of boundary object	境界オブジェクトの種類
+	Type something to find	検索文字列を入力
+	Type text; Enter starts a new paragraph	文字を入力。Enterで改段落
+	UCS	UCS
+	UCS "{value}" already exists. Replace it?	UCS「{value}」は定義済みです。置き換えますか？
+	UCS Icon	UCSアイコン
+	UCS Icon at Origin	原点にUCSアイコン
+	US Survey Feet	米国測量フィート
+	US Survey Inch	米国測量インチ
+	US Survey Mile	米国測量マイル
+	US Survey Yard	米国測量ヤード
+	Underline	下線
+	Undo	元に戻す
+	Undo (⌘Z)	元に戻す(⌘Z)
+	Undo Group of commands	コマンドグループを元に戻す
+	Ungroup	グループ解除
+	Union	和
+	Unisolate Layer	画層の選択表示を解除
+	Unitless	単位なし
+	Units	図面単位
+	Units Conversion	単位変換
+	Units of new drawings	新規図面の単位
+	Units to scale inserted content	挿入オブジェクトの尺度単位
+	Units...	図面単位...
+	Unload	ロード解除
+	Unloaded	ロード解除済み
+	Unlock	ロック解除
+	Unlock Layer	画層ロック解除
+	Unlock viewport	ビューポートのロック解除
+	Unmerge Cells	セル結合解除
+	Unnamed	名前なし
+	Unreferenced	未参照
+	Unresolved	未解決
+	Unsaved Layer State	未保存の画層状態
+	Unsaved changes	未保存の変更
+	Up	上へ
+	Update	更新
+	Update Data Links	データリンク更新
+	Update Fields	フィールド更新
+	Upper tolerance	上限許容差
+	Upside down	上下反転
+	Use System Setting	システム設定を使用
+	Use current origin	現在の原点を使用
+	Use for Model	モデルに使用
+	Use for this layout	このレイアウトに使用
+	Use landing	参照線を使用
+	Use object linetype	オブジェクトの線種を使用
+	Use object lineweight	オブジェクトの線の太さを使用
+	Use spaces between dashes: positive draws, negative skips, zero marks a dot.	破線の値は空白で区切ります。正は描画、負は空白、ゼロは点です。
+	Use system title bar	システムタイトルバーを使用
+	Use the PDF's line widths	PDFの線幅を使用
+	Use the style's value	スタイルの値を使用
+	User	ユーザー
+	User Parameters	ユーザーパラメータ
+	User Preferences	基本設定
+	Username	ユーザー名
+	VP Color	VPの色
+	VP Freeze	VPフリーズ
+	Value	値
+	Value:	値：
+	Values typed at the command line work too	コマンドラインからも値を入力できます
+	Variable	変数
+	Variables	変数
+	Verify each name to be purged?	削除する名前を個別に確認しますか？
+	Version	バージョン
+	Version 2000	バージョン2000
+	Version 2004	バージョン2004
+	Version 2007	バージョン2007
+	Version 2010	バージョン2010
+	Version 2013	バージョン2013
+	Version 2018	バージョン2018
+	Version {version}	バージョン{version}
+	Vertical	垂直
+	VerticalDistance	垂直距離
+	View	表示
+	ViewCube	ViewCube
+	Viewpoint	視点
+	Viewport	ビューポート
+	Viewport Layer Freeze	VP画層フリーズ
+	Viewport Properties	ビューポートプロパティ
+	Viewport is locked	ビューポートはロックされています
+	Viewport scale	ビューポート尺度
+	Viewport {id}	ビューポート{id}
+	Viewports	ビューポート
+	Visual Effect Settings	視覚効果設定
+	Visual Effect Settings...	視覚効果設定...
+	Visual Styles	表示スタイル
+	Volume	体積
+	W	W
+	WCS	WCS
+	What one paper-space unit is on this layout	このレイアウトでのペーパー空間の1単位
+	When a command is active	コマンド実行中
+	When no command is active	コマンド待機中
+	Where should the data go?	データの出力先を指定
+	Which drawing orientation?	図面の向きを指定
+	Which paper units?	用紙単位を指定
+	Which plot area?	印刷範囲を指定
+	Which shade plot setting?	シェーディング印刷設定を指定
+	While a command runs, a quick click is Enter and a longer click opens the shortcut menu.	コマンド実行中は短く押すとEnter、長押しでショートカットメニューを開きます。
+	While a command runs:	コマンド実行中：
+	White	白
+	Who Has	使用者
+	Whole words	単語単位
+	Width	幅
+	Width factor	幅係数
+	Window	ウィンドウ
+	Window <	窓<
+	Window selection color:	窓選択の色：
+	Windows desktop	Windowsデスクトップ
+	Wipeout	ワイプアウト
+	Wireframe	ワイヤフレーム
+	With	置換後
+	With no command running, a quick click repeats the last command or runs what was typed.	コマンド待機中に短く押すと、直前のコマンドを繰り返すか入力内容を実行します。
+	Word-wrap text?	自動改行しますか？
+	Working Set	作業セット
+	Workspace	ワークスペース
+	Workspace Switching	ワークスペース切替
+	World	ワールド
+	World UCS	ワールドUCS
+	Write Block	ブロック書き出し
+	Write Block Pick	ブロック書き出し選択
+	Write Block was opened on another drawing; open it again.	別の図面でブロック書き出しを開きました。開き直してください。
+	X	X
+	X coordinate	X座標
+	X offset (mm)	Xオフセット(mm)
+	X-Ray	X線
+	Xline	構築線
+	Xref	外部参照
+	Xref Clip Frame	外部参照クリップ枠
+	Xref and Block In-place Editing	外部参照とブロックのインプレイス編集
+	Xrefs	外部参照
+	Y	Y
+	Y coordinate	Y座標
+	Y offset (mm)	Yオフセット(mm)
+	Yards	ヤード
+	Yellow	黄
+	Yes	はい
+	Your changes will be lost if you don't save them.	保存しないと変更が失われます。
+	Z	Z
+	Z coordinate	Z座標
+	Zero suppression	ゼロ省略
+	Zoom	ズーム
+	Zoom All	全体表示
+	Zoom Dynamic	ダイナミックズーム
+	Zoom Extents	図形範囲ズーム
+	Zoom In	拡大
+	Zoom Object	選択ズーム
+	Zoom Out	縮小
+	Zoom Previous	前の画面
+	Zoom Realtime	リアルタイムズーム
+	Zoom Window	窓ズーム
+	Zoom sensitivity	ズーム感度
+	built-in	組み込み
+	contains authoring elements. Open in Block Editor?	に作成用要素があります。ブロックエディタで開きますか？
+	drawing	図面
+	error	エラー
+	folder	フォルダ
+	invisible	非表示
+	milliseconds	ミリ秒
+	min	分
+	objects	オブジェクト
+	overrides built-in	組み込み設定を優先変更
+	{alias} is already defined; select it and use Edit.	{alias}は定義済みです。選択して「編集」を使用してください。
+	{command} is an unknown command.	{command}は不明なコマンドです。
+	{contributors} · {commits}	{contributors} · {commits}
+	{count} differences	相違点{count}件
+	{count} more types	ほか{count}種類
+	{kind} (constraint {id})	{kind}（拘束{id}）
+	{kind} constraint {name} = {expression}  (double-click to edit)	{kind}拘束 {name} = {expression}（ダブルクリックで編集）
+	{name} changed on disk	ディスク上の{name}が変更されました
+	{name} could not be checked	{name}を確認できませんでした
+	{name}: {distance} < {angle}°	{name}：{distance} < {angle}°
+	{n} commit	{n}件のコミット
+	{n} contributor	貢献者{n}名
+	{n} in the working set	作業セット内：{n}件
+	{n} more warnings; see the command line.	ほかに{n}件の警告があります。コマンドラインを確認してください。
+	{objects} written to "{path}".	{objects}を「{path}」に書き出しました。
+	{property}: that value can't be used here.	{property}：この値は使用できません。
+	{value} already exists, do you want to replace it?	「{value}」は既に存在します。置き換えますか？
+	ƒx  New User Parameter	ƒx 新規ユーザーパラメータ
+	ΔLOC	ΔLOC
+	−Bin	−Bin
+	−LOC	−LOC
+	⌘↩ to finish	⌘↩で終了
+@plural	{n} commit	{n}件のコミット
+@plural	{n} contributor	貢献者{n}名
+menu	Dimension	寸法
+menu	Draw	作図
+menu	Edit	編集
+menu	Modify	修正
+menu	View	表示

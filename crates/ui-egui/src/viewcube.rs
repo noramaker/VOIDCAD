@@ -119,11 +119,11 @@ pub fn show(app: &mut CadApp, ui: &mut egui::Ui, l: &Layout) {
     }
     let mut action = None;
     resp.context_menu(|ui| {
-        if ui.button("Home").clicked() {
+        if ui.button(crate::tl!("Home")).clicked() {
             action = Some(("zoom.extents", json!({})));
             ui.close();
         }
-        if ui.button("Hide ViewCube").clicked() {
+        if ui.button(crate::tl!("Hide ViewCube")).clicked() {
             action = Some(("ui.toggle.viewcube", json!({"on": false})));
             ui.close();
         }
@@ -134,7 +134,7 @@ pub fn show(app: &mut CadApp, ui: &mut egui::Ui, l: &Layout) {
     // The UCS pill (painted by the canvas, wide enough for a cut-short UCS name) opens the
     // coordinate-system menu.
     let pill = ui.interact(l.pill, ui.scope_id().with("viewcube_wcs"), Sense::click_and_drag()).on_hover_cursor(CursorIcon::PointingHand);
-    let pill = pill.on_hover_text("Coordinate system");
+    let pill = pill.on_hover_text(crate::tl!("Coordinate system"));
     ucs_menu(app, egui::Popup::menu(&pill));
 }
 
@@ -296,7 +296,7 @@ fn ucs_menu(app: &mut CadApp, popup: egui::Popup<'_>) {
             let _ = ui.radio(true, "Unnamed");
         }
         ui.separator();
-        if ui.button("Hide UCS Icon").clicked() {
+        if ui.button(crate::tl!("Hide UCS Icon")).clicked() {
             action = Some(("ui.toggle.ucsicon", json!({"on": false})));
             ui.close();
         }

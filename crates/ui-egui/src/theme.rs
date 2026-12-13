@@ -1271,6 +1271,7 @@ pub fn shows_hangul(language: &str) -> bool {
 /// embedded Georgian face, தமிழ் an installed Tamil font ([`tamil_font`]) or the embedded Tamil face.
 pub fn can_show(language: &str) -> bool {
     match language {
+        "ja" => japanese_font().is_some() || embedded_script("Jpan") || cjk_font().is_some_and(|p| p.ends_with("NotoSansCJK-Regular.ttc")),
         "ko" => shows_hangul("ko"),
         "vi" => vietnamese_font().is_some(),
         "ar" => arabic_font().is_some() || embedded_script("Arab"),

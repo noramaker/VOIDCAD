@@ -39,6 +39,8 @@ pub enum Preference {
     Italian,
     #[serde(rename = "ko")]
     Korean,
+    #[serde(rename = "ja")]
+    Japanese,
     #[serde(rename = "sv")]
     Swedish,
     #[serde(rename = "ar")]
@@ -65,7 +67,7 @@ pub enum Preference {
     Finnish,
 }
 impl Preference {
-    pub const ALL: [Self; 26] = [
+    pub const ALL: [Self; 27] = [
         Self::Auto,
         Self::English,
         Self::Greek,
@@ -80,6 +82,7 @@ impl Preference {
         Self::Chinese,
         Self::Italian,
         Self::Korean,
+        Self::Japanese,
         Self::Swedish,
         Self::Arabic,
         Self::Hebrew,
@@ -136,6 +139,7 @@ impl Preference {
             Self::Chinese => "zh",
             Self::Italian => "it",
             Self::Korean => "ko",
+            Self::Japanese => "ja",
             Self::Swedish => "sv",
             Self::Arabic => "ar",
             Self::Hebrew => "he",
@@ -171,6 +175,7 @@ impl Preference {
             Self::French => "Français",
             Self::Chinese => "简体中文",
             Self::Italian => "Italiano",
+            Self::Japanese => if crate::theme::can_show("ja") { "日本語" } else { "Japanese" },
             Self::Korean => {
                 if crate::theme::shows_hangul(CURRENT.with(Cell::get)) {
                     "한국어"
@@ -240,6 +245,7 @@ impl Preference {
             Self::Chinese => "zh",
             Self::Italian => "it",
             Self::Korean => "ko",
+            Self::Japanese => "ja",
             Self::Swedish => "sv",
             Self::Arabic => "ar",
             Self::Hebrew => "he",
@@ -268,7 +274,7 @@ pub struct Language {
     catalog: OnceLock<Catalog<'static>>,
 }
 
-pub static LANGUAGES: [Language; 25] = [
+pub static LANGUAGES: [Language; 26] = [
     Language { code: "en", name: "English", source: "", plural: plural_en, plural_forms: 2, catalog: OnceLock::new() },
     Language { code: "pl", name: "Polski", source: include_str!("i18n/pl.tsv"), plural: plural_pl, plural_forms: 3, catalog: OnceLock::new() },
     // Greek: one for exactly 1; other for zero and all other integer counts.
@@ -302,6 +308,7 @@ pub static LANGUAGES: [Language; 25] = [
     Language { code: "zh", name: "简体中文", source: include_str!("i18n/zh.tsv"), plural: plural_en, plural_forms: 2, catalog: OnceLock::new() },
     // Italian integer plurals (CLDR `it`) follow the English rule: one (1), other.
     Language { code: "it", name: "Italiano", source: include_str!("i18n/it.tsv"), plural: plural_en, plural_forms: 2, catalog: OnceLock::new() },
+    Language { code: "ja", name: "日本語", source: include_str!("i18n/ja.tsv"), plural: plural_ko, plural_forms: 1, catalog: OnceLock::new() },
     // Korean has one integer plural form and needs a Hangul-capable interface font.
     Language { code: "ko", name: "한국어", source: include_str!("i18n/ko.tsv"), plural: plural_ko, plural_forms: 1, catalog: OnceLock::new() },
     // Swedish plurals follow the English rule: one (1), other.
@@ -470,6 +477,45 @@ pub fn tr<'a>(language: &str, source: &'a str) -> &'a str {
 
 pub fn t(source: &str) -> &str {
     CURRENT.with(|l| tr(l.get(), source))
+}
+
+/// Keep engine prompts and user data intact. Look up exact labels first, then
+/// interpolate a single opaque value for prompts assembled by the engine.
+pub fn prompt(source: &str) -> std::borrow::Cow<'_, str> {
+    use std::borrow::Cow;
+    let translated = t(source);
+    if translated != source || CURRENT.with(Cell::get) == "en" {
+        return Cow::Borrowed(translated);
+    }
+    for key in [
+        "Block \"{value}\" already exists. Redefine it?",
+        "Enter new value for dimension variable {value}",
+        "Enter new value for {value}",
+        "Enter value for {value}",
+        "ATTSYNC block {value}?",
+        "Block {value}: enter an option",
+        "Attribute {value}: enter property to change",
+        "{value} already exists, do you want to replace it?",
+        "Enter new path for \"{value}\"",
+        "Enter datum reference {value}",
+        "UCS \"{value}\" already exists. Replace it?",
+        "Enter new weight (current = {value})",
+        "Enter direction for angle {value}",
+        "Enter text for cell {value} (=formula)",
+        "Enter cell style name of table style {value}",
+        "Linetype {value} is already loaded. Reload it?",
+    ] {
+        if let Some((prefix, suffix)) = key.split_once("{value}")
+            && let Some(value) = source.strip_prefix(prefix).and_then(|s| s.strip_suffix(suffix))
+            && !value.is_empty()
+        {
+            let template = t(key);
+            if template != key {
+                return Cow::Owned(template.replace("{value}", value));
+            }
+        }
+    }
+    Cow::Borrowed(source)
 }
 
 /// Menu headings can differ from command or object labels (e.g. Czech Kótování / Kóta).

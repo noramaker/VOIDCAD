@@ -18,6 +18,7 @@ pub(super) fn dynamic_input(app: &mut CadApp, p: &egui::Painter, hover: Pos2, fi
     let Some(prompt) = app.session.current_prompt() else { return };
     // DYNPROMPT = 0: no prompt beside the cursor (the value boxes stay).
     let show_prompt = app.session.settings.dynprompt;
+    let label = if prompt.raw { std::borrow::Cow::Borrowed(prompt.message.as_str()) } else { crate::i18n::prompt(&prompt.message) };
     let options = show_prompt && !prompt.keywords.is_empty();
     // An angle about the base (a rotation grip): one angle box, as AutoCAD shows it.
     if !fields
@@ -25,7 +26,7 @@ pub(super) fn dynamic_input(app: &mut CadApp, p: &egui::Painter, hover: Pos2, fi
         && crate::cmdline::dyn_frame(app).is_some()
         && let Some(c) = app.canvas.cursor
     {
-        let message = if show_prompt { crate::i18n::t(&prompt.message) } else { "" };
+        let message = if show_prompt { label.as_ref() } else { "" };
         let typed = !app.cmd.buffer.is_empty();
         let value = if typed { app.cmd.buffer.clone() } else { app.session.live_value(c).unwrap_or_default() };
         let r = value_box(p, at, message, &value, typed, None, options);
@@ -37,7 +38,7 @@ pub(super) fn dynamic_input(app: &mut CadApp, p: &egui::Painter, hover: Pos2, fi
         && crate::cmdline::factor_box(app)
         && let Some(c) = app.canvas.cursor
     {
-        let message = if show_prompt { crate::i18n::t(&prompt.message) } else { "" };
+        let message = if show_prompt { label.as_ref() } else { "" };
         let typed = !app.cmd.buffer.is_empty();
         let (value, note) = factor_box_texts(&app.session, &prompt, &app.cmd.buffer, c);
         let r = value_box(p, at, message, &value, typed, note.as_deref(), options);
@@ -49,7 +50,7 @@ pub(super) fn dynamic_input(app: &mut CadApp, p: &egui::Painter, hover: Pos2, fi
         && let Some(e) = crate::dyninput::parse(&app.cmd.buffer, &f)
         && let Some(c) = app.canvas.cursor
     {
-        let message = if show_prompt { crate::i18n::t(&prompt.message) } else { "" };
+        let message = if show_prompt { label.as_ref() } else { "" };
         let r =
             dynamic_input_boxes(p, at, message, &f, &e, c, (app.cmd.first_active(), app.cmd.second_locked()), options, length_units(&app.session));
         options_menu(app, p, r, hover);
@@ -58,20 +59,20 @@ pub(super) fn dynamic_input(app: &mut CadApp, p: &egui::Painter, hover: Pos2, fi
     if !show_prompt {
         return;
     }
-    let mut text = crate::i18n::t(&prompt.message).to_string();
+    let mut text = label.as_ref().to_string();
     if fields {
         // The field shows the distance and what is typed.
     } else if !app.cmd.buffer.is_empty() {
-        text = format!("{}: {}", crate::i18n::t(&prompt.message), app.cmd.buffer);
+        text = format!("{}: {}", label.as_ref(), app.cmd.buffer);
     } else if let (Some(base), Some(c)) = (prompt.base, app.canvas.cursor) {
         text = format!(
             "{}   {}  <  {}°",
-            crate::i18n::t(&prompt.message),
+            label.as_ref(),
             distance_text(&app.session, base.dist(c)),
             (base.angle_to(c).to_degrees() * 10.0).round() / 10.0
         );
     } else if let Some(c) = app.canvas.cursor {
-        text = format!("{}   {}, {}", crate::i18n::t(&prompt.message), distance_text(&app.session, c.x), distance_text(&app.session, c.y));
+        text = format!("{}   {}, {}", label.as_ref(), distance_text(&app.session, c.x), distance_text(&app.session, c.y));
     }
     let t = Tokens::get();
     let galley = p.layout_no_wrap(text, crate::theme::small(), t.text);
