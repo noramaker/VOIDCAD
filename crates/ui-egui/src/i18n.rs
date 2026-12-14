@@ -477,8 +477,40 @@ fn catalog(language: &str) -> Option<&'static Catalog<'static>> {
     })
 }
 
+pub(crate) fn is_japanese() -> bool {
+    CURRENT.get() == "ja"
+}
+
+// Keep upstream lookup keys and translations intact. Only brand known catalog
+// labels, never a drawing name, plotter ID or interpolated user input.
+fn branded(text: &str) -> &str {
+    if !text.contains("CADCraft") {
+        return text;
+    }
+    static LABELS: OnceLock<HashMap<&'static str, String>> = OnceLock::new();
+    LABELS
+        .get_or_init(|| {
+            let mut labels = HashMap::new();
+            for language in &LANGUAGES {
+                for line in language.source.lines().filter(|s| s.contains("CADCraft")) {
+                    let mut fields = line.split('\t').skip(1);
+                    if let (Some(key), Some(value)) = (fields.next(), fields.next()) {
+                        if key.contains("CADCraft") {
+                            for label in [key, value] {
+                                labels.entry(label).or_insert_with(|| label.replace("CADCraft", "VOIDCAD"));
+                            }
+                        }
+                    }
+                }
+            }
+            labels
+        })
+        .get(text)
+        .map_or(text, String::as_str)
+}
+
 pub fn tr<'a>(language: &str, source: &'a str) -> &'a str {
-    catalog(language).and_then(|c| c.get(&("", source))).copied().unwrap_or(source)
+    branded(catalog(language).and_then(|c| c.get(&("", source))).copied().unwrap_or(source))
 }
 
 pub fn t(source: &str) -> &str {
@@ -487,7 +519,7 @@ pub fn t(source: &str) -> &str {
 
 /// A missing contextual label uses the ordinary catalog entry, then the source.
 fn contextual<'a>(lang: &str, context: &str, source: &'a str) -> &'a str {
-    catalog(lang).and_then(|c| c.get(&(context, source))).copied().unwrap_or_else(|| tr(lang, source))
+    catalog(lang).and_then(|c| c.get(&(context, source))).copied().map(branded).unwrap_or_else(|| tr(lang, source))
 }
 
 pub(crate) fn in_context<'a>(context: &str, source: &'a str) -> &'a str {

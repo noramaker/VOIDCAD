@@ -1075,7 +1075,7 @@ fn live_finnish_switch_preserves_drawing_command_and_saved_choice() {
 fn finnish_dialogs_render_with_stable_ids() {
     for (dialog, heading) in [
         ("dsettings", "Piirtoasetukset"),
-        ("about", "Tietoja CADCraftista"),
+        ("about", "Tietoja VOIDCADista"),
         ("commands", "Komentojen viiteopas"),
         ("layers", "Tasojen ominaisuuksien hallinta"),
         ("qselect", "Pikavalinta"),
@@ -1109,4 +1109,27 @@ fn default_fonts_cover_finnish_letters_and_quotes() {
             }
         }
     });
+}
+
+#[test]
+fn product_labels_keep_upstream_keys_and_preserve_data() {
+    assert_eq!(tr("ja", "About CADCraft"), "VOIDCADについて");
+    assert_eq!(tr_menu("en", "CADCraft Help"), "VOIDCAD Help");
+    assert_eq!(tr("ja", "CADCraft PNG"), "CADCraft PNG");
+    assert_eq!(tr("ja", "CADCraft.dwg"), "CADCraft.dwg");
+}
+
+#[test]
+fn voidcad_start_and_about_show_the_fork_version_and_origin() {
+    let ctx = egui::Context::default();
+    crate::framework::install_headless(&ctx);
+    let mut app = CadApp::new(Session::new(), Services::default());
+    app.ui.start_tab = true;
+    app.logic(&ctx);
+    let start = render(&mut app, &ctx);
+    assert!(start.contains("VOIDCAD") && start.contains(crate::dialogs::build_version()), "{start}");
+    app.ui.dialog = Some("about".into());
+    app.logic(&ctx);
+    let about = render(&mut app, &ctx);
+    assert!(about.contains("About VOIDCAD") && about.contains(concat!("Based on CADCraft v", env!("CARGO_PKG_VERSION"))), "{about}");
 }

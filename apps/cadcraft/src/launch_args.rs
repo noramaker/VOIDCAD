@@ -1,4 +1,4 @@
-//! The desktop app's command line, as clap types: `cadcraft --help` comes from these doc comments
+//! The desktop app's command line, as clap types: `voidcad --help` comes from these doc comments
 //! and its Environment section from [`crate::env::VARS`], so the help and the parsers can't disagree. Anything they don't declare is a usage error naming
 //! it (exit status 2), so a typo such as `--sampel` doesn't open the window and then fail to open
 //! the flag as a file; so is a flag without its value, a repeated flag and a bad port, from the
@@ -11,9 +11,9 @@ use std::path::PathBuf;
 use cadcraft_mcp::args::{blank_env_is_unset, name_env_vars};
 use clap::{Command, CommandFactory, FromArgMatches, Parser};
 
-/// Opens CADCraft with the given files
+/// Opens VOIDCAD with the given files
 #[derive(Parser)]
-#[command(name = "cadcraft", version = cadcraft_engine::build_version(), after_help = crate::env::help())]
+#[command(name = "voidcad", version = crate::built_version(), after_help = crate::env::help())]
 pub(crate) struct LaunchArgs {
     /// Files to open. Put `--` before a name that starts with `-`
     pub(crate) files: Vec<PathBuf>,
@@ -24,7 +24,7 @@ pub(crate) struct LaunchArgs {
     /// Open with the sample drawing
     #[arg(long)]
     pub(crate) sample: bool,
-    /// Open the files in a new window, even if CADCraft is already running (Windows)
+    /// Open the files in a new window, even if VOIDCAD is already running (Windows)
     #[arg(long)]
     pub(crate) new_window: bool,
 }
@@ -46,7 +46,7 @@ pub(crate) fn parse(mut cmd: Command, args: impl IntoIterator<Item = OsString>) 
             !(options && a.to_str().is_some_and(|s| s.starts_with("-psn_")))
         })
         .collect();
-    let argv = std::iter::once(OsString::from("cadcraft")).chain(args.iter().cloned());
+    let argv = std::iter::once(OsString::from("voidcad")).chain(args.iter().cloned());
     let matches = cmd.try_get_matches_from_mut(argv).map_err(|e| name_env_vars(e, &cmd, &args))?;
     LaunchArgs::from_arg_matches(&matches)
 }
@@ -122,7 +122,7 @@ mod tests {
         let e = parse_args(&["-h", "--sampel", "--control"]).err().unwrap();
         assert_eq!((e.kind(), e.exit_code()), (ErrorKind::DisplayHelp, 0));
         let help = parse_args(&["--help"]).err().unwrap().to_string();
-        assert!(help.contains("--control <PORT>") && help.contains("CADCRAFT_CONFIG_DIR"), "{help}");
+        assert!(help.contains("--control <PORT>") && help.contains("VOIDCAD_CONFIG_DIR"), "{help}");
 
         assert!(usage_error(&["--sampel", "--", "--help"]).contains("unexpected argument '--sampel'"));
         let parsed = parse_args(&["a.dxf", "--", "--help", "-x"]).unwrap();

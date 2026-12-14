@@ -1,3 +1,24 @@
+# VOIDCAD（ボイドキャド）
+
+VOIDCAD は CADCraft v0.22.0（[8273ef22](https://github.com/storytold/cadcraft/tree/8273ef22)）の日本語改良版（b7417e1e）から派生した独立プロジェクトです。初回公開予定版は **v0.1.0-alpha** です。製品バージョンは [VOIDCAD_VERSION](VOIDCAD_VERSION) で管理し、Cargo のパッケージ名とワークスペースのバージョンは元のまま維持しています。
+
+VOIDCAD is an independent fork of CADCraft by the ArtCraft team and contributors. See [credits and attribution](ATTRIBUTION.md), [MIT](LICENSE-MIT) and [Apache-2.0](LICENSE-APACHE).
+
+## Windows デスクトップ版
+
+```powershell
+cargo build --release --locked -p cadcraft --bin voidcad
+.\target\release\voidcad.exe
+```
+
+- 標準設定は Windows では `%APPDATA%\VOIDCAD`、macOS では `~/Library/Application Support/VOIDCAD`、Linux では `$XDG_CONFIG_HOME/voidcad`（既定は `~/.config/voidcad`）に保存します。自動保存の既定先は各設定フォルダーの `autosave` です。
+- 設定先を変更するには `VOIDCAD_CONFIG_DIR` を使います。公式版と同じフォルダーは指定しないでください。ポータブル版は `portable.txt` の隣の `VOIDCADData` を使います。
+- CADCraft の更新配信は利用しません。既存のロゴ、アイコン、配布スクリプトは上流版のものです。
+
+## 上流プロジェクトの資料 / Upstream CADCraft documentation
+
+以下のロゴ、配布リンク、製品情報、コマンド例は元の CADCraft に関するものです。
+
 <p align="center">
   <a href="https://getartcraft.com/">
     <picture>

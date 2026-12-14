@@ -10,15 +10,15 @@ use crate::theme::Tokens;
 
 static BUILD_VERSION: std::sync::OnceLock<String> = std::sync::OnceLock::new();
 
-/// Records the version the running build reports (workspace version, plus `+<label>` for a
+/// Records the version the running build reports (VOIDCAD version, plus `+<label>` for a
 /// downstream build). Set once at startup; later calls are ignored.
 pub fn set_build_version(version: &str) {
     let _ = BUILD_VERSION.set(version.to_string());
 }
 
-/// The version shown in About and on the start screen; the workspace version until the app sets it.
+/// The version shown in About and on the start screen; the VOIDCAD version until the app sets it.
 pub fn build_version() -> &'static str {
-    BUILD_VERSION.get().map_or(env!("CARGO_PKG_VERSION"), String::as_str)
+    BUILD_VERSION.get().map_or(include_str!("../../../VOIDCAD_VERSION").trim(), String::as_str)
 }
 
 pub fn show(app: &mut CadApp, ctx: &egui::Context) {
@@ -373,9 +373,16 @@ fn about(ctx: &egui::Context, open: &mut bool) {
                 _ => {
                     // The channel name, so a Nightly bug report names the channel it came from.
                     ui.heading(crate::os_window::drawn_name());
+                    if crate::i18n::is_japanese() {
+                        ui.label("ボイドキャド");
+                    }
                     ui.label(crate::tf!("Version {version}", version = build_version()));
                     ui.label(crate::tl!("Computer-aided design and drafting: an open-source, clean-room CAD application written in pure Rust."));
                     ui.add_space(6.0);
+                    ui.hyperlink_to(
+                        concat!("Based on CADCraft v", env!("CARGO_PKG_VERSION"), " (8273ef22)"),
+                        "https://github.com/storytold/cadcraft/tree/8273ef22",
+                    );
                     ui.label(RichText::new(crate::tl!("One of the Crafting Apps by the ArtCraft team and community.")).color(t.text_dim));
                     ui.hyperlink_to("getartcraft.com/apps/cadcraft", "https://getartcraft.com/apps/cadcraft");
                     ui.hyperlink_to(crate::tl!("Join us on Discord"), "https://discord.gg/artcraft");

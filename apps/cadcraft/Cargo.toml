@@ -1,12 +1,16 @@
 [package]
 name = "cadcraft"
-description = "CADCraft desktop app"
+description = "VOIDCAD desktop app based on CADCraft"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
 rust-version = "1.95"
 publish = false
-default-run = "cadcraft"
+default-run = "voidcad"
+
+[[bin]]
+name = "voidcad"
+path = "src/main.rs"
 
 [lints]
 workspace = true

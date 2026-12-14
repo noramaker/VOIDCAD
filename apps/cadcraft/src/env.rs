@@ -8,7 +8,7 @@ use std::path::PathBuf;
 
 use cadcraft_ui_egui::switch::Switch;
 
-const CONFIG_DIR: &str = "CADCRAFT_CONFIG_DIR";
+const CONFIG_DIR: &str = "VOIDCAD_CONFIG_DIR";
 const LOCALE: &str = "CADCRAFT_LOCALE";
 const VSYNC: &str = "CADCRAFT_VSYNC";
 const STENCIL: &str = "CADCRAFT_STENCIL";
@@ -35,12 +35,12 @@ pub(crate) const VARS: &[(&str, &str)] = &[
 ];
 
 /// The process environment, read once at startup. A blank variable counts as unset, except
-/// `CADCRAFT_CONFIG_DIR`.
+/// `VOIDCAD_CONFIG_DIR`.
 #[derive(Debug, PartialEq)]
 pub(crate) struct Env {
     /// Portable eframe storage file, kept with the other settings instead of the user profile.
     pub(crate) portable_storage_file: Option<PathBuf>,
-    /// The settings folder (logs, autosave, workspace, plotters): `CADCRAFT_CONFIG_DIR`; else, when
+    /// The settings folder (logs, autosave, workspace, plotters): `VOIDCAD_CONFIG_DIR`; else, when
     /// that is unset, the portable directory or the platform's (`cadcraft_engine::settings_dir::platform`). `None`: no
     /// folder, because the variable is empty or blank (the way to run without one) or the
     /// platform has none.
@@ -116,7 +116,8 @@ impl Env {
             config_dir: match var(CONFIG_DIR) {
                 Some(dir) if dir.to_str().is_some_and(|d| d.trim().is_empty()) => None,
                 Some(dir) => Some(PathBuf::from(dir)),
-                None => cadcraft_engine::settings_dir::platform(&var),
+                None => cadcraft_engine::settings_dir::platform(&var)
+                    .map(|path| path.with_file_name(if cfg!(any(windows, target_os = "macos")) { "VOIDCAD" } else { "voidcad" })),
             },
             locale: text(LOCALE),
             vsync: switch(VSYNC),
@@ -164,9 +165,9 @@ mod tests {
         std::fs::create_dir_all(&exe).unwrap();
         std::fs::write(exe.join("portable.txt"), "").unwrap();
         let vars = Env::from_vars_and_exe(env(&[("APPDATA", "/profile")]), Some(&exe));
-        assert_eq!(vars.config_dir, Some(exe.join("CADCraftData")));
+        assert_eq!(vars.config_dir, Some(exe.join("VOIDCADData")));
         let storage_file = vars.portable_storage_file.unwrap();
-        assert_eq!(storage_file, exe.join("CADCraftData").join("app.ron"));
+        assert_eq!(storage_file, exe.join("VOIDCADData").join("app.ron"));
         assert_eq!(storage_file.parent(), vars.config_dir.as_deref());
         std::fs::write(&storage_file, r#"{"window":"saved window state"}"#).unwrap();
         let restarted = Env::from_vars_and_exe(env(&[("APPDATA", "/profile")]), Some(&exe));
@@ -184,7 +185,7 @@ mod tests {
             let vars = Env::from_vars_and_exe(env(&[(CONFIG_DIR, value)]), Some(&exe));
             assert_eq!(vars.config_dir, (!value.trim().is_empty()).then(|| PathBuf::from(value)));
             assert_eq!(vars.portable_storage_file, None);
-            assert!(!exe.join("CADCraftData").exists());
+            assert!(!exe.join("VOIDCADData").exists());
         }
         std::fs::remove_dir_all(exe).unwrap();
     }
@@ -200,7 +201,7 @@ mod tests {
             asked.borrow_mut().push(k.to_owned());
             None
         });
-        let ours: Vec<String> = asked.into_inner().into_iter().filter(|k| k.starts_with("CADCRAFT_")).collect();
+        let ours: Vec<String> = asked.into_inner().into_iter().filter(|k| k.starts_with("CADCRAFT_") || k.starts_with("VOIDCAD_")).collect();
         let help = help();
         let unset = Env::from_vars(|_| None);
         for k in &ours {
@@ -255,7 +256,10 @@ mod tests {
     #[test]
     fn config_dir_unset_is_the_platform_folder_set_is_that_folder_blank_is_none() {
         let platform = [("HOME", "/home/u"), ("XDG_CONFIG_HOME", "/x"), ("APPDATA", "C:\\a")];
-        let expected = cadcraft_engine::settings_dir::platform(env(&platform));
+        let expected = cadcraft_engine::settings_dir::platform(env(&platform))
+            .map(|p| p.with_file_name(if cfg!(any(windows, target_os = "macos")) { "VOIDCAD" } else { "voidcad" }));
+        let upstream = [platform.as_slice(), &[("CADCRAFT_CONFIG_DIR", "/upstream")]].concat();
+        assert_eq!(Env::from_vars(env(&upstream)).config_dir, expected);
         assert!(expected.is_some());
         assert_eq!(Env::from_vars(env(&platform)).config_dir, expected);
         let set = [platform.as_slice(), &[(CONFIG_DIR, "/private/cc")]].concat();

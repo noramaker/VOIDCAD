@@ -272,7 +272,7 @@ pub fn gpu_notice(app: &mut CadApp, ctx: &egui::Context) {
                 ui.label(crate::tl!("The graphics device stopped working (a driver reset or a GPU that stopped responding). CADCraft can't draw again until it restarts."));
             } else {
                 let times = if n.fault.errors == 1 { String::new() } else { format!(" ({} times)", n.fault.errors) };
-                ui.label(format!("The graphics driver reported an error{times}. CADCraft kept running, but the drawing may not display correctly."));
+                ui.label(format!("The graphics driver reported an error{times}. VOIDCAD kept running, but the drawing may not display correctly."));
             }
             ui.add_space(4.0);
             match n.autosaved {

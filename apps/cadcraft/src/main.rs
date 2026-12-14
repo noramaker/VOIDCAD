@@ -1,4 +1,4 @@
-//! CADCraft desktop app.
+//! VOIDCAD desktop app.
 //!
 //! Usage: `cadcraft [--control <port>] [--sample] [--new-window] [files…]` (`cadcraft --help` lists the rest; see [`launch_args`])
 //!
@@ -55,7 +55,7 @@ struct App {
     system_animations: system_animations::SystemAnimations,
     workspace: workspace::Workspace,
     workspace_error: Option<String>,
-    /// The first CADCraft of this sign-in: files that later launches hand over (Windows).
+    /// The first VOIDCAD of this sign-in: files that later launches hand over (Windows).
     single_instance: Option<single_instance::Server>,
     #[cfg(target_os = "macos")]
     native_menu: Option<native_menu::NativeMenu>,
@@ -80,7 +80,7 @@ impl App {
         };
         if let Err(error) = result {
             if self.workspace_error.as_ref() != Some(&error) {
-                eprintln!("CADCraft workspace: {error}");
+                eprintln!("VOIDCAD workspace: {error}");
                 self.cad.set_status(format!("Workspace could not be saved: {error}"));
                 self.workspace_error = Some(error);
             }
@@ -381,7 +381,7 @@ fn window_options(restoring: bool, stencil: u8, frame: Option<&cadcraft_ui_egui:
         // (#1129); later launches go back where the window was (eframe would centre over that).
         // Wayland compositors place windows themselves.
         centered: !restoring,
-        // CADCraft installs its own capped font chain (`theme::install_fonts`); never run
+        // VOIDCAD installs its own capped font chain (`theme::install_fonts`); never run
         // system-font discovery as a hidden fallback.
         system_font_fallback: false,
         // A stencil buffer clips the contents of clipped layout viewports on the GPU.
@@ -402,20 +402,20 @@ fn app_icon() -> Option<egui::IconData> {
     eframe::icon_data::from_png_bytes(APP_ICON_PNG).map_err(|e| log::warn!("app icon: {e}")).ok()
 }
 
-/// The version this build reports: the prepared nightly identity, or the workspace version.
+/// The version this build reports: the prepared nightly identity, or the VOIDCAD version.
 fn built_version() -> &'static str {
     env!("CADCRAFT_BUILT_VERSION")
 }
 
-/// The stable line, exactly what clap prints for `--version`: `cadcraft <workspace version>`.
+/// The stable line, exactly what clap prints for `--version`: `voidcad <product version>`.
 fn version_string() -> String {
-    format!("cadcraft {}", cadcraft_engine::build_version())
+    format!("voidcad {}", built_version())
 }
 
 /// The Nightly identity line every nightly script checks: `<App> <version> (nightly-v1)`, with the
 /// prepared nightly version embedded at build time. The app name never gains a "Nightly".
 fn nightly_version_line() -> String {
-    format!("CADCraft {}", build_flavor::version(build_flavor::BuildFlavor::NightlyV1, built_version()))
+    format!("VOIDCAD {}", build_flavor::version(build_flavor::BuildFlavor::NightlyV1, built_version()))
 }
 
 /// The identity this build reports in its log: the Nightly line on that channel, stable's otherwise.
@@ -432,7 +432,7 @@ fn log_version() -> String {
 }
 
 /// Agents in the open window: while the ArtCraft Launcher's switch (Settings › AI agents) names
-/// CADCraft, the agent link serves the control channel for `cadcraft-cli mcp` and publishes
+/// VOIDCAD, the agent link serves the control channel for `cadcraft-cli mcp` and publishes
 /// `agent-connection.json` in the settings folder (`cadcraft_ui_egui::agents`). `--control` manages
 /// its own server for the whole run instead. A Nightly build is not the app the launcher's switch
 /// names, so it takes no agents this way.
@@ -446,12 +446,12 @@ fn agents(control_port: Option<u16>, settings_dir: Option<std::path::PathBuf>, c
         remove_stale_connection(dir);
     }
     let wake = ctx.clone();
-    // The launcher's app list names CADCraft by its catalog id.
+    // The launcher's app list names VOIDCAD by its catalog id.
     let switch = AgentSwitch::watch(profile_root::APP_ID, move || wake.request_repaint());
     match control_port {
         Some(port) => cadcraft_ui_egui::agents::Agents::managed_by_launch(port, switch, settings_dir),
         None => {
-            let link = AgentLink::new(settings_dir.clone(), format!("CADCraft {}", cadcraft_engine::build_version()));
+            let link = AgentLink::new(settings_dir.clone(), format!("VOIDCAD {}", built_version()));
             cadcraft_ui_egui::agents::Agents::new(link, switch, settings_dir)
         }
     }
@@ -478,13 +478,13 @@ fn refusal_dialog(flavor: build_flavor::BuildFlavor, desktop_session: bool, maco
 /// loop (Windows, X11/Wayland), and with the reason on standard error everywhere else: a headless
 /// runner must never wait for a modal, and on macOS one opened before the event loop never appears.
 fn report_launch_profile_error(error: &str) {
-    eprintln!("CADCraft launch profile: {error}");
+    eprintln!("VOIDCAD launch profile: {error}");
     let desktop_session = cfg!(windows)
         || cfg!(target_os = "macos")
         || (cfg!(target_os = "linux") && ["DISPLAY", "WAYLAND_DISPLAY"].into_iter().any(|key| std::env::var_os(key).is_some_and(|v| !v.is_empty())));
     if refusal_dialog(build_flavor::COMPILED, desktop_session, cfg!(target_os = "macos")) {
         if let Err(error) = initialize_nightly_process_identity() {
-            eprintln!("CADCraft launch profile: {error}");
+            eprintln!("VOIDCAD launch profile: {error}");
             return;
         }
         let _ = rfd::MessageDialog::new()
@@ -561,7 +561,7 @@ fn set(v: Option<&std::ffi::OsStr>) -> bool {
 
 /// Leaves wgpu's check of indirect draw and dispatch arguments out of the window's instance, unless
 /// `WGPU_VALIDATION_INDIRECT_CALL` turns it on (any value but `0`, as for wgpu's other flags).
-/// Neither CADCraft nor egui issues indirect draws or dispatches, so the check only adds two compute
+/// Neither VOIDCAD nor egui issues indirect draws or dispatches, so the check only adds two compute
 /// pipelines that wgpu builds while it creates the device. The Metal compiler of older Intel Macs
 /// fails on them ("Compiler encountered an internal error") and the device is lost before the
 /// window opens (#2146, #1538). Without the check wgpu also stops capping the adapter's buffer size
@@ -588,18 +588,6 @@ fn main() -> eframe::Result {
     cadcraft_ui_egui::dialogs::set_build_version(built_version());
     // First, so every start-up record is captured; see `logging`.
     let logger = logging::install();
-    // The update helper relaunches this binary after a self-update; it runs and exits here. A
-    // nightly build is updated by the Launcher only, so it never finishes a stable helper.
-    #[cfg(not(target_arch = "wasm32"))]
-    if !is_nightly()
-        && let Some(done) = craft_update::self_update::finish(&cadcraft_ui_egui::UPDATE_APP, &arguments)
-    {
-        if let Err(e) = done {
-            eprintln!("CADCraft update helper failed: {e}");
-            std::process::exit(1);
-        }
-        return Ok(());
-    }
     // `--help` and `--version` print to standard output and exit 0. A usage error (an unknown or
     // repeated flag, a missing or bad value, a bad CADCRAFT_CONTROL_PORT) names the argument on
     // standard error and exits 2 before the window opens.
@@ -611,7 +599,7 @@ fn main() -> eframe::Result {
     // the nightly profile is not part of the protocol.
     let control_port = if is_nightly() {
         if control_port.is_some() {
-            eprintln!("CADCraft Nightly: the control server is off in this channel; the option is ignored");
+            eprintln!("VOIDCAD Nightly: the control server is off in this channel; the option is ignored");
         }
         None
     } else {
@@ -625,11 +613,11 @@ fn main() -> eframe::Result {
             Some(Err(e)) => log::warn!("no log file: {e}"),
             None => {
                 logger.stderr_only();
-                log::warn!("no log file: no settings directory (an empty CADCRAFT_CONFIG_DIR turns it off)");
+                log::warn!("no log file: no settings directory (an empty VOIDCAD_CONFIG_DIR turns it off)");
             }
         }
     }
-    // A launch that only names files hands them to the CADCraft already running and exits.
+    // A launch that only names files hands them to the VOIDCAD already running and exits.
     let handed = single_instance::absolute(&files);
     let may_hand_off = handed.is_some() && !launch.new_window && !files.is_empty() && control_port.is_none() && !sample;
     let instance = match single_instance::claim(handed.as_deref().unwrap_or_default(), may_hand_off, launch_profile::current().root()) {
@@ -645,7 +633,7 @@ fn main() -> eframe::Result {
         match nightly_session::Session::begin_with_health(launch_profile::current().root(), built_version(), option_env!("CADCRAFT_BUILD_SHA")) {
             Ok((watch, unavailable)) => {
                 if unavailable {
-                    log::warn!("another CADCraft Nightly holds this profile's session lease; this window keeps no health record");
+                    log::warn!("another VOIDCAD Nightly holds this profile's session lease; this window keeps no health record");
                 }
                 let unclean = watch.as_ref().is_some_and(nightly_session::Session::previous_unclean);
                 (std::sync::Arc::new(std::sync::Mutex::new(watch)), unclean)
@@ -656,7 +644,7 @@ fn main() -> eframe::Result {
             }
         };
     if previous_unclean {
-        log::warn!("the previous CADCraft Nightly ended without finishing its session record");
+        log::warn!("the previous VOIDCAD Nightly ended without finishing its session record");
     }
     if let Some(dir) = &vars.config_dir {
         cadcraft_ui_egui::fault::install_report_hook(dir.join(cadcraft_ui_egui::fault::REPORT_DIR));
@@ -686,7 +674,7 @@ fn main() -> eframe::Result {
     let persistence_path = vars
         .portable_storage_file
         .clone()
-        .or_else(|| std::env::var_os("CADCRAFT_CONFIG_DIR").and_then(|_| vars.config_dir.as_ref().map(|d| d.join("app.ron"))));
+        .or_else(|| std::env::var_os("VOIDCAD_CONFIG_DIR").and_then(|_| vars.config_dir.as_ref().map(|d| d.join("app.ron"))));
     let mut options = eframe::NativeOptions {
         // The crosshair is drawn by the app: present without a queue on Linux/BSD, where X11
         // swapchains hold two frames back under vsync (`CADCRAFT_VSYNC=1` restores vsync).
@@ -742,7 +730,7 @@ fn main() -> eframe::Result {
             // it, so nothing after `run_native` can be relied on there.
             app.services.at_exit = Some(Box::new(move || nightly_session::finish_once(&exit_watch, previous_unclean)));
             if previous_unclean {
-                app.set_status("CADCraft Nightly ended unexpectedly last time; your drawings were recovered where autosave had them.");
+                app.set_status("VOIDCAD Nightly ended unexpectedly last time; your drawings were recovered where autosave had them.");
             }
             // File dialogs are sheets on macOS: a modal loop inside the event handler crashes the
             // app when the dialog is resized (#1527).
@@ -776,7 +764,7 @@ fn main() -> eframe::Result {
             #[cfg(target_os = "macos")]
             app.set_native_menus(vars.no_native_menu != Switch::On);
             if let Some(error) = &workspace_error {
-                eprintln!("CADCraft workspace: {error}");
+                eprintln!("VOIDCAD workspace: {error}");
                 app.set_status(error);
             }
             app.system_languages = vars.locale.map(|s| vec![s]).unwrap_or_else(|| sys_locale::get_locales().collect());
@@ -793,10 +781,7 @@ fn main() -> eframe::Result {
             // Autosave files (SAVEFILEPATH) default to `<settings dir>/autosave`.
             if let Some(dir) = &vars.config_dir {
                 app.enable_autosave(&dir.join("autosave"));
-                // A nightly build is updated by the Launcher, never by the app's own update check.
-                if !is_nightly() {
-                    app.enable_update_check();
-                }
+                // VOIDCAD has no release feed. Never install upstream CADCraft binaries.
                 // Startup LISP (acad.lsp, acaddoc.lsp) is read from `<settings>/support`; the
                 // folder is made so it is there to put them in.
                 let support = dir.join("support");
@@ -1016,9 +1001,9 @@ mod tests {
     #[test]
     fn the_version_lines_name_the_app_and_its_channel() {
         let nightly = nightly_version_line();
-        assert_eq!(nightly, format!("CADCraft {} (nightly-v1)", super::built_version()));
+        assert_eq!(nightly, format!("VOIDCAD {} (nightly-v1)", super::built_version()));
         assert!(!nightly.contains("Nightly "), "the version line must not rename the app: {nightly}");
-        assert_eq!(version_string(), format!("cadcraft {}", cadcraft_engine::build_version()));
+        assert_eq!(version_string(), format!("voidcad {}", super::built_version()));
     }
 
     /// View ▸ Theme ▸ System on Linux: winit reports no theme, so the desktop's answer stands in;

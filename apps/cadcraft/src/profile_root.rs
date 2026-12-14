@@ -8,16 +8,16 @@ use craft_nightly::AppProfileSpec;
 
 use crate::portable::PORTABLE_MARKER;
 
-pub const APP_ID: &str = "cadcraft";
+pub const APP_ID: &str = "voidcad";
 
 /// The app id eframe derives stable's storage folder from (`main.rs` `persistence_path`).
-const STABLE_PACKAGE_ID: &str = "ai.storyteller.cadcraft";
+const STABLE_PACKAGE_ID: &str = "org.voidcad.voidcad";
 
 /// The app id of the nightly bundle (`packaging/linux/flatpak-bundle.sh`).
-const NIGHTLY_PACKAGE_ID: &str = "ai.storyteller.cadcraft.nightly";
+const NIGHTLY_PACKAGE_ID: &str = "org.voidcad.voidcad.nightly";
 
-const STABLE_DIR_NAMES: &[&str] = &["CADCraft", "cadcraft"];
-const FORBIDDEN_ENV_VARS: &[&str] = &["CADCRAFT_CONFIG_DIR"];
+const STABLE_DIR_NAMES: &[&str] = &["VOIDCAD", "voidcad", "CADCraft", "cadcraft"];
+const FORBIDDEN_ENV_VARS: &[&str] = &["VOIDCAD_CONFIG_DIR", "CADCRAFT_CONFIG_DIR"];
 const PORTABLE_MARKERS: &[&str] = &[PORTABLE_MARKER];
 const FOLDER_ONLY_ENTRIES: &[&str] = &["autosave", "logs", "support", "single-instance", "plotters", "crash-reports"];
 
@@ -29,7 +29,7 @@ pub fn spec() -> AppProfileSpec {
 fn spec_with_env(env: impl Fn(&str) -> Option<OsString>) -> AppProfileSpec {
     AppProfileSpec {
         app_id: APP_ID,
-        display_name: "CADCraft",
+        display_name: "VOIDCAD",
         stable_dir_names: STABLE_DIR_NAMES,
         stable_package_id: STABLE_PACKAGE_ID,
         nightly_package_id: NIGHTLY_PACKAGE_ID,
@@ -57,15 +57,15 @@ fn extra_forbidden_roots(env: &impl Fn(&str) -> Option<OsString>) -> Vec<PathBuf
         roots.extend(["/usr/bin/cadcraft", "/usr/local/bin/cadcraft", "/opt/cadcraft"].map(PathBuf::from));
         // The stable Flatpak keeps its data in its own per-app folder.
         if let Some(home) = non_empty_abs(env, "HOME") {
-            roots.push(home.join(".var/app/ai.storyteller.cadcraft"));
+            roots.push(home.join(".var/app/org.voidcad.voidcad"));
         }
     }
     #[cfg(target_os = "macos")]
     {
         if let Some(home) = non_empty_abs(env, "HOME") {
             let library = home.join("Library");
-            roots.push(library.join("Preferences/ai.storyteller.cadcraft.plist"));
-            roots.push(library.join("Saved Application State/ai.storyteller.cadcraft.savedState"));
+            roots.push(library.join("Preferences/org.voidcad.voidcad.plist"));
+            roots.push(library.join("Saved Application State/org.voidcad.voidcad.savedState"));
             roots.push(home.join("Applications/CADCraft.app"));
         }
         roots.push(PathBuf::from("/Applications/CADCraft.app"));
@@ -130,7 +130,7 @@ mod tests {
 
         let s = spec_with_env(|key| env.get(key).cloned());
         assert_eq!(s.app_id, APP_ID);
-        assert_eq!(s.display_name, "CADCraft");
+        assert_eq!(s.display_name, "VOIDCAD");
         assert_eq!(s.stable_dir_names, STABLE_DIR_NAMES);
         assert_eq!(s.stable_package_id, STABLE_PACKAGE_ID);
         assert_eq!(s.nightly_package_id, NIGHTLY_PACKAGE_ID);
@@ -146,14 +146,12 @@ mod tests {
             assert!(s.extra_forbidden_roots.contains(&PathBuf::from("/usr/bin/cadcraft")));
             assert!(s.extra_forbidden_roots.contains(&PathBuf::from("/usr/local/bin/cadcraft")));
             assert!(s.extra_forbidden_roots.contains(&PathBuf::from("/opt/cadcraft")));
-            assert!(s.extra_forbidden_roots.contains(&PathBuf::from("/home/tester/.var/app/ai.storyteller.cadcraft")));
+            assert!(s.extra_forbidden_roots.contains(&PathBuf::from("/home/tester/.var/app/org.voidcad.voidcad")));
         }
         #[cfg(target_os = "macos")]
         {
-            assert!(s.extra_forbidden_roots.contains(&PathBuf::from("/home/tester/Library/Preferences/ai.storyteller.cadcraft.plist")));
-            assert!(
-                s.extra_forbidden_roots.contains(&PathBuf::from("/home/tester/Library/Saved Application State/ai.storyteller.cadcraft.savedState"))
-            );
+            assert!(s.extra_forbidden_roots.contains(&PathBuf::from("/home/tester/Library/Preferences/org.voidcad.voidcad.plist")));
+            assert!(s.extra_forbidden_roots.contains(&PathBuf::from("/home/tester/Library/Saved Application State/org.voidcad.voidcad.savedState")));
             assert!(s.extra_forbidden_roots.contains(&PathBuf::from("/home/tester/Applications/CADCraft.app")));
             assert!(s.extra_forbidden_roots.contains(&PathBuf::from("/Applications/CADCraft.app")));
         }

@@ -1,4 +1,4 @@
-//! Windows only: embed the app icon and version info into `cadcraft.exe`. Elsewhere a no-op.
+//! Windows only: embed the app icon and version info into `voidcad.exe`. Elsewhere a no-op.
 //!
 //! The build channel comes from `CADCRAFT_BUILD_CHANNEL`: `nightly-v1` compiles a Nightly build
 //! with its own icon and version, `stable`/unset is the stable build, and anything else is refused
@@ -33,10 +33,11 @@ fn main() {
     // The version the build reports: the prepared feed identity for a nightly (refused when it is
     // missing or is not a nightly identity), the crate version otherwise, followed by
     // `+<label>` when a downstream build sets CADCRAFT_BUILD_LABEL.
-    let crate_version = std::env::var("CARGO_PKG_VERSION").unwrap_or_default();
+    println!("cargo:rerun-if-changed=../../VOIDCAD_VERSION");
+    let crate_version = include_str!("../../VOIDCAD_VERSION").trim();
     let feed_identity = std::env::var("CADCRAFT_VERSION").ok();
     let label = std::env::var("CADCRAFT_BUILD_LABEL").ok();
-    let built_version = match build_channel::built_version(nightly, &crate_version, feed_identity.as_deref(), label.as_deref()) {
+    let built_version = match build_channel::built_version(nightly, crate_version, feed_identity.as_deref(), label.as_deref()) {
         Ok(version) => version,
         Err(message) => {
             eprintln!("{message}");
@@ -50,21 +51,24 @@ fn main() {
     }
     let mut res = winresource::WindowsResource::new();
     res.set_icon(build_channel::windows_icon_path(nightly))
-        .set("ProductName", if nightly { "CADCraft Nightly" } else { "CADCraft" })
-        .set("FileDescription", if nightly { "CADCraft Nightly computer-aided design" } else { "CADCraft computer-aided design" })
-        .set("CompanyName", "Learning Machines LLC")
+        .set("ProductName", if nightly { "VOIDCAD Nightly" } else { "VOIDCAD" })
+        .set("FileDescription", if nightly { "VOIDCAD Nightly computer-aided design" } else { "VOIDCAD computer-aided design" })
+        .set("CompanyName", "VOIDCAD contributors")
+        .set("Comments", "Based on CADCraft by Learning Machines LLC and the CADCraft contributors")
         .set("LegalCopyright", "Copyright (c) 2026 ArtCraft Team and the CADCraft contributors. MIT OR Apache-2.0.")
-        .set("OriginalFilename", "cadcraft.exe")
-        .set("InternalName", "cadcraft");
-    if nightly {
-        // The Launcher verifies the PE ProductVersion against the exact feed identity, not FileVersion.
-        res.set("ProductVersion", &built_version);
-    }
+        .set("OriginalFilename", "voidcad.exe")
+        .set("InternalName", "voidcad");
+    let mut parts = crate_version.split(['-', '+']).next().unwrap().split('.').map(|s| u64::from(s.parse::<u16>().unwrap()));
+    let numeric = (parts.next().unwrap() << 48) | (parts.next().unwrap() << 32) | (parts.next().unwrap() << 16);
+    res.set("ProductVersion", &built_version)
+        .set("FileVersion", &built_version)
+        .set_version_info(winresource::VersionInfo::PRODUCTVERSION, numeric)
+        .set_version_info(winresource::VersionInfo::FILEVERSION, numeric);
     if let Err(e) = res.compile() {
         if std::env::var_os("CADCRAFT_REQUIRE_WINRES").is_some() {
             eprintln!("embedding Windows resources failed: {e}");
             std::process::exit(1);
         }
-        println!("cargo:warning=cadcraft.exe built without icon/version resources: {e}");
+        println!("cargo:warning=voidcad.exe built without icon/version resources: {e}");
     }
 }
