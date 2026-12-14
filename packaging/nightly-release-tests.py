@@ -6,7 +6,7 @@ from pathlib import Path
 import re
 import unittest
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[1] / "docs/upstream-automation/cadcraft"
 INSTALLED_POLICY = ROOT / ".github/nightly-signing-policy.json"
 
 # The dedicated signer branch the installed policy names and the signer guard requires.
