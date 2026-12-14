@@ -33,6 +33,13 @@ Our goal is to make CAD free for everyone to use and easy for individuals and co
 | Windows ARM64, macOS, Linux, FreeBSD | No verified VOIDCAD build and launch on these platforms |
 | WebAssembly | Upstream web code is present. Browser operation is unverified. |
 
+### Windows x64 testing for v0.1.0-alpha
+
+- We have not tested VOIDCAD on a separate PC without development tools installed.
+- Before the privacy changes, all 1,810 automated tests passed.
+- After removing local build paths from the executable, we verified startup, basic drawing, and saving and reopening both DWG and DXF files. We did not rerun the full automated test suite on this build.
+- This is an alpha release. We cannot guarantee stability in production use or full compatibility with other CAD software.
+
 The table of features describes implemented code. End-to-end checks of every command, printer and drawing format are still pending. Upstream reports DWG R13/R14 reading as untested and DWG 2018 reading as tested only with synthetic files. Japanese text display also depends on available system fonts.
 
 ## Download and run
