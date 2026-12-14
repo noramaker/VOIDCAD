@@ -37,6 +37,8 @@ The table of features describes implemented code. End-to-end checks of every com
 
 ## Download and run
 
+**Windows security notice:** The v0.1.0-alpha executable is unsigned. Windows may display a SmartScreen or unknown publisher warning. Check the source and the published SHA-256, when available, before running it.
+
 There is no public VOIDCAD download, installer or ZIP yet. If you already have the VOIDCAD source tree, follow the steps below. CADCraft release packages install the upstream application.
 
 ### Build from source on Windows x64
@@ -45,8 +47,11 @@ There is no public VOIDCAD download, installer or ZIP yet. If you already have t
 2. Open PowerShell in the VOIDCAD source directory containing `Cargo.toml` and `VOIDCAD_VERSION`. The first build needs network access to fetch dependencies.
 3. Build the desktop app and open the sample drawing.
 
+For public builds use the [Windows release script](packaging/windows/build-voidcad.ps1). It remaps local paths, checks the executable and prints its SHA-256. Stop if the check fails. If dependencies are cached, you can append `-Offline` to the script invocation.
+
 ```powershell
-cargo build --release --locked -p cadcraft --bin voidcad
+powershell.exe -NoProfile -File .\packaging\windows\build-voidcad.ps1
+if ($LASTEXITCODE -ne 0) { throw 'Release build or privacy check failed' }
 .\target\release\voidcad.exe --sample
 ```
 

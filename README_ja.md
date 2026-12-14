@@ -37,6 +37,8 @@ VOIDCAD は、図面の作成から寸法・注記の記入、印刷までを行
 
 ## ダウンロード・起動方法
 
+**Windows のセキュリティ警告について**　v0.1.0-alpha の実行ファイルは未署名です。Windows が SmartScreen や発行元不明の警告を表示する場合があります。実行前に入手元を確認し、SHA-256 が公開されている場合は照合してください。
+
 現在、VOIDCAD の一般向けダウンロード先、インストーラー、配布用ZIPはありません。VOIDCAD のソースコードをお持ちの場合は、以下の手順で起動できます。CADCraft の配布パッケージでインストールされるのは派生元の製品です。
 
 ### Windows x64 でソースコードからビルドする
@@ -45,8 +47,11 @@ VOIDCAD は、図面の作成から寸法・注記の記入、印刷までを行
 2. `Cargo.toml` と `VOIDCAD_VERSION` がある VOIDCAD のプロジェクト直下で PowerShell を開きます。初回は依存ライブラリの取得にインターネット接続が必要です。
 3. 次のコマンドでデスクトップ版をビルドし、サンプル図面を開きます。
 
+[Windows 公開用ビルドスクリプト](packaging/windows/build-voidcad.ps1) はローカルパスを置換し、実行ファイルを検査して SHA-256 を表示します。検査に失敗した場合は配布しないでください。依存関係を取得済みの場合はスクリプトに `-Offline` を付けられます。
+
 ```powershell
-cargo build --release --locked -p cadcraft --bin voidcad
+powershell.exe -NoProfile -File .\packaging\windows\build-voidcad.ps1
+if ($LASTEXITCODE -ne 0) { throw 'Release build or privacy check failed' }
 .\target\release\voidcad.exe --sample
 ```
 

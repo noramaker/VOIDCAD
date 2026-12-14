@@ -8,6 +8,23 @@ VOIDCAD は CADCraft v0.22.0（8273ef22d6170d81c2aeec8bcf5d53d9f8c02ff0）から
 - Git 履歴を維持します。先端で削除した ArtCraft 画像8点も過去のコミットから取得できます。[旧ブランド条件](brand/LICENSE-brand.txt) の Forks and modified versions と履歴公開の関係は未確認です。履歴を含む公開の可否を権利者に書面で確認してから公開します。
 - [ブランド利用方針](../BRAND-GUIDELINES.md) に沿って、公式配布物と改変版の識別を確認します。第三者の権利や先行商標の確認は別途必要です。
 
+## Windows x64 公開用ビルド
+
+[README の前提環境](../README_ja.md) を用意し、プロジェクト直下の PowerShell で次を実行します。Rust のホストは `x86_64-pc-windows-msvc`、出力ディレクトリは Cargo の既定値を使います。既存の設定で出力先やコンパイラフラグを変更していないことを確認してください。
+
+```powershell
+git rev-parse HEAD
+rustc -Vv
+cargo -V
+powershell.exe -NoProfile -File .\packaging\windows\build-voidcad.ps1
+if ($LASTEXITCODE -ne 0) { throw 'Release build or privacy check failed' }
+```
+
+- 依存関係のキャッシュが揃っている場合はスクリプトに `-Offline` を付けます。`-CheckOnly` は同じ環境で既存の EXE だけを再検査します。検査に失敗した場合は、出力先に EXE が残っていても配布しないでください。
+- [ビルドスクリプト](../packaging/windows/build-voidcad.ps1) は `Cargo.lock` を固定し、ユーザープロファイル、作業フォルダー、Cargo・rustup の各ホームを実行時に取得します。依存先も含めて `--remap-path-prefix` を適用し、コンパイラが記録するパスを `/voidcad/` 以下の仮想パスに置換します。フラグ変更後の初回は依存ライブラリの再コンパイルが発生します。空き容量に余裕がないときは、専用の PowerShell で実行前に `$env:CARGO_BUILD_JOBS = "1"` を設定すると、時間はかかりますが同時コンパイルに伴う一時領域の使用量を抑えられます。
+- `target\release\voidcad.exe` のアーキテクチャと UTF-8・UTF-16LE 文字列を検査し、成功時にサイズと SHA-256 を出力します。短いユーザー名などは一般の文字列にも一致するため、検出時には非公開の環境で確認してください。コンパイラ以外が埋め込む情報や未知の秘密情報を網羅する検査ではありません。
+- 通常の `cargo build` では同じ置換が保証されません。公開前には必ず上記手順で生成したファイルを使い、起動・作図・保存・再読み込みを確認し、最終ファイルのハッシュを再照合します。PDB、ビルドログ、検証用設定やトークンは配布しません。再現手順は異なるツールチェーンでのバイト単位の同一性を保証しません。
+
 ## Windows ZIP の同梱チェック
 
 配布漏れを防ぐための推奨構成です。リポジトリ直下を基準に相対パスを保ちます。
