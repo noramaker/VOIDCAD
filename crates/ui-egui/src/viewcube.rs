@@ -1,3 +1,4 @@
+// Modified by the VOIDCAD project from CADCraft v0.22.0 (8273ef22).
 //! The navigation overlays on the drawing area: the ViewCube (Top face, Home, compass ring and
 //! the UCS menu) and the UCS icon.
 //!

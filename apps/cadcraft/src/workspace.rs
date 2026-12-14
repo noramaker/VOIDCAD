@@ -1,3 +1,4 @@
+// Modified by the VOIDCAD project from CADCraft v0.22.0 (8273ef22).
 //! Native workspace preferences. Drawing data and transient dialogs never enter this file.
 
 use std::fs::{self, File, OpenOptions};

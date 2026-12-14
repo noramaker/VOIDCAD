@@ -1,3 +1,4 @@
+// Modified by the VOIDCAD project from CADCraft v0.22.0 (8273ef22).
 //! Autosave and Drawing Recovery in the app. The engine decides what to write and writes it
 //! ([`cadcraft_engine::autosave`]); this runs it every frame, keeps SAVETIME, SAVEFILEPATH and ISAVEBAK with
 //! the preferences, and shows the Drawing Recovery list after a crash: each autosaved drawing can

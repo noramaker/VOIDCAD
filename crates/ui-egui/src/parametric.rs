@@ -1,3 +1,4 @@
+// Modified by the VOIDCAD project from CADCraft v0.22.0 (8273ef22).
 //! Parametric display: geometric constraint bars and dynamic dimensional constraints drawn over
 //! the canvas (from the engine's `constraints.inspect`), inline editing of a dimensional
 //! constraint's expression, the degrees of freedom left (`constraints.dof`: a status strip on

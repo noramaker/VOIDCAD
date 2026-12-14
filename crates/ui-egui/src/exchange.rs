@@ -1,3 +1,4 @@
+// Modified by the VOIDCAD project from CADCraft v0.22.0 (8273ef22).
 //! EXPORT, IMPORT, PUBLISH and PREVIEW from a menu, the tool bar or the command line: the first
 //! three ask for a file, PREVIEW shows the plot in a window. Calls with parameters (scripts, the
 //! control channel, MCP) never get here and never open a dialog: they run the engine commands.

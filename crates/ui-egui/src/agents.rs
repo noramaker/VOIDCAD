@@ -1,3 +1,4 @@
+// Modified by the VOIDCAD project from CADCraft v0.22.0 (8273ef22).
 //! Agents in the open window. While the ArtCraft Launcher's switch (Settings › AI agents) lets agents
 //! use VOIDCAD, the app serves its control channel on loopback for them, with a token kept in its
 //! settings folder, and publishes where in `agent-connection.json` beside it; `cadcraft-cli mcp`

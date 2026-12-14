@@ -1,3 +1,4 @@
+// Modified by the VOIDCAD project from CADCraft v0.22.0 (8273ef22).
 use super::widgets::draw_lock;
 use super::{CadApp, Color32, Pos2, Rect, Shape, Stroke, Tokens, Vec2, pos2, vec2};
 

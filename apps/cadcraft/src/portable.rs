@@ -1,3 +1,4 @@
+// Modified by the VOIDCAD project from CADCraft v0.22.0 (8273ef22).
 //! Windows portable ZIP settings, selected by a marker beside the executable.
 
 use std::io::Write as _;

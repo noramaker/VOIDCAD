@@ -1,3 +1,4 @@
+// Modified by the VOIDCAD project from CADCraft v0.22.0 (8273ef22).
 //! The app id and the channel name every VOIDCAD OS window and caption carries, plus the
 //! startup identity the desktop selects before any UI service exists.
 //!

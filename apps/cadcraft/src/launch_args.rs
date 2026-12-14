@@ -1,3 +1,4 @@
+// Modified by the VOIDCAD project from CADCraft v0.22.0 (8273ef22).
 //! The desktop app's command line, as clap types: `voidcad --help` comes from these doc comments
 //! and its Environment section from [`crate::env::VARS`], so the help and the parsers can't disagree. Anything they don't declare is a usage error naming
 //! it (exit status 2), so a typo such as `--sampel` doesn't open the window and then fail to open

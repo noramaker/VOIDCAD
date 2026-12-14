@@ -1,3 +1,4 @@
+// Modified by the VOIDCAD project from CADCraft v0.22.0 (8273ef22).
 //! One VOIDCAD per Windows sign-in: a launch that only names files hands them to the VOIDCAD
 //! that is already running, where they open as tabs, and exits.
 //!

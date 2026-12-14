@@ -1,3 +1,4 @@
+// Modified by the VOIDCAD project from CADCraft v0.22.0 (8273ef22).
 //! Block Attribute Manager (BATTMAN): a block's attribute definitions in a list, with buttons to
 //! synchronize, move and remove them and fields to edit the selected one. Every change runs the
 //! `battman` command (`app.run`), so it is undoable and scriptable.

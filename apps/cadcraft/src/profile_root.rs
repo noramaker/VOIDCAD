@@ -1,3 +1,4 @@
+// Modified by the VOIDCAD project from CADCraft v0.22.0 (8273ef22).
 //! CADCraft's `craft-nightly` isolation specification: stable paths, environment fence,
 //! portable-mode markers, folder-only entries, and platform-specific forbidden roots.
 

@@ -1,3 +1,5 @@
+> Modified by the VOIDCAD project from CADCraft v0.22.0 (8273ef22).
+
 # Interface languages
 
 Choose **Edit → Interface Language** and select **Auto (system language)**, **English**,

@@ -1,3 +1,4 @@
+// Modified by the VOIDCAD project from CADCraft v0.22.0 (8273ef22).
 //! macOS: CADCraft's menu tree as the native system menu bar. Items dispatch through the same
 //! command path as the in-window menus; enablement is refreshed a few times per second.
 

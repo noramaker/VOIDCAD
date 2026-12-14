@@ -1,0 +1,967 @@
+Package	Version	Declared licence	Text ID	Source SHA-256	Original document
+acadrust	0.6.9	MPL-2.0	T001	9e83d639d5f01d42bd019923d48cc485155f10d20c81f6294902976fe2715fca	https://github.com/storytold/acadrust/blob/468b9d8e317755209020d5d3f2f1c8a76210c47f/LICENSE
+acadrust	0.6.9	MPL-2.0	T002	1d2aefa0d656aafe286d8601a35d078ddc43bbae72bd40706e3adc8bb57aa9c2	https://github.com/storytold/acadrust/blob/468b9d8e317755209020d5d3f2f1c8a76210c47f/THIRD_PARTY_NOTICES.md
+accesskit	0.25.2	MIT OR Apache-2.0	T003	62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a	https://github.com/AccessKit/accesskit/blob/f3026222559c7f5f46d8f25cb7404de68eb149f0/LICENSE-APACHE
+accesskit	0.25.2	MIT OR Apache-2.0	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://github.com/AccessKit/accesskit/blob/f3026222559c7f5f46d8f25cb7404de68eb149f0/LICENSE-MIT
+accesskit	0.25.2	MIT OR Apache-2.0	T005	845022e0c1db1abb41a6ba4cd3c4b674ec290f3359d9d3c78ae558d4c0ed9308	https://github.com/AccessKit/accesskit/blob/f3026222559c7f5f46d8f25cb7404de68eb149f0/LICENSE.chromium
+accesskit_consumer	0.39.2	MIT OR Apache-2.0	T003	62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a	https://github.com/AccessKit/accesskit/blob/f3026222559c7f5f46d8f25cb7404de68eb149f0/LICENSE-APACHE
+accesskit_consumer	0.39.2	MIT OR Apache-2.0	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://github.com/AccessKit/accesskit/blob/f3026222559c7f5f46d8f25cb7404de68eb149f0/LICENSE-MIT
+accesskit_consumer	0.39.2	MIT OR Apache-2.0	T005	845022e0c1db1abb41a6ba4cd3c4b674ec290f3359d9d3c78ae558d4c0ed9308	https://github.com/AccessKit/accesskit/blob/f3026222559c7f5f46d8f25cb7404de68eb149f0/LICENSE.chromium
+accesskit_windows	0.35.2	MIT OR Apache-2.0	T003	62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a	https://github.com/AccessKit/accesskit/blob/f3026222559c7f5f46d8f25cb7404de68eb149f0/LICENSE-APACHE
+accesskit_windows	0.35.2	MIT OR Apache-2.0	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://github.com/AccessKit/accesskit/blob/f3026222559c7f5f46d8f25cb7404de68eb149f0/LICENSE-MIT
+accesskit_windows	0.35.2	MIT OR Apache-2.0	T005	845022e0c1db1abb41a6ba4cd3c4b674ec290f3359d9d3c78ae558d4c0ed9308	https://github.com/AccessKit/accesskit/blob/f3026222559c7f5f46d8f25cb7404de68eb149f0/LICENSE.chromium
+accesskit_winit	0.34.2	Apache-2.0	T003	62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a	https://github.com/AccessKit/accesskit/blob/f3026222559c7f5f46d8f25cb7404de68eb149f0/LICENSE-APACHE
+accesskit_winit	0.34.2	Apache-2.0	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://github.com/AccessKit/accesskit/blob/f3026222559c7f5f46d8f25cb7404de68eb149f0/LICENSE-MIT
+accesskit_winit	0.34.2	Apache-2.0	T005	845022e0c1db1abb41a6ba4cd3c4b674ec290f3359d9d3c78ae558d4c0ed9308	https://github.com/AccessKit/accesskit/blob/f3026222559c7f5f46d8f25cb7404de68eb149f0/LICENSE.chromium
+adler2	2.0.1	0BSD OR MIT OR Apache-2.0	T006	861399f8c21c042b110517e76dc6b63a2b334276c8cf17412fc3c8908ca8dc17	https://docs.rs/crate/adler2/2.0.1/source/LICENSE-0BSD
+adler2	2.0.1	0BSD OR MIT OR Apache-2.0	T007	8ada45cd9f843acf64e4722ae262c622a2b3b3007c7310ef36ac1061a30f6adb	https://docs.rs/crate/adler2/2.0.1/source/LICENSE-APACHE
+adler2	2.0.1	0BSD OR MIT OR Apache-2.0	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://docs.rs/crate/adler2/2.0.1/source/LICENSE-MIT
+ahash	0.8.12	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/ahash/0.8.12/source/LICENSE-APACHE
+ahash	0.8.12	MIT OR Apache-2.0	T009	0444c6991eead6822f7b9102e654448d51624431119546492e8b231db42c48bb	https://docs.rs/crate/ahash/0.8.12/source/LICENSE-MIT
+allocator-api2	0.2.21	MIT OR Apache-2.0	T003	20fe7b00e904ed690e3b9fd6073784d3fc428141dbd10b81c01fd143d0797f58	https://docs.rs/crate/allocator-api2/0.2.21/source/LICENSE-APACHE
+allocator-api2	0.2.21	MIT OR Apache-2.0	T004	36516aefdc84c5d5a1e7485425913a22dbda69eb1930c5e84d6ae4972b5194b9	https://docs.rs/crate/allocator-api2/0.2.21/source/LICENSE-MIT
+alloc-no-stdlib	2.0.4	BSD-3-Clause	T010	c0c56f26d9c051cac4d200c34c84e7ae9aaa853e01a982a1df08b09931e518ae	https://docs.rs/crate/alloc-no-stdlib/2.0.4/source/LICENSE
+alloc-no-stdlib	3.0.0	BSD-3-Clause	T010	c0c56f26d9c051cac4d200c34c84e7ae9aaa853e01a982a1df08b09931e518ae	https://docs.rs/crate/alloc-no-stdlib/3.0.0/source/LICENSE
+alloc-stdlib	0.2.4	BSD-3-Clause	T010	c0c56f26d9c051cac4d200c34c84e7ae9aaa853e01a982a1df08b09931e518ae	https://github.com/dropbox/rust-alloc-no-stdlib/blob/ae42d22078b98549e987d2f03d12df7b984fde47/LICENSE
+alloc-stdlib	0.3.0	BSD-3-Clause	T010	c0c56f26d9c051cac4d200c34c84e7ae9aaa853e01a982a1df08b09931e518ae	https://github.com/dropbox/rust-alloc-no-stdlib/blob/0a81fd6928ea3b33c8cd484aa4575d50ffb98012/LICENSE
+anstream	1.0.0	MIT OR Apache-2.0	T011	c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08	https://docs.rs/crate/anstream/1.0.0/source/LICENSE-APACHE
+anstream	1.0.0	MIT OR Apache-2.0	T012	6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6	https://docs.rs/crate/anstream/1.0.0/source/LICENSE-MIT
+anstyle	1.0.14	MIT OR Apache-2.0	T011	c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08	https://docs.rs/crate/anstyle/1.0.14/source/LICENSE-APACHE
+anstyle	1.0.14	MIT OR Apache-2.0	T012	6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6	https://docs.rs/crate/anstyle/1.0.14/source/LICENSE-MIT
+anstyle-parse	1.0.0	MIT OR Apache-2.0	T011	c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08	https://docs.rs/crate/anstyle-parse/1.0.0/source/LICENSE-APACHE
+anstyle-parse	1.0.0	MIT OR Apache-2.0	T012	6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6	https://docs.rs/crate/anstyle-parse/1.0.0/source/LICENSE-MIT
+anstyle-query	1.1.5	MIT OR Apache-2.0	T011	c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08	https://docs.rs/crate/anstyle-query/1.1.5/source/LICENSE-APACHE
+anstyle-query	1.1.5	MIT OR Apache-2.0	T012	6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6	https://docs.rs/crate/anstyle-query/1.1.5/source/LICENSE-MIT
+anstyle-wincon	3.0.11	MIT OR Apache-2.0	T011	c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08	https://docs.rs/crate/anstyle-wincon/3.0.11/source/LICENSE-APACHE
+anstyle-wincon	3.0.11	MIT OR Apache-2.0	T012	6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6	https://docs.rs/crate/anstyle-wincon/3.0.11/source/LICENSE-MIT
+anyhow	1.0.104	MIT OR Apache-2.0	T003	62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a	https://docs.rs/crate/anyhow/1.0.104/source/LICENSE-APACHE
+anyhow	1.0.104	MIT OR Apache-2.0	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://docs.rs/crate/anyhow/1.0.104/source/LICENSE-MIT
+arboard	3.7.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://docs.rs/crate/arboard/3.7.0/source/LICENSE-APACHE.txt
+arboard	3.7.0	MIT OR Apache-2.0	T014	f35468024534e0f4f16bb94cd0e88c87fbd1314f919c2645a07d350fb77b40c0	https://docs.rs/crate/arboard/3.7.0/source/LICENSE-MIT.txt
+arrayref	0.3.9	BSD-2-Clause	T015	1bc7e6f475b3ec99b7e2643411950ae2368c250dd4c5c325f80f9811362a94a1	https://docs.rs/crate/arrayref/0.3.9/source/LICENSE
+arrayvec	0.7.8	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/arrayvec/0.7.8/source/LICENSE-APACHE
+arrayvec	0.7.8	MIT OR Apache-2.0	T016	4da95ec4ecb65b738d470b7d762894ad9c97da93e6cbfb18b570fc2c96f4b871	https://docs.rs/crate/arrayvec/0.7.8/source/LICENSE-MIT
+ash	0.38.0+1.3.281	MIT OR Apache-2.0	T017	0e8a410375e1ee5c75c6198b08b534fec6e5edef766cf971bab4a404542636ab	https://docs.rs/crate/ash/0.38.0+1.3.281/source/LICENSE-APACHE
+ash	0.38.0+1.3.281	MIT OR Apache-2.0	T018	c733ccf8ab25df175a63d9d844677b98e3a5ab8f8de1c1616087e6868a7f948e	https://docs.rs/crate/ash/0.38.0+1.3.281/source/LICENSE-MIT
+base64	0.22.1	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/base64/0.22.1/source/LICENSE-APACHE
+base64	0.22.1	MIT OR Apache-2.0	T019	0dd882e53de11566d50f8e8e2d5a651bcf3fabee4987d70f306233cf39094ba7	https://docs.rs/crate/base64/0.22.1/source/LICENSE-MIT
+base64	0.23.1	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/base64/0.23.1/source/LICENSE-APACHE
+base64	0.23.1	MIT OR Apache-2.0	T020	ab499c75a0f0da8e0fe83bf9ba3a27e5c39705310f07107c6c66b69958d2401c	https://docs.rs/crate/base64/0.23.1/source/LICENSE-MIT
+base64ct	1.8.3	Apache-2.0 OR MIT	T021	a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5	https://docs.rs/crate/base64ct/1.8.3/source/LICENSE-APACHE
+base64ct	1.8.3	Apache-2.0 OR MIT	T022	2d1c57bff28344b9e698f51063bc8509799cc4c99a4e0cf2aa3f7e7c3e1f9a9d	https://docs.rs/crate/base64ct/1.8.3/source/LICENSE-MIT
+bit_field	0.10.4	MIT OR Apache-2.0	T011	b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1	https://docs.rs/crate/bit_field/0.10.4/source/LICENSE-APACHE
+bit_field	0.10.4	MIT OR Apache-2.0	T023	2346961b4509d62a2f1c9327f84c64958593d84d9c3d87dd8fee45e3de1a9a58	https://docs.rs/crate/bit_field/0.10.4/source/LICENSE-MIT
+bitflags	1.3.2	MIT/Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/bitflags/1.3.2/source/LICENSE-APACHE
+bitflags	1.3.2	MIT/Apache-2.0	T024	6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb	https://docs.rs/crate/bitflags/1.3.2/source/LICENSE-MIT
+bitflags	2.13.2	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/bitflags/2.13.2/source/LICENSE-APACHE
+bitflags	2.13.2	MIT OR Apache-2.0	T024	6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb	https://docs.rs/crate/bitflags/2.13.2/source/LICENSE-MIT
+bit-set	0.10.0	Apache-2.0 OR MIT	T025	8173d5c29b4f956d532781d2b86e4e30f83e6b7878dce18c919451d6ba707c90	https://docs.rs/crate/bit-set/0.10.0/source/LICENSE-APACHE
+bit-set	0.10.0	Apache-2.0 OR MIT	T026	6b56ddc7cd80419e5e22e075f2252d720f6cbe17e3e2c17383095ee2712bcffa	https://docs.rs/crate/bit-set/0.10.0/source/LICENSE-MIT
+bit-vec	0.9.1	Apache-2.0 OR MIT	T025	8173d5c29b4f956d532781d2b86e4e30f83e6b7878dce18c919451d6ba707c90	https://docs.rs/crate/bit-vec/0.9.1/source/LICENSE-APACHE
+bit-vec	0.9.1	Apache-2.0 OR MIT	T027	f51ac2c59a222f7476ce507ca879960e2b64ea64bb2786eefdbeb7b0b538d1b7	https://docs.rs/crate/bit-vec/0.9.1/source/LICENSE-MIT
+block-buffer	0.10.4	MIT OR Apache-2.0	T021	a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5	https://docs.rs/crate/block-buffer/0.10.4/source/LICENSE-APACHE
+block-buffer	0.10.4	MIT OR Apache-2.0	T028	d5c22aa3118d240e877ad41c5d9fa232f9c77d757d4aac0c2f943afc0a95e0ef	https://docs.rs/crate/block-buffer/0.10.4/source/LICENSE-MIT
+block-buffer	0.12.2	MIT OR Apache-2.0	T021	a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5	https://docs.rs/crate/block-buffer/0.12.2/source/LICENSE-APACHE
+block-buffer	0.12.2	MIT OR Apache-2.0	T029	98181e7249d0c01737645ec982499ce99a0f07eb8f7d625b8840d799d10dbc01	https://docs.rs/crate/block-buffer/0.12.2/source/LICENSE-MIT
+brotli	8.0.4	BSD-3-Clause AND MIT	T010	c0c56f26d9c051cac4d200c34c84e7ae9aaa853e01a982a1df08b09931e518ae	https://docs.rs/crate/brotli/8.0.4/source/LICENSE.BSD-3-Clause
+brotli	8.0.4	BSD-3-Clause AND MIT	T030	3d180008e36922a4e8daec11c34c7af264fed5962d07924aea928c38e8663c94	https://docs.rs/crate/brotli/8.0.4/source/LICENSE.MIT
+brotli-decompressor	5.0.3	BSD-3-Clause/MIT	T010	c0c56f26d9c051cac4d200c34c84e7ae9aaa853e01a982a1df08b09931e518ae	https://docs.rs/crate/brotli-decompressor/5.0.3/source/LICENSE
+brotli-decompressor	6.3.2	BSD-3-Clause/MIT	T010	c0c56f26d9c051cac4d200c34c84e7ae9aaa853e01a982a1df08b09931e518ae	https://docs.rs/crate/brotli-decompressor/6.3.2/source/LICENSE
+bumpalo	3.20.3	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/bumpalo/3.20.3/source/LICENSE-APACHE
+bumpalo	3.20.3	MIT OR Apache-2.0	T031	65f94e99ddaf4f5d1782a6dae23f35d4293a9a01444a13135a6887017d353cee	https://docs.rs/crate/bumpalo/3.20.3/source/LICENSE-MIT
+bytemuck	1.25.2	Zlib OR Apache-2.0 OR MIT	T032	e3ba223bb1423f0aad8c3dfce0fe3148db48926d41e6fbc3afbbf5ff9e1c89cb	https://docs.rs/crate/bytemuck/1.25.2/source/LICENSE-APACHE
+bytemuck	1.25.2	Zlib OR Apache-2.0 OR MIT	T033	9df9ba60a11af705f2e451b53762686e615d86f76b169cf075c3237730dbd7e2	https://docs.rs/crate/bytemuck/1.25.2/source/LICENSE-MIT
+bytemuck	1.25.2	Zlib OR Apache-2.0 OR MIT	T034	84b34dd7608f7fb9b17bd588a6bf392bf7de504e2716f024a77d89f1b145a151	https://docs.rs/crate/bytemuck/1.25.2/source/LICENSE-ZLIB
+bytemuck_derive	1.12.1	Zlib OR Apache-2.0 OR MIT	T032	e3ba223bb1423f0aad8c3dfce0fe3148db48926d41e6fbc3afbbf5ff9e1c89cb	https://docs.rs/crate/bytemuck_derive/1.12.1/source/LICENSE-APACHE
+bytemuck_derive	1.12.1	Zlib OR Apache-2.0 OR MIT	T033	9df9ba60a11af705f2e451b53762686e615d86f76b169cf075c3237730dbd7e2	https://docs.rs/crate/bytemuck_derive/1.12.1/source/LICENSE-MIT
+bytemuck_derive	1.12.1	Zlib OR Apache-2.0 OR MIT	T034	84b34dd7608f7fb9b17bd588a6bf392bf7de504e2716f024a77d89f1b145a151	https://docs.rs/crate/bytemuck_derive/1.12.1/source/LICENSE-ZLIB
+byteorder	1.5.0	Unlicense OR MIT	T035	01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f	https://docs.rs/crate/byteorder/1.5.0/source/COPYING
+byteorder	1.5.0	Unlicense OR MIT	T036	0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f	https://docs.rs/crate/byteorder/1.5.0/source/LICENSE-MIT
+byteorder	1.5.0	Unlicense OR MIT	T037	7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c	https://docs.rs/crate/byteorder/1.5.0/source/UNLICENSE
+byteorder-lite	0.1.0	Unlicense OR MIT	T036	0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f	https://docs.rs/crate/byteorder-lite/0.1.0/source/LICENSE-MIT
+byteorder-lite	0.1.0	Unlicense OR MIT	T037	7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c	https://docs.rs/crate/byteorder-lite/0.1.0/source/UNLICENSE
+bytes	1.12.1	MIT	T038	45f522cacecb1023856e46df79ca625dfc550c94910078bd8aec6e02880b3d42	https://docs.rs/crate/bytes/1.12.1/source/LICENSE
+calendrical_calculations	0.2.4	Apache-2.0	T039	192ea857d1bff2b87c174de36cbae5c173234726c6b8eceab9790a535d7dbc95	https://docs.rs/crate/calendrical_calculations/0.2.4/source/LICENSE
+cfg-if	1.0.5	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/cfg-if/1.0.5/source/LICENSE-APACHE
+cfg-if	1.0.5	MIT OR Apache-2.0	T040	378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397	https://docs.rs/crate/cfg-if/1.0.5/source/LICENSE-MIT
+chrono	0.4.45	MIT OR Apache-2.0	T041	946c9835d8034d24404f8cfec5f4654cee5dad17e944afc3d06d742cf2882831	https://docs.rs/crate/chrono/0.4.45/source/LICENSE.txt
+clap	4.6.10	MIT OR Apache-2.0	T042	249fdb6694467dd615b259f7ddde07be3f8ae5a72cecebb0e24f6629af4215fe	https://docs.rs/crate/clap/4.6.10/source/LICENSE-APACHE
+clap	4.6.10	MIT OR Apache-2.0	T012	6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6	https://docs.rs/crate/clap/4.6.10/source/LICENSE-MIT
+clap_builder	4.6.10	MIT OR Apache-2.0	T042	249fdb6694467dd615b259f7ddde07be3f8ae5a72cecebb0e24f6629af4215fe	https://docs.rs/crate/clap_builder/4.6.10/source/LICENSE-APACHE
+clap_builder	4.6.10	MIT OR Apache-2.0	T012	6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6	https://docs.rs/crate/clap_builder/4.6.10/source/LICENSE-MIT
+clap_derive	4.6.9	MIT OR Apache-2.0	T042	249fdb6694467dd615b259f7ddde07be3f8ae5a72cecebb0e24f6629af4215fe	https://docs.rs/crate/clap_derive/4.6.9/source/LICENSE-APACHE
+clap_derive	4.6.9	MIT OR Apache-2.0	T012	6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6	https://docs.rs/crate/clap_derive/4.6.9/source/LICENSE-MIT
+clap_lex	1.1.1	MIT OR Apache-2.0	T042	249fdb6694467dd615b259f7ddde07be3f8ae5a72cecebb0e24f6629af4215fe	https://docs.rs/crate/clap_lex/1.1.1/source/LICENSE-APACHE
+clap_lex	1.1.1	MIT OR Apache-2.0	T012	6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6	https://docs.rs/crate/clap_lex/1.1.1/source/LICENSE-MIT
+clipboard-win	5.4.3	BSL-1.0	T043	c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566	https://github.com/DoumanAsh/clipboard-win/blob/ed27008ae5d1f10cfbb266de039f0fb35fd05a56/LICENSE
+cobs	0.3.0	MIT OR Apache-2.0	T011	c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08	https://docs.rs/crate/cobs/0.3.0/source/LICENSE-APACHE
+cobs	0.3.0	MIT OR Apache-2.0	T044	e0cfa1006a64520633de6bfbf563f5b1bea04ef0c5b73f049681931fa297dda3	https://docs.rs/crate/cobs/0.3.0/source/LICENSE-MIT
+codespan-reporting	0.13.1	Apache-2.0	T045	c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4	https://docs.rs/crate/codespan-reporting/0.13.1/source/LICENSE
+color	0.3.3	Apache-2.0 OR MIT	T046	a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9	https://docs.rs/crate/color/0.3.3/source/LICENSE-APACHE
+color	0.3.3	Apache-2.0 OR MIT	T047	508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1	https://docs.rs/crate/color/0.3.3/source/LICENSE-MIT
+color_quant	1.1.0	MIT	T048	592dc80f1a865d20d61a2006a2d29ce34a2bc28cd7e868ab300fdeed6da154ca	https://docs.rs/crate/color_quant/1.1.0/source/LICENSE
+colorchoice	1.0.5	MIT OR Apache-2.0	T011	c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08	https://docs.rs/crate/colorchoice/1.0.5/source/LICENSE-APACHE
+colorchoice	1.0.5	MIT OR Apache-2.0	T012	6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6	https://docs.rs/crate/colorchoice/1.0.5/source/LICENSE-MIT
+const-oid	0.10.3	Apache-2.0 OR MIT	T021	a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5	https://docs.rs/crate/const-oid/0.10.3/source/LICENSE-APACHE
+const-oid	0.10.3	Apache-2.0 OR MIT	T049	73b9dc2e79c7308998dd30296e073aefaefb944a68fb89aa412c23c0edcabcaa	https://docs.rs/crate/const-oid/0.10.3/source/LICENSE-MIT
+core_detect	1.0.0	MIT/Apache-2.0	T008	769f80b5bcb42ed0af4e4d2fd74e1ac9bf843cb80c5a29219d1ef3544428a6bb	https://docs.rs/crate/core_detect/1.0.0/source/LICENSE-APACHE
+core_detect	1.0.0	MIT/Apache-2.0	T050	8569ebf6bf52937b961d9c9c934d8400a2bb6b09651a9afacbb3fc18fe5c09b1	https://docs.rs/crate/core_detect/1.0.0/source/LICENSE-MIT
+core_maths	0.1.1	MIT	T051	9ebf8c4cc0b735ca13a766451f7b8097db3185975ceb2ba94b5abf439156a91f	https://docs.rs/crate/core_maths/0.1.1/source/LICENSE
+cpufeatures	0.2.17	MIT OR Apache-2.0	T021	a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5	https://docs.rs/crate/cpufeatures/0.2.17/source/LICENSE-APACHE
+cpufeatures	0.2.17	MIT OR Apache-2.0	T052	ae9baa7beea910273c2f384c2a6b721fb7bd02bda3436074a1072e4ee689f985	https://docs.rs/crate/cpufeatures/0.2.17/source/LICENSE-MIT
+cpufeatures	0.3.1	MIT OR Apache-2.0	T021	a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5	https://docs.rs/crate/cpufeatures/0.3.1/source/LICENSE-APACHE
+cpufeatures	0.3.1	MIT OR Apache-2.0	T049	73b9dc2e79c7308998dd30296e073aefaefb944a68fb89aa412c23c0edcabcaa	https://docs.rs/crate/cpufeatures/0.3.1/source/LICENSE-MIT
+craft-ai-agents	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-ai-integrations/blob/d94a3593adcff504eaaad9e5aee4c84fd2f07a72/LICENSE-APACHE
+craft-ai-agents	0.1.0	MIT OR Apache-2.0	T053	5200d520ea5ae6660c930155d19ac609f1741221e63ab4ea2f3208a662e161db	https://github.com/storytold/craft-ai-integrations/blob/d94a3593adcff504eaaad9e5aee4c84fd2f07a72/LICENSE-MIT
+craft-atomic	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-atomic	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-atomic	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-automation	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-automation	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-automation	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-behavior	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-behavior	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-behavior	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-cloud-ui	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-cloud-ui	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-cloud-ui	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-codepage	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-codepage	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-codepage	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-control	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-control	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-control	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-control-protocol	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-control-protocol	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-control-protocol	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-csv	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-csv	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-csv	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-dds	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-dds	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-dds	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-docpath	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-docpath	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-docpath	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-dwg	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-dwg	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-dwg	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-dxf	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-dxf	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-dxf	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-flags	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-flags	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-flags	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-font-catalog	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-font-catalog	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-font-catalog	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-fonts-build	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-fonts-build	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-fonts-build	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-geom	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-geom	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-geom	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-host	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-host	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-host	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-i18n	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-i18n	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-i18n	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-image-codecs	0.1.0	MIT OR Apache-2.0	T056	40a0be32e35eb8cb495c82adde42bfcb5cfb39fef7ee6d9c277c30c2bec9c482	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/crates/image-codecs/NOTICE
+craft-image-codecs	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-image-codecs	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-image-codecs	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-jpeg	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-jpeg	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-jpeg	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-jsonrpc	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-jsonrpc	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-jsonrpc	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-keymap	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-keymap	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-keymap	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-mcp	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-mcp	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-mcp	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-metadata	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-metadata	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-metadata	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-mime	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-mime	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-mime	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-nightly	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-nightly	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-nightly	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-pathops	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-pathops	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-pathops	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-pdf	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-pdf	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-pdf	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-pdf	0.1.0	MIT OR Apache-2.0	T013	0cec06e0e55fbc3dc5cee4fca9b607f66cb8f4e4dbcf3b3c013594dd156732e9	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/licenses/pdf-backend/hayro-cmap/LICENSE-APACHE
+craft-pdf	0.1.0	MIT OR Apache-2.0	T057	51b50e6120c344dcc146bbd6375ca1c78e079d97c8bea76e67a53d6ff0efebac	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/licenses/pdf-backend/hayro-cmap/LICENSE-MIT
+craft-pdf	0.1.0	MIT OR Apache-2.0	T058	742665db9c8e1bc72603c6d319ca3e90b83bd6d95202f0cd4ef11068a07a9c29	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/licenses/pdf-backend/hayro-cmap/LICENSE.txt
+craft-pdf	0.1.0	MIT OR Apache-2.0	T013	0cec06e0e55fbc3dc5cee4fca9b607f66cb8f4e4dbcf3b3c013594dd156732e9	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/licenses/pdf-backend/hayro-interpret/LICENSE-APACHE
+craft-pdf	0.1.0	MIT OR Apache-2.0	T057	51b50e6120c344dcc146bbd6375ca1c78e079d97c8bea76e67a53d6ff0efebac	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/licenses/pdf-backend/hayro-interpret/LICENSE-MIT
+craft-pdf	0.1.0	MIT OR Apache-2.0	T059	469d87b5fa48f8aaf69e25f4fcac3a309c97dbb7d561b917638abdb640e004d9	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/licenses/pdf-backend/hayro-interpret/assets/CGATS_LICENSE.txt
+craft-pdf	0.1.0	MIT OR Apache-2.0	T060	b578cdd2345840ada550bd12519533812320d5f1d21cf4c1c7e1b1b0a31c98b7	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/licenses/pdf-backend/hayro-interpret/assets/LICENSE_FOXIT
+craft-pdf	0.1.0	MIT OR Apache-2.0	T013	0cec06e0e55fbc3dc5cee4fca9b607f66cb8f4e4dbcf3b3c013594dd156732e9	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/licenses/pdf-backend/hayro-jbig2/LICENSE-APACHE
+craft-pdf	0.1.0	MIT OR Apache-2.0	T057	51b50e6120c344dcc146bbd6375ca1c78e079d97c8bea76e67a53d6ff0efebac	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/licenses/pdf-backend/hayro-jbig2/LICENSE-MIT
+craft-pdf	0.1.0	MIT OR Apache-2.0	T013	0cec06e0e55fbc3dc5cee4fca9b607f66cb8f4e4dbcf3b3c013594dd156732e9	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/licenses/pdf-backend/hayro-syntax/LICENSE-APACHE
+craft-pdf	0.1.0	MIT OR Apache-2.0	T057	51b50e6120c344dcc146bbd6375ca1c78e079d97c8bea76e67a53d6ff0efebac	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/licenses/pdf-backend/hayro-syntax/LICENSE-MIT
+craft-pdf	0.1.0	MIT OR Apache-2.0	T013	0cec06e0e55fbc3dc5cee4fca9b607f66cb8f4e4dbcf3b3c013594dd156732e9	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/licenses/pdf-backend/hayro/LICENSE-APACHE
+craft-pdf	0.1.0	MIT OR Apache-2.0	T057	51b50e6120c344dcc146bbd6375ca1c78e079d97c8bea76e67a53d6ff0efebac	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/licenses/pdf-backend/hayro/LICENSE-MIT
+craft-platform	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/crates/platform/LICENSE-APACHE
+craft-platform	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/crates/platform/LICENSE-MIT
+craft-platform	0.1.0	MIT OR Apache-2.0	T061	b4628bbe7b9d307ba985d59d73b715df38d5d2319159034c996f38045075343a	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/crates/platform/NOTICE
+craft-platform	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-platform	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-platform	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-quit	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-quit	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-quit	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-settings	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-settings	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-settings	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-shx	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-shx	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-shx	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-svg	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-svg	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-svg	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-theme	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-theme	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-theme	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-theme	0.1.0	MIT OR Apache-2.0	T062	4a1477abfe77042cc01103d9bb1af117de6c536207df84ee6d9fcd1253382de6	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/licenses/gruvbox/LICENSE.txt
+craft-theme	0.1.0	MIT OR Apache-2.0	T063	25ac8188d670bd2ad2ce2f4f55ab88573010ee9f7a4502543cb1eea1e2274f8a	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/licenses/nord/LICENSE.txt
+craft-theme	0.1.0	MIT OR Apache-2.0	T064	e1bd6bab503e4d7990504df1e646f6e7465a9096648304335e4c0b55c88f1f54	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/licenses/one-dark/one-dark-syntax-LICENSE.txt
+craft-theme	0.1.0	MIT OR Apache-2.0	T065	d5af8fc171f6f600c0ab4e7597dca398dda80dbe6821ce01cef78e859e7a00f8	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/licenses/one-dark/one-dark-ui-LICENSE.txt
+craft-theme	0.1.0	MIT OR Apache-2.0	T066	494aefdabf86acce06bd63001ad8aedad4ee38da23509d3f917d95aa3368b9a6	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/licenses/solarized/LICENSE.txt
+craft-theme	0.1.0	MIT OR Apache-2.0	T067	e3f5d0d772cda0f4f67405696f15a0f335460a2b3944eff40f00675aadacb31b	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/licenses/tokyo-night/LICENSE.txt
+craft-tiff	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-tiff	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-tiff	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-tracked	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-tracked	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-tracked	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-ui	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-ui	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-ui	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-ui-canvas	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-ui-canvas	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-ui-canvas	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-ui-contract	0.1.0	MIT OR Apache-2.0	T068	037b3e9eaff51477b270e9082f54b99175e4dd893548654f00995045b68294b8	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/crates/ui-contract/icons/carbon/LICENSE
+craft-ui-contract	0.1.0	MIT OR Apache-2.0	T069	b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/crates/ui-contract/icons/lucide/LICENSE
+craft-ui-contract	0.1.0	MIT OR Apache-2.0	T070	b5b1f1da112d18ea2147decfd48ddc1bf2b5aeb6c265381579340e95b15a2bb2	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/crates/ui-contract/icons/phosphor/LICENSE
+craft-ui-contract	0.1.0	MIT OR Apache-2.0	T071	b740a1d46122672da62833e97f7e7c8a13fa85cbc7445b584b297cc00dde93db	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/crates/ui-contract/icons/tabler/LICENSE
+craft-ui-contract	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-ui-contract	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-ui-contract	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-ui-macros	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-ui-macros	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-ui-macros	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-ui-panels	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-ui-panels	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-ui-panels	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-ui-patterns	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-ui-patterns	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-ui-patterns	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-ui-shell	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-ui-shell	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-ui-shell	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-ui-widgets	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-ui-widgets	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-ui-widgets	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-update	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-update	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-update	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-win32	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-win32	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-win32	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-window	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-window	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-window	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+craft-xml	0.1.0	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-APACHE
+craft-xml	0.1.0	MIT OR Apache-2.0	T054	2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/LICENSE-MIT
+craft-xml	0.1.0	MIT OR Apache-2.0	T055	84e489e212115c88434b10f49ba622f1ec1429593145669a070138556dcd7341	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/NOTICE
+crc32fast	1.5.3	MIT OR Apache-2.0	T011	c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08	https://docs.rs/crate/crc32fast/1.5.3/source/LICENSE-APACHE
+crc32fast	1.5.3	MIT OR Apache-2.0	T072	61d383b05b87d78f94d2937e2580cce47226d17823c0430fbcad09596537efcf	https://docs.rs/crate/crc32fast/1.5.3/source/LICENSE-MIT
+crossbeam-deque	0.8.8	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/crossbeam-deque/0.8.8/source/LICENSE-APACHE
+crossbeam-deque	0.8.8	MIT OR Apache-2.0	T073	5734ed989dfca1f625b40281ee9f4530f91b2411ec01cb748223e7eb87e201ab	https://docs.rs/crate/crossbeam-deque/0.8.8/source/LICENSE-MIT
+crossbeam-epoch	0.9.21	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/crossbeam-epoch/0.9.21/source/LICENSE-APACHE
+crossbeam-epoch	0.9.21	MIT OR Apache-2.0	T073	5734ed989dfca1f625b40281ee9f4530f91b2411ec01cb748223e7eb87e201ab	https://docs.rs/crate/crossbeam-epoch/0.9.21/source/LICENSE-MIT
+crossbeam-utils	0.8.23	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/crossbeam-utils/0.8.23/source/LICENSE-APACHE
+crossbeam-utils	0.8.23	MIT OR Apache-2.0	T073	5734ed989dfca1f625b40281ee9f4530f91b2411ec01cb748223e7eb87e201ab	https://docs.rs/crate/crossbeam-utils/0.8.23/source/LICENSE-MIT
+crypto-common	0.1.7	MIT OR Apache-2.0	T021	a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5	https://docs.rs/crate/crypto-common/0.1.7/source/LICENSE-APACHE
+crypto-common	0.1.7	MIT OR Apache-2.0	T074	3521672491a3479422d5fe1aca6645dd2984090f85da6e5205abfb18fb7a6897	https://docs.rs/crate/crypto-common/0.1.7/source/LICENSE-MIT
+crypto-common	0.2.2	MIT OR Apache-2.0	T021	a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5	https://docs.rs/crate/crypto-common/0.2.2/source/LICENSE-APACHE
+crypto-common	0.2.2	MIT OR Apache-2.0	T075	d2e7ec5355c96eeade56b09187ceb48a6a30299da3ce7531a66d3d11405ab963	https://docs.rs/crate/crypto-common/0.2.2/source/LICENSE-MIT
+cursor-icon	1.2.0	MIT OR Apache-2.0 OR Zlib	T076	b59affd015e517ed998dd735757f9a3693643cd389609947ed54074234a10784	https://docs.rs/crate/cursor-icon/1.2.0/source/LICENSE-APACHE
+cursor-icon	1.2.0	MIT OR Apache-2.0 OR Zlib	T077	c138726a726ac37bae09d0f8a48e74e8e3aa8a8952fcd10fae0fb224cc1c05f1	https://docs.rs/crate/cursor-icon/1.2.0/source/LICENSE-MIT
+cursor-icon	1.2.0	MIT OR Apache-2.0 OR Zlib	T078	01e533bd94e8f1c32b2c2531e2c398de7d35d7804add3d574b4e1fe581d53537	https://docs.rs/crate/cursor-icon/1.2.0/source/LICENSE-ZLIB
+curve25519-dalek	5.1.0	BSD-3-Clause	T079	32e1c1a46afc28f996f7c3d83337f6b15669f56bbd4378f6a8942026563214df	https://docs.rs/crate/curve25519-dalek/5.1.0/source/ACKNOWLEDGEMENTS.md
+curve25519-dalek	5.1.0	BSD-3-Clause	T080	9a4eec2812a40c48df5d728f1829c7ca081178ff4baad9ba2c5ff424bf656077	https://docs.rs/crate/curve25519-dalek/5.1.0/source/LICENSE
+curve25519-dalek-derive	0.1.1	MIT/Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/curve25519-dalek-derive/0.1.1/source/LICENSE-APACHE
+curve25519-dalek-derive	0.1.1	MIT/Apache-2.0	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://docs.rs/crate/curve25519-dalek-derive/0.1.1/source/LICENSE-MIT
+data-url	0.3.2	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/data-url/0.3.2/source/LICENSE-APACHE
+data-url	0.3.2	MIT OR Apache-2.0	T081	b38f11f6096706e6de553dabe2a7ed142d59b6fa8c97e290c67496154745cdd5	https://docs.rs/crate/data-url/0.3.2/source/LICENSE-MIT
+der	0.8.3	Apache-2.0 OR MIT	T021	a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5	https://docs.rs/crate/der/0.8.3/source/LICENSE-APACHE
+der	0.8.3	Apache-2.0 OR MIT	T049	73b9dc2e79c7308998dd30296e073aefaefb944a68fb89aa412c23c0edcabcaa	https://docs.rs/crate/der/0.8.3/source/LICENSE-MIT
+digest	0.10.7	MIT OR Apache-2.0	T021	a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5	https://docs.rs/crate/digest/0.10.7/source/LICENSE-APACHE
+digest	0.10.7	MIT OR Apache-2.0	T082	9e0dfd2dd4173a530e238cb6adb37aa78c34c6bc7444e0e10c1ab5d8881f63ba	https://docs.rs/crate/digest/0.10.7/source/LICENSE-MIT
+digest	0.11.3	MIT OR Apache-2.0	T021	a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5	https://docs.rs/crate/digest/0.11.3/source/LICENSE-APACHE
+digest	0.11.3	MIT OR Apache-2.0	T083	af59cea35d7f5e2777a713b8d155d65efa2c339eb43f3c14e868c6ac8506edad	https://docs.rs/crate/digest/0.11.3/source/LICENSE-MIT
+dirs	7.0.0	MIT OR Apache-2.0	T084	d3174ad63e721d4c9dccb8ad4320848992d314369bc46319720b5802c9153fe9	https://docs.rs/crate/dirs/7.0.0/source/LICENSE-APACHE
+dirs	7.0.0	MIT OR Apache-2.0	T085	6a2e0ade09a7d5f816f11566fee2b151b32235a7fad52b41d49cce96f833c1a9	https://docs.rs/crate/dirs/7.0.0/source/LICENSE-MIT
+dirs-sys	0.5.0	MIT OR Apache-2.0	T084	d3174ad63e721d4c9dccb8ad4320848992d314369bc46319720b5802c9153fe9	https://docs.rs/crate/dirs-sys/0.5.0/source/LICENSE-APACHE
+dirs-sys	0.5.0	MIT OR Apache-2.0	T085	6a2e0ade09a7d5f816f11566fee2b151b32235a7fad52b41d49cce96f833c1a9	https://docs.rs/crate/dirs-sys/0.5.0/source/LICENSE-MIT
+displaydoc	0.2.7	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/displaydoc/0.2.7/source/LICENSE-APACHE
+displaydoc	0.2.7	MIT OR Apache-2.0	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://docs.rs/crate/displaydoc/0.2.7/source/LICENSE-MIT
+document-features	0.2.12	MIT OR Apache-2.0	T086	074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff	https://docs.rs/crate/document-features/0.2.12/source/LICENSE-APACHE
+document-features	0.2.12	MIT OR Apache-2.0	T087	aa893340d14b9844625be6a50ac644169a01b52f0211cbf81b09e1874c8cd81d	https://docs.rs/crate/document-features/0.2.12/source/LICENSE-MIT
+dpi	0.1.2	Apache-2.0 AND MIT	T088	6dc0e068dcf3a5bc8e054205b85b7720e1d49265bbc64bf515d2cf79197df69a	https://docs.rs/crate/dpi/0.1.2/source/LICENSE
+dpi	0.1.2	Apache-2.0 AND MIT	T089	9eff396a99bafd208e7126602420d6864f6066c08b84485a5b032320a9c01997	https://docs.rs/crate/dpi/0.1.2/source/LICENSE-LIBM-MIT
+dunce	1.0.5	CC0-1.0 OR MIT-0 OR Apache-2.0	T090	a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499	https://docs.rs/crate/dunce/1.0.5/source/LICENSE
+ecolor	0.37.0	MIT OR Apache-2.0	T025	8173d5c29b4f956d532781d2b86e4e30f83e6b7878dce18c919451d6ba707c90	https://github.com/storytold/egui/blob/c81dc5608eb54a4c3ab3894ac1bc4401a1c1befe/LICENSE-APACHE
+ecolor	0.37.0	MIT OR Apache-2.0	T091	95ca92f5f8ea5231f1580b3a2a799e8260af3114b900e1def5355a7f44bcf60c	https://github.com/storytold/egui/blob/c81dc5608eb54a4c3ab3894ac1bc4401a1c1befe/LICENSE-MIT
+ed25519	3.0.0	Apache-2.0 OR MIT	T092	78779d420019e6b4630376af8e86b6b335ee8a2f89ede6e0411e0469a326aaa4	https://docs.rs/crate/ed25519/3.0.0/source/LICENSE-APACHE
+ed25519	3.0.0	Apache-2.0 OR MIT	T093	9aa4f92bfcde293ebeca9e2379fa18d1d61f000977da144c7b74c2986c9b6466	https://docs.rs/crate/ed25519/3.0.0/source/LICENSE-MIT
+ed25519-dalek	3.0.0	BSD-3-Clause	T094	7a313964a6e050794d2ad57f4863c11f6bbe055c0ae6ce2cf3b9fc45150bada3	https://docs.rs/crate/ed25519-dalek/3.0.0/source/LICENSE
+eframe	0.37.0	MIT OR Apache-2.0	T025	8173d5c29b4f956d532781d2b86e4e30f83e6b7878dce18c919451d6ba707c90	https://github.com/storytold/egui/blob/c81dc5608eb54a4c3ab3894ac1bc4401a1c1befe/LICENSE-APACHE
+eframe	0.37.0	MIT OR Apache-2.0	T091	95ca92f5f8ea5231f1580b3a2a799e8260af3114b900e1def5355a7f44bcf60c	https://github.com/storytold/egui/blob/c81dc5608eb54a4c3ab3894ac1bc4401a1c1befe/LICENSE-MIT
+egui	0.37.0	MIT OR Apache-2.0	T025	8173d5c29b4f956d532781d2b86e4e30f83e6b7878dce18c919451d6ba707c90	https://github.com/storytold/egui/blob/c81dc5608eb54a4c3ab3894ac1bc4401a1c1befe/LICENSE-APACHE
+egui	0.37.0	MIT OR Apache-2.0	T091	95ca92f5f8ea5231f1580b3a2a799e8260af3114b900e1def5355a7f44bcf60c	https://github.com/storytold/egui/blob/c81dc5608eb54a4c3ab3894ac1bc4401a1c1befe/LICENSE-MIT
+egui_extras	0.37.0	MIT OR Apache-2.0	T025	8173d5c29b4f956d532781d2b86e4e30f83e6b7878dce18c919451d6ba707c90	https://github.com/storytold/egui/blob/c81dc5608eb54a4c3ab3894ac1bc4401a1c1befe/LICENSE-APACHE
+egui_extras	0.37.0	MIT OR Apache-2.0	T091	95ca92f5f8ea5231f1580b3a2a799e8260af3114b900e1def5355a7f44bcf60c	https://github.com/storytold/egui/blob/c81dc5608eb54a4c3ab3894ac1bc4401a1c1befe/LICENSE-MIT
+egui-wgpu	0.37.0	MIT OR Apache-2.0	T025	8173d5c29b4f956d532781d2b86e4e30f83e6b7878dce18c919451d6ba707c90	https://github.com/storytold/egui/blob/c81dc5608eb54a4c3ab3894ac1bc4401a1c1befe/LICENSE-APACHE
+egui-wgpu	0.37.0	MIT OR Apache-2.0	T091	95ca92f5f8ea5231f1580b3a2a799e8260af3114b900e1def5355a7f44bcf60c	https://github.com/storytold/egui/blob/c81dc5608eb54a4c3ab3894ac1bc4401a1c1befe/LICENSE-MIT
+egui-winit	0.37.0	MIT OR Apache-2.0	T025	8173d5c29b4f956d532781d2b86e4e30f83e6b7878dce18c919451d6ba707c90	https://github.com/storytold/egui/blob/c81dc5608eb54a4c3ab3894ac1bc4401a1c1befe/LICENSE-APACHE
+egui-winit	0.37.0	MIT OR Apache-2.0	T091	95ca92f5f8ea5231f1580b3a2a799e8260af3114b900e1def5355a7f44bcf60c	https://github.com/storytold/egui/blob/c81dc5608eb54a4c3ab3894ac1bc4401a1c1befe/LICENSE-MIT
+either	1.19.0	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/either/1.19.0/source/LICENSE-APACHE
+either	1.19.0	MIT OR Apache-2.0	T095	7576269ea71f767b99297934c0b2367532690f8c4badc695edf8e04ab6a1e545	https://docs.rs/crate/either/1.19.0/source/LICENSE-MIT
+emath	0.37.0	MIT OR Apache-2.0	T025	8173d5c29b4f956d532781d2b86e4e30f83e6b7878dce18c919451d6ba707c90	https://github.com/storytold/egui/blob/c81dc5608eb54a4c3ab3894ac1bc4401a1c1befe/LICENSE-APACHE
+emath	0.37.0	MIT OR Apache-2.0	T091	95ca92f5f8ea5231f1580b3a2a799e8260af3114b900e1def5355a7f44bcf60c	https://github.com/storytold/egui/blob/c81dc5608eb54a4c3ab3894ac1bc4401a1c1befe/LICENSE-MIT
+encoding_rs	0.8.44	(Apache-2.0 OR MIT) AND BSD-3-Clause	T096	11789f45bb180841cd362a5eee6789c68ddb573a11105e30768c308a6add0190	https://docs.rs/crate/encoding_rs/0.8.44/source/COPYRIGHT
+encoding_rs	0.8.44	(Apache-2.0 OR MIT) AND BSD-3-Clause	T097	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30	https://docs.rs/crate/encoding_rs/0.8.44/source/LICENSE-APACHE
+encoding_rs	0.8.44	(Apache-2.0 OR MIT) AND BSD-3-Clause	T098	3fa4ca83dcc9237839b1bdeb2e6d16bdfb5ec0c5ce42b24694d8bbf0dcbef72c	https://docs.rs/crate/encoding_rs/0.8.44/source/LICENSE-MIT
+encoding_rs	0.8.44	(Apache-2.0 OR MIT) AND BSD-3-Clause	T099	838118388fe5c2e7f1dbbaeed13e1c7f3ebf88be91319c7c1d77c18e987d1a50	https://docs.rs/crate/encoding_rs/0.8.44/source/LICENSE-WHATWG
+enum-map	3.1.0	MIT OR Apache-2.0	T086	074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff	https://docs.rs/crate/enum-map/3.1.0/source/LICENSES/Apache-2.0.txt
+enum-map	3.1.0	MIT OR Apache-2.0	T090	a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499	https://docs.rs/crate/enum-map/3.1.0/source/LICENSES/CC0-1.0.txt
+enum-map	3.1.0	MIT OR Apache-2.0	T100	b85dcd3e453d05982552c52b5fc9e0bdd6d23c6f8e844b984a88af32570b0cc0	https://docs.rs/crate/enum-map/3.1.0/source/LICENSES/MIT.txt
+enum-map-derive	1.0.1	MIT OR Apache-2.0	T086	074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff	https://docs.rs/crate/enum-map-derive/1.0.1/source/LICENSES/Apache-2.0.txt
+enum-map-derive	1.0.1	MIT OR Apache-2.0	T090	a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499	https://docs.rs/crate/enum-map-derive/1.0.1/source/LICENSES/CC0-1.0.txt
+enum-map-derive	1.0.1	MIT OR Apache-2.0	T100	b85dcd3e453d05982552c52b5fc9e0bdd6d23c6f8e844b984a88af32570b0cc0	https://docs.rs/crate/enum-map-derive/1.0.1/source/LICENSES/MIT.txt
+enumn	0.1.14	MIT OR Apache-2.0	T003	62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a	https://docs.rs/crate/enumn/0.1.14/source/LICENSE-APACHE
+enumn	0.1.14	MIT OR Apache-2.0	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://docs.rs/crate/enumn/0.1.14/source/LICENSE-MIT
+epaint	0.37.0	MIT OR Apache-2.0	T025	8173d5c29b4f956d532781d2b86e4e30f83e6b7878dce18c919451d6ba707c90	https://github.com/storytold/egui/blob/c81dc5608eb54a4c3ab3894ac1bc4401a1c1befe/LICENSE-APACHE
+epaint	0.37.0	MIT OR Apache-2.0	T091	95ca92f5f8ea5231f1580b3a2a799e8260af3114b900e1def5355a7f44bcf60c	https://github.com/storytold/egui/blob/c81dc5608eb54a4c3ab3894ac1bc4401a1c1befe/LICENSE-MIT
+epaint_default_fonts	0.37.0	(MIT OR Apache-2.0) AND OFL-1.1 AND Ubuntu-font-1.0	T025	8173d5c29b4f956d532781d2b86e4e30f83e6b7878dce18c919451d6ba707c90	https://github.com/storytold/egui/blob/c81dc5608eb54a4c3ab3894ac1bc4401a1c1befe/LICENSE-APACHE
+epaint_default_fonts	0.37.0	(MIT OR Apache-2.0) AND OFL-1.1 AND Ubuntu-font-1.0	T091	95ca92f5f8ea5231f1580b3a2a799e8260af3114b900e1def5355a7f44bcf60c	https://github.com/storytold/egui/blob/c81dc5608eb54a4c3ab3894ac1bc4401a1c1befe/LICENSE-MIT
+epaint_default_fonts	0.37.0	(MIT OR Apache-2.0) AND OFL-1.1 AND Ubuntu-font-1.0	T101	6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2	https://github.com/storytold/egui/blob/c81dc5608eb54a4c3ab3894ac1bc4401a1c1befe/crates/epaint_default_fonts/fonts/OFL.txt
+epaint_default_fonts	0.37.0	(MIT OR Apache-2.0) AND OFL-1.1 AND Ubuntu-font-1.0	T102	2f0015108d68627bd788d313f529c21ff4da2c2c42a5e1f3883acc83480f9002	https://github.com/storytold/egui/blob/c81dc5608eb54a4c3ab3894ac1bc4401a1c1befe/crates/epaint_default_fonts/fonts/UFL.txt
+epaint_default_fonts	0.37.0	(MIT OR Apache-2.0) AND OFL-1.1 AND Ubuntu-font-1.0	T103	b9d2c1d909aa149996fd4c91dcb92b2362a04431640c1d200959da94caf8cde1	https://github.com/storytold/egui/blob/c81dc5608eb54a4c3ab3894ac1bc4401a1c1befe/crates/epaint_default_fonts/fonts/emoji-icon-font-mit-license.txt
+epaint_default_fonts	0.37.0	(MIT OR Apache-2.0) AND OFL-1.1 AND Ubuntu-font-1.0	T104	47c0cccbeec7e8614548cc485588b28149e7874188df5f41b36efebcee285c87	https://github.com/storytold/egui/blob/c81dc5608eb54a4c3ab3894ac1bc4401a1c1befe/crates/epaint_default_fonts/fonts/Hack-Regular.txt
+equivalent	1.0.3	Apache-2.0 OR MIT	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/equivalent/1.0.3/source/LICENSE-APACHE
+equivalent	1.0.3	Apache-2.0 OR MIT	T105	7365cc8878a1d7ce155a58c4ca09c3d7a6be413efa5334a80ea842912b669349	https://docs.rs/crate/equivalent/1.0.3/source/LICENSE-MIT
+error-code	3.4.0	BSL-1.0	T043	c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566	https://docs.rs/crate/error-code/3.4.0/source/LICENSE
+euclid	0.22.14	MIT OR Apache-2.0	T106	ec82b96487e9e778ee610c7ab245162464782cfa1f555c2299333f8dbe5c036a	https://docs.rs/crate/euclid/0.22.14/source/COPYRIGHT
+euclid	0.22.14	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/euclid/0.22.14/source/LICENSE-APACHE
+euclid	0.22.14	MIT OR Apache-2.0	T107	62065228e42caebca7e7d7db1204cbb867033de5982ca4009928915e4095f3a3	https://docs.rs/crate/euclid/0.22.14/source/LICENSE-MIT
+exr	1.74.3	BSD-3-Clause	T108	97e4d3aa7a9e8ac31979c16ca8bb2b628a9cb72c3362185ad2bf4ad77f43551f	https://docs.rs/crate/exr/1.74.3/source/LICENSE.md
+fastrand	2.5.0	Apache-2.0 OR MIT	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/fastrand/2.5.0/source/LICENSE-APACHE
+fastrand	2.5.0	Apache-2.0 OR MIT	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://docs.rs/crate/fastrand/2.5.0/source/LICENSE-MIT
+fax	0.2.7	MIT	T109	7101390b4c8edd752f4c0de47f35d61b44d9cf0ee8dd032115e25644e277cfff	https://docs.rs/crate/fax/0.2.7/source/LICENSE
+fdeflate	0.3.7	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://docs.rs/crate/fdeflate/0.3.7/source/LICENSE-APACHE
+fdeflate	0.3.7	MIT OR Apache-2.0	T110	c77a4cf9da729987d0fe7ccd811e3bd27393914ddf3d23467c18cc22954513b3	https://docs.rs/crate/fdeflate/0.3.7/source/LICENSE-MIT
+fearless_simd	0.4.1	Apache-2.0 OR MIT	T046	a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9	https://docs.rs/crate/fearless_simd/0.4.1/source/LICENSE-APACHE
+fearless_simd	0.4.1	Apache-2.0 OR MIT	T111	23c23145f6eac25c28cdcc03d38506a5712a9a8cffb5bd5301457f6173ea696e	https://docs.rs/crate/fearless_simd/0.4.1/source/LICENSE-MIT
+fixed_decimal	0.7.3	Unicode-3.0	T112	f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2	https://docs.rs/crate/fixed_decimal/0.7.3/source/LICENSE
+flate2	1.1.10	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/flate2/1.1.10/source/LICENSE-APACHE
+flate2	1.1.10	MIT OR Apache-2.0	T113	025436edff4cfcdde17a5811fdea78892d8482efd1abdec5a17872d07a4f2112	https://docs.rs/crate/flate2/1.1.10/source/LICENSE-MIT
+float_next_after	1.0.0	MIT	T114	0604d5817110dacc5c7d9b7de6b58b962794603d4823c357157bd5dec4198bc5	https://docs.rs/crate/float_next_after/1.0.0/source/LICENSE
+float-cmp	0.9.0	MIT	T115	40be1e77825d7e49485a2e43d89bed29dfff29f8f529e71d3c683656021f0d08	https://docs.rs/crate/float-cmp/0.9.0/source/LICENSE
+foldhash	0.2.0	Zlib	T116	b1181a40b2a7b25cf66fd01481713bc1005df082c53ef73e851e55071b102744	https://docs.rs/crate/foldhash/0.2.0/source/LICENSE
+font-types	0.11.3	MIT OR Apache-2.0	T117	a14f7d685a79c0f4fb64aee305527a6d5fa55f2401f4e6d688d7b1301868e6c0	https://docs.rs/crate/font-types/0.11.3/source/LICENSE-APACHE
+font-types	0.11.3	MIT OR Apache-2.0	T118	8a62fa27ffdccc3df19dce90f8bb3d572e27aecffc1a383d0c2601834dcec434	https://docs.rs/crate/font-types/0.11.3/source/LICENSE-MIT
+font-types	0.12.7	MIT OR Apache-2.0	T119	eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0	https://docs.rs/crate/font-types/0.12.7/source/LICENSE-APACHE
+font-types	0.12.7	MIT OR Apache-2.0	T120	7b4c9a3946dfcea7967582760e963e27799e225dcf20565c8ef55324bb017427	https://docs.rs/crate/font-types/0.12.7/source/LICENSE-MIT
+form_urlencoded	1.2.3	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/form_urlencoded/1.2.3/source/LICENSE-APACHE
+form_urlencoded	1.2.3	MIT OR Apache-2.0	T121	20c7855c364d57ea4c97889a5e8d98470a9952dade37bd9248b9a54431670e5e	https://docs.rs/crate/form_urlencoded/1.2.3/source/LICENSE-MIT
+generic-array	0.14.7	MIT	T122	c09aae9d3c77b531f56351a9947bc7446511d6b025b3255312d3e3442a9a7583	https://docs.rs/crate/generic-array/0.14.7/source/LICENSE
+getrandom	0.2.17	MIT OR Apache-2.0	T123	aaff376532ea30a0cd5330b9502ad4a4c8bf769c539c87ffe78819d188a18ebf	https://docs.rs/crate/getrandom/0.2.17/source/LICENSE-APACHE
+getrandom	0.2.17	MIT OR Apache-2.0	T124	42fa16951ce7f24b5a467a40e5b449a1d41e662f97ca779864f053f39e097737	https://docs.rs/crate/getrandom/0.2.17/source/LICENSE-MIT
+getrandom	0.3.4	MIT OR Apache-2.0	T123	aaff376532ea30a0cd5330b9502ad4a4c8bf769c539c87ffe78819d188a18ebf	https://docs.rs/crate/getrandom/0.3.4/source/LICENSE-APACHE
+getrandom	0.3.4	MIT OR Apache-2.0	T125	29e9fe5074bd27e0e5d5d110394fbbcd841baee2651a3c4b4560a632702cede4	https://docs.rs/crate/getrandom/0.3.4/source/LICENSE-MIT
+getrandom	0.4.3	MIT OR Apache-2.0	T123	aaff376532ea30a0cd5330b9502ad4a4c8bf769c539c87ffe78819d188a18ebf	https://docs.rs/crate/getrandom/0.4.3/source/LICENSE-APACHE
+getrandom	0.4.3	MIT OR Apache-2.0	T126	523a42c25d245dde9c015f882cec7f4555aad883382a6cf19b4b7d9b2cd5419b	https://docs.rs/crate/getrandom/0.4.3/source/LICENSE-MIT
+gif	0.14.2	MIT OR Apache-2.0	T008	769f80b5bcb42ed0af4e4d2fd74e1ac9bf843cb80c5a29219d1ef3544428a6bb	https://docs.rs/crate/gif/0.14.2/source/LICENSE-APACHE
+gif	0.14.2	MIT OR Apache-2.0	T127	77257f3d2181236b1aee78920238062ae64efe13c5d858b2db126e79c9e1b14f	https://docs.rs/crate/gif/0.14.2/source/LICENSE-MIT
+glow	0.17.0	MIT OR Apache-2.0 OR Zlib	T008	b8601fc79bdf8d8088f0938bea861ffc63ed0eebbedf25f44ab2cf2e85bd7edc	https://docs.rs/crate/glow/0.17.0/source/LICENSE-APACHE
+glow	0.17.0	MIT OR Apache-2.0 OR Zlib	T004	cdbd06e25b8c9c5d6019949d2de8123f56d29cee4166396423d2ba8c81700845	https://docs.rs/crate/glow/0.17.0/source/LICENSE-MIT
+glow	0.17.0	MIT OR Apache-2.0 OR Zlib	T128	636f644f1e149eb62961657c0e34953681eff64435653912e7bd19992666faa5	https://docs.rs/crate/glow/0.17.0/source/LICENSE-ZLIB
+glutin_wgl_sys	0.6.1	Apache-2.0	T129	a4445427440043e8ce6fadf7a43fb906cb0d7f6c573a560a9f142cf9f9bf8ff4	https://docs.rs/crate/glutin_wgl_sys/0.6.1/source/LICENSE
+gpu-allocator	0.28.0	MIT OR Apache-2.0	T130	0178e21322b0e88aa3aeb3146f6a9611bc1f8df6d98bdfb34be28b9dd56a8107	https://docs.rs/crate/gpu-allocator/0.28.0/source/LICENSE-APACHE
+gpu-allocator	0.28.0	MIT OR Apache-2.0	T131	ad41be6cc6538b29b9346648f41432b5e460bad6be073b5eeaa41320ea2921dc	https://docs.rs/crate/gpu-allocator/0.28.0/source/LICENSE-MIT
+guillotiere	0.7.0	MIT/Apache-2.0	T132	644d05561bc2dc5993f19d6602894315d925744d854a0413876e203f86c35830	https://docs.rs/crate/guillotiere/0.7.0/source/LICENSE-APACHE
+guillotiere	0.7.0	MIT/Apache-2.0	T133	cab31b979edfb1d6ff72a9a84e1092a9b68954022fc3f253338e64879961b8d2	https://docs.rs/crate/guillotiere/0.7.0/source/LICENSE-MIT
+half	2.7.1	MIT OR Apache-2.0	T046	a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9	https://docs.rs/crate/half/2.7.1/source/LICENSE-APACHE
+half	2.7.1	MIT OR Apache-2.0	T047	508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1	https://docs.rs/crate/half/2.7.1/source/LICENSE-MIT
+harfrust	0.12.0	MIT	T134	3a7c3f0b887abb7c638faf022d29257418458614c6724b120ceeffb279f9c7d2	https://docs.rs/crate/harfrust/0.12.0/source/LICENSE
+harfrust	0.13.3	MIT	T134	3a7c3f0b887abb7c638faf022d29257418458614c6724b120ceeffb279f9c7d2	https://docs.rs/crate/harfrust/0.13.3/source/LICENSE
+harfrust	0.16.2	MIT	T134	3a7c3f0b887abb7c638faf022d29257418458614c6724b120ceeffb279f9c7d2	https://docs.rs/crate/harfrust/0.16.2/source/LICENSE
+harfrust	0.16.2	MIT	T135	e7a93b009565cfce55919a381437ac4db883e9da2126fa28b91d12732bc53d96	https://docs.rs/crate/harfrust/0.16.2/source/LICENSE-UNICODE
+hash32	0.3.1	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/hash32/0.3.1/source/LICENSE-APACHE
+hash32	0.3.1	MIT OR Apache-2.0	T136	c986bcdb83103d4ddf58aeb7b5302359782e54dc4eea14a0cc27c62dcbd50729	https://docs.rs/crate/hash32/0.3.1/source/LICENSE-MIT
+hashbrown	0.16.1	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/hashbrown/0.16.1/source/LICENSE-APACHE
+hashbrown	0.16.1	MIT OR Apache-2.0	T137	ff8f68cb076caf8cefe7a6430d4ac086ce6af2ca8ce2c4e5a2004d4552ef52a2	https://docs.rs/crate/hashbrown/0.16.1/source/LICENSE-MIT
+hashbrown	0.17.1	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/hashbrown/0.17.1/source/LICENSE-APACHE
+hashbrown	0.17.1	MIT OR Apache-2.0	T137	ff8f68cb076caf8cefe7a6430d4ac086ce6af2ca8ce2c4e5a2004d4552ef52a2	https://docs.rs/crate/hashbrown/0.17.1/source/LICENSE-MIT
+hayro-ccitt	0.3.0	Apache-2.0 OR MIT	T013	0cec06e0e55fbc3dc5cee4fca9b607f66cb8f4e4dbcf3b3c013594dd156732e9	https://docs.rs/crate/hayro-ccitt/0.3.0/source/LICENSE-APACHE
+hayro-ccitt	0.3.0	Apache-2.0 OR MIT	T057	51b50e6120c344dcc146bbd6375ca1c78e079d97c8bea76e67a53d6ff0efebac	https://docs.rs/crate/hayro-ccitt/0.3.0/source/LICENSE-MIT
+hayro-cmap	0.1.0	Apache-2.0 OR MIT	T013	0cec06e0e55fbc3dc5cee4fca9b607f66cb8f4e4dbcf3b3c013594dd156732e9	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/vendor/hayro-cmap/LICENSE-APACHE
+hayro-cmap	0.1.0	Apache-2.0 OR MIT	T057	51b50e6120c344dcc146bbd6375ca1c78e079d97c8bea76e67a53d6ff0efebac	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/vendor/hayro-cmap/LICENSE-MIT
+hayro-cmap	0.1.0	Apache-2.0 OR MIT	T058	742665db9c8e1bc72603c6d319ca3e90b83bd6d95202f0cd4ef11068a07a9c29	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/vendor/hayro-cmap/assets/LICENSE.txt
+hayro-interpret	0.7.0	Apache-2.0 OR MIT	T013	0cec06e0e55fbc3dc5cee4fca9b607f66cb8f4e4dbcf3b3c013594dd156732e9	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/vendor/hayro-interpret/LICENSE-APACHE
+hayro-interpret	0.7.0	Apache-2.0 OR MIT	T057	51b50e6120c344dcc146bbd6375ca1c78e079d97c8bea76e67a53d6ff0efebac	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/vendor/hayro-interpret/LICENSE-MIT
+hayro-interpret	0.7.0	Apache-2.0 OR MIT	T060	b578cdd2345840ada550bd12519533812320d5f1d21cf4c1c7e1b1b0a31c98b7	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/vendor/hayro-interpret/assets/LICENSE_FOXIT
+hayro-jbig2	0.3.0	Apache-2.0 OR MIT	T013	0cec06e0e55fbc3dc5cee4fca9b607f66cb8f4e4dbcf3b3c013594dd156732e9	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/vendor/hayro-jbig2/LICENSE-APACHE
+hayro-jbig2	0.3.0	Apache-2.0 OR MIT	T057	51b50e6120c344dcc146bbd6375ca1c78e079d97c8bea76e67a53d6ff0efebac	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/vendor/hayro-jbig2/LICENSE-MIT
+hayro-jpeg2000	0.3.5	Apache-2.0 OR MIT	T013	0cec06e0e55fbc3dc5cee4fca9b607f66cb8f4e4dbcf3b3c013594dd156732e9	https://docs.rs/crate/hayro-jpeg2000/0.3.5/source/LICENSE-APACHE
+hayro-jpeg2000	0.3.5	Apache-2.0 OR MIT	T057	51b50e6120c344dcc146bbd6375ca1c78e079d97c8bea76e67a53d6ff0efebac	https://docs.rs/crate/hayro-jpeg2000/0.3.5/source/LICENSE-MIT
+hayro-jpeg2000	0.3.5	Apache-2.0 OR MIT	T059	469d87b5fa48f8aaf69e25f4fcac3a309c97dbb7d561b917638abdb640e004d9	https://docs.rs/crate/hayro-jpeg2000/0.3.5/source/assets/LICENSE.txt
+hayro-postscript	0.1.0	Apache-2.0 OR MIT	T013	0cec06e0e55fbc3dc5cee4fca9b607f66cb8f4e4dbcf3b3c013594dd156732e9	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/vendor/hayro-postscript/LICENSE-APACHE
+hayro-postscript	0.1.0	Apache-2.0 OR MIT	T057	51b50e6120c344dcc146bbd6375ca1c78e079d97c8bea76e67a53d6ff0efebac	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/vendor/hayro-postscript/LICENSE-MIT
+hayro-syntax	0.7.2	Apache-2.0 OR MIT	T013	0cec06e0e55fbc3dc5cee4fca9b607f66cb8f4e4dbcf3b3c013594dd156732e9	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/vendor/hayro-syntax/LICENSE-APACHE
+hayro-syntax	0.7.2	Apache-2.0 OR MIT	T057	51b50e6120c344dcc146bbd6375ca1c78e079d97c8bea76e67a53d6ff0efebac	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/vendor/hayro-syntax/LICENSE-MIT
+heapless	0.9.4	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/heapless/0.9.4/source/LICENSE-APACHE
+heapless	0.9.4	MIT OR Apache-2.0	T138	035e70219855119df4273b3c5b97543ae82e0dd60c520416e759107c602f651b	https://docs.rs/crate/heapless/0.9.4/source/LICENSE-MIT
+heck	0.5.0	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/heck/0.5.0/source/LICENSE-APACHE
+heck	0.5.0	MIT OR Apache-2.0	T139	7b63ecd5f1902af1b63729947373683c32745c16a10e8e6292e2e2dcd7e90ae0	https://docs.rs/crate/heck/0.5.0/source/LICENSE-MIT
+hidapi	2.6.7	MIT	T140	778d971f6152990cee1644e7aadcd51a68050dd73f76463c5a9c1863ca495d73	https://docs.rs/crate/hidapi/2.6.7/source/LICENSE.txt
+hidapi	2.6.7	MIT	T141	30eb1bef29b46f8ba7ab8b416035dbd93cb034a45481dd97815b944284582cd2	https://docs.rs/crate/hidapi/2.6.7/source/etc/hidapi/LICENSE-bsd.txt
+hidapi	2.6.7	MIT	T142	fb5436aa63d1b71a8dfbf74ecaf1a5b4e1ec4df7f80074d11fec99284f69ca5f	https://docs.rs/crate/hidapi/2.6.7/source/etc/hidapi/LICENSE-orig.txt
+hidapi	2.6.7	MIT	T143	7d3b087c34f35d4d538e3bcddd1ff8f66e92f9ef336881999482800ddf840913	https://docs.rs/crate/hidapi/2.6.7/source/etc/hidapi/LICENSE.txt
+hmac	0.12.1	MIT OR Apache-2.0	T021	a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5	https://docs.rs/crate/hmac/0.12.1/source/LICENSE-APACHE
+hmac	0.12.1	MIT OR Apache-2.0	T082	9e0dfd2dd4173a530e238cb6adb37aa78c34c6bc7444e0e10c1ab5d8881f63ba	https://docs.rs/crate/hmac/0.12.1/source/LICENSE-MIT
+http	1.5.0	MIT OR Apache-2.0	T144	8bb1b50b0e5c9399ae33bd35fab2769010fa6c14e8860c729a52295d84896b7a	https://docs.rs/crate/http/1.5.0/source/LICENSE-APACHE
+http	1.5.0	MIT OR Apache-2.0	T145	dc91f8200e4b2a1f9261035d4c18c33c246911a6c0f7b543d75347e61b249cff	https://docs.rs/crate/http/1.5.0/source/LICENSE-MIT
+httparse	1.10.1	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/httparse/1.10.1/source/LICENSE-APACHE
+httparse	1.10.1	MIT OR Apache-2.0	T146	391a5396cec6230bfabd4ef4eb2350eb895bc5efce377a2218f5702ed020d3e3	https://docs.rs/crate/httparse/1.10.1/source/LICENSE-MIT
+hybrid-array	0.4.16	MIT OR Apache-2.0	T021	a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5	https://docs.rs/crate/hybrid-array/0.4.16/source/LICENSE-APACHE
+hybrid-array	0.4.16	MIT OR Apache-2.0	T147	70c9d40f1f9545c3f133b8a67206e89da850f6468eed072281bb3701514114a9	https://docs.rs/crate/hybrid-array/0.4.16/source/LICENSE-MIT
+icu_calendar	2.3.0	Unicode-3.0	T112	f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2	https://docs.rs/crate/icu_calendar/2.3.0/source/LICENSE
+icu_collator	2.3.1	Unicode-3.0	T112	f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2	https://docs.rs/crate/icu_collator/2.3.1/source/LICENSE
+icu_collections	2.3.0	Unicode-3.0	T112	f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2	https://docs.rs/crate/icu_collections/2.3.0/source/LICENSE
+icu_datetime	2.3.0	Unicode-3.0	T112	f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2	https://docs.rs/crate/icu_datetime/2.3.0/source/LICENSE
+icu_decimal	2.3.0	Unicode-3.0	T112	f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2	https://docs.rs/crate/icu_decimal/2.3.0/source/LICENSE
+icu_locale_core	2.3.0	Unicode-3.0	T112	f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2	https://docs.rs/crate/icu_locale_core/2.3.0/source/LICENSE
+icu_locale_fallback	2.3.0	Unicode-3.0	T112	f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2	https://docs.rs/crate/icu_locale_fallback/2.3.0/source/LICENSE
+icu_locale_fallback_data	2.3.0	Unicode-3.0	T112	f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2	https://docs.rs/crate/icu_locale_fallback_data/2.3.0/source/LICENSE
+icu_normalizer	2.3.0	Unicode-3.0	T112	f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2	https://docs.rs/crate/icu_normalizer/2.3.0/source/LICENSE
+icu_normalizer_data	2.3.0	Unicode-3.0	T112	f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2	https://docs.rs/crate/icu_normalizer_data/2.3.0/source/LICENSE
+icu_pattern	0.5.1	Unicode-3.0	T112	f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2	https://docs.rs/crate/icu_pattern/0.5.1/source/LICENSE
+icu_plurals	2.3.0	Unicode-3.0	T112	f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2	https://docs.rs/crate/icu_plurals/2.3.0/source/LICENSE
+icu_properties	2.3.0	Unicode-3.0	T112	f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2	https://docs.rs/crate/icu_properties/2.3.0/source/LICENSE
+icu_properties_data	2.3.0	Unicode-3.0	T112	f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2	https://docs.rs/crate/icu_properties_data/2.3.0/source/LICENSE
+icu_provider	2.3.1	Unicode-3.0	T112	f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2	https://docs.rs/crate/icu_provider/2.3.1/source/LICENSE
+icu_provider_adapters	2.3.0	Unicode-3.0	T112	f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2	https://docs.rs/crate/icu_provider_adapters/2.3.0/source/LICENSE
+icu_provider_blob	2.3.0	Unicode-3.0	T112	f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2	https://docs.rs/crate/icu_provider_blob/2.3.0/source/LICENSE
+icu_segmenter	2.3.0	Unicode-3.0	T112	f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2	https://docs.rs/crate/icu_segmenter/2.3.0/source/LICENSE
+icu_segmenter_data	2.3.0	Unicode-3.0	T112	f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2	https://docs.rs/crate/icu_segmenter_data/2.3.0/source/LICENSE
+icu_time	2.3.0	Unicode-3.0	T112	f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2	https://docs.rs/crate/icu_time/2.3.0/source/LICENSE
+idna	1.1.0	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/idna/1.1.0/source/LICENSE-APACHE
+idna	1.1.0	MIT OR Apache-2.0	T081	b38f11f6096706e6de553dabe2a7ed142d59b6fa8c97e290c67496154745cdd5	https://docs.rs/crate/idna/1.1.0/source/LICENSE-MIT
+idna_adapter	1.2.2	Apache-2.0 OR MIT	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/idna_adapter/1.2.2/source/LICENSE-APACHE
+idna_adapter	1.2.2	Apache-2.0 OR MIT	T148	8b43ce8accd61e9d370b5ca9e9c4f953279b5c239926c62315b40e24df51b726	https://docs.rs/crate/idna_adapter/1.2.2/source/LICENSE-MIT
+image	0.25.10	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://docs.rs/crate/image/0.25.10/source/LICENSE-APACHE
+image	0.25.10	MIT OR Apache-2.0	T110	c77a4cf9da729987d0fe7ccd811e3bd27393914ddf3d23467c18cc22954513b3	https://docs.rs/crate/image/0.25.10/source/LICENSE-MIT
+imagesize	0.14.0	MIT	T149	436637bd4909fde7e14c899e9ff2cdd440b5968df12d431f1651f11db19bc2ef	https://docs.rs/crate/imagesize/0.14.0/source/LICENSE
+imagesize	0.15.0	MIT	T149	fa0d694967d5c279e70a5c7b7e4b9929e4c1c8c1b8506998e66fc2f1547b200a	https://docs.rs/crate/imagesize/0.15.0/source/LICENSE
+image-webp	0.2.4	MIT OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://docs.rs/crate/image-webp/0.2.4/source/LICENSE-APACHE
+image-webp	0.2.4	MIT OR Apache-2.0	T110	c77a4cf9da729987d0fe7ccd811e3bd27393914ddf3d23467c18cc22954513b3	https://docs.rs/crate/image-webp/0.2.4/source/LICENSE-MIT
+indexmap	2.14.2	Apache-2.0 OR MIT	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/indexmap/2.14.2/source/LICENSE-APACHE
+indexmap	2.14.2	Apache-2.0 OR MIT	T150	ecc269ef87fd38a1d98e30bfac9ba964a9dbd9315c3770fed98d4d7cb5882055	https://docs.rs/crate/indexmap/2.14.2/source/LICENSE-MIT
+inventory	0.3.25	MIT OR Apache-2.0	T003	62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a	https://docs.rs/crate/inventory/0.3.25/source/LICENSE-APACHE
+inventory	0.3.25	MIT OR Apache-2.0	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://docs.rs/crate/inventory/0.3.25/source/LICENSE-MIT
+is_terminal_polyfill	1.70.2	MIT OR Apache-2.0	T011	c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08	https://docs.rs/crate/is_terminal_polyfill/1.70.2/source/LICENSE-APACHE
+is_terminal_polyfill	1.70.2	MIT OR Apache-2.0	T012	6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6	https://docs.rs/crate/is_terminal_polyfill/1.70.2/source/LICENSE-MIT
+itertools	0.15.0	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/itertools/0.15.0/source/LICENSE-APACHE
+itertools	0.15.0	MIT OR Apache-2.0	T095	7576269ea71f767b99297934c0b2367532690f8c4badc695edf8e04ab6a1e545	https://docs.rs/crate/itertools/0.15.0/source/LICENSE-MIT
+itoa	1.0.18	MIT OR Apache-2.0	T003	62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a	https://docs.rs/crate/itoa/1.0.18/source/LICENSE-APACHE
+itoa	1.0.18	MIT OR Apache-2.0	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://docs.rs/crate/itoa/1.0.18/source/LICENSE-MIT
+jpeg-encoder	0.7.1	(MIT OR Apache-2.0) AND IJG	T151	85a884980abd6032fc6b5439ba918ab16db9ac9051b5cf18db9c27c587df07c0	https://docs.rs/crate/jpeg-encoder/0.7.1/source/LICENSE-APACHE
+jpeg-encoder	0.7.1	(MIT OR Apache-2.0) AND IJG	T152	a21e92ec88aefc6823f0c51994783571a849e8d9b43d9ade61ec9d886776721e	https://docs.rs/crate/jpeg-encoder/0.7.1/source/LICENSE-IJG
+jpeg-encoder	0.7.1	(MIT OR Apache-2.0) AND IJG	T153	4d022727ea392ebba2fe5e9a5f78c610a0eae506b491f3db29c78b6d430d6503	https://docs.rs/crate/jpeg-encoder/0.7.1/source/LICENSE-MIT
+khronos-egl	6.0.0	MIT/Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/khronos-egl/6.0.0/source/LICENSE-APACHE
+khronos-egl	6.0.0	MIT/Apache-2.0	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://docs.rs/crate/khronos-egl/6.0.0/source/LICENSE-MIT
+krilla	0.8.2	MIT OR Apache-2.0	T059	469d87b5fa48f8aaf69e25f4fcac3a309c97dbb7d561b917638abdb640e004d9	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/vendor/krilla/icc/LICENSE
+krilla	0.8.2	MIT OR Apache-2.0	T059	469d87b5fa48f8aaf69e25f4fcac3a309c97dbb7d561b917638abdb640e004d9	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/licenses/pdf-writer/LICENSE-ICC.txt
+krilla	0.8.2	MIT OR Apache-2.0	T097	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/licenses/pdf-writer/LICENSE_APACHE
+krilla	0.8.2	MIT OR Apache-2.0	T154	9d1eb142840c7acfd5511b4dd298cece3f0053f5809228906445cd8a3365592f	https://github.com/storytold/craft-libs/blob/85856141f16244b6487273426b6b72973bc1225c/licenses/pdf-writer/LICENSE_MIT
+kurbo	0.13.1	Apache-2.0 OR MIT	T097	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30	https://docs.rs/crate/kurbo/0.13.1/source/LICENSE-APACHE
+kurbo	0.13.1	Apache-2.0 OR MIT	T111	23c23145f6eac25c28cdcc03d38506a5712a9a8cffb5bd5301457f6173ea696e	https://docs.rs/crate/kurbo/0.13.1/source/LICENSE-MIT
+lebe	0.5.3	BSD-3-Clause	T155	f1b2855ae21da69e0a02499e13f57f3be92db7abbbffe9a89f33e04e9e21ec81	https://docs.rs/crate/lebe/0.5.3/source/LICENSE-BSD-3-Clause
+libc	0.2.191	MIT OR Apache-2.0	T003	62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a	https://docs.rs/crate/libc/0.2.191/source/LICENSE-APACHE
+libc	0.2.191	MIT OR Apache-2.0	T156	123a331b5dbf04c30097fa43b8f858bc85df671fe776de498d01f3d6b7c1f69e	https://docs.rs/crate/libc/0.2.191/source/LICENSE-MIT
+libloading	0.8.9	ISC	T157	b29f8b01452350c20dd1af16ef83b598fea3053578ccc1c7a0ef40e57be2620f	https://docs.rs/crate/libloading/0.8.9/source/LICENSE
+libm	0.2.16	MIT	T158	3823dda7cf046602f4b4e77ec8e227863dc4736037cc85bb33d9f19febe16bb7	https://docs.rs/crate/libm/0.2.16/source/LICENSE.txt
+linebender_resource_handle	0.1.1	Apache-2.0 OR MIT	T159	91029dd59a52bfbb49595d445d3a6cd855c080bbcbb2cd55ddfa5da8ae87530a	https://docs.rs/crate/linebender_resource_handle/0.1.1/source/AUTHORS
+linebender_resource_handle	0.1.1	Apache-2.0 OR MIT	T046	a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9	https://docs.rs/crate/linebender_resource_handle/0.1.1/source/LICENSE-APACHE
+linebender_resource_handle	0.1.1	Apache-2.0 OR MIT	T047	508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1	https://docs.rs/crate/linebender_resource_handle/0.1.1/source/LICENSE-MIT
+linesweeper	0.5.0	MIT OR Apache-2.0	T097	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30	https://docs.rs/crate/linesweeper/0.5.0/source/LICENSE-APACHE
+linesweeper	0.5.0	MIT OR Apache-2.0	T111	23c23145f6eac25c28cdcc03d38506a5712a9a8cffb5bd5301457f6173ea696e	https://docs.rs/crate/linesweeper/0.5.0/source/LICENSE-MIT
+litemap	0.8.3	Unicode-3.0	T112	f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2	https://docs.rs/crate/litemap/0.8.3/source/LICENSE
+litrs	1.0.1	MIT OR Apache-2.0	T003	62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a	https://docs.rs/crate/litrs/1.0.1/source/LICENSE-APACHE
+litrs	1.0.1	MIT OR Apache-2.0	T160	7dc1552e88f49132cb358b1b962fc5e79fa42d70bcbb88c526d33e45b8e98036	https://docs.rs/crate/litrs/1.0.1/source/LICENSE-MIT
+lock_api	0.4.14	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/lock_api/0.4.14/source/LICENSE-APACHE
+lock_api	0.4.14	MIT OR Apache-2.0	T161	c9a75f18b9ab2927829a208fc6aa2cf4e63b8420887ba29cdb265d6619ae82d5	https://docs.rs/crate/lock_api/0.4.14/source/LICENSE-MIT
+log	0.4.35	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/log/0.4.35/source/LICENSE-APACHE
+log	0.4.35	MIT OR Apache-2.0	T024	6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb	https://docs.rs/crate/log/0.4.35/source/LICENSE-MIT
+lyon_geom	1.0.20	MIT OR Apache-2.0	T162	216486f29671a4262efe32af6d84a75bef398127f8c5f369b5c8305983887a06	https://github.com/nical/lyon/blob/db98d26a1a90076a7a894262dcb51117eef643c8/LICENSE-APACHE
+lyon_geom	1.0.20	MIT OR Apache-2.0	T163	80f275e90d799911ed3830a7f242a2ef5a4ade2092fe0aa07bfb2d2cf2f2b95e	https://github.com/nical/lyon/blob/db98d26a1a90076a7a894262dcb51117eef643c8/LICENSE-MIT
+lyon_path	1.0.19	MIT OR Apache-2.0	T162	216486f29671a4262efe32af6d84a75bef398127f8c5f369b5c8305983887a06	https://github.com/nical/lyon/blob/56219c95c658d4f39de7b190d98e57d5773ba241/LICENSE-APACHE
+lyon_path	1.0.19	MIT OR Apache-2.0	T163	80f275e90d799911ed3830a7f242a2ef5a4ade2092fe0aa07bfb2d2cf2f2b95e	https://github.com/nical/lyon/blob/56219c95c658d4f39de7b190d98e57d5773ba241/LICENSE-MIT
+lyon_tessellation	1.0.23	MIT OR Apache-2.0	T162	216486f29671a4262efe32af6d84a75bef398127f8c5f369b5c8305983887a06	https://github.com/nical/lyon/blob/db98d26a1a90076a7a894262dcb51117eef643c8/LICENSE-APACHE
+lyon_tessellation	1.0.23	MIT OR Apache-2.0	T163	80f275e90d799911ed3830a7f242a2ef5a4ade2092fe0aa07bfb2d2cf2f2b95e	https://github.com/nical/lyon/blob/db98d26a1a90076a7a894262dcb51117eef643c8/LICENSE-MIT
+memchr	2.8.3	Unlicense OR MIT	T035	01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f	https://docs.rs/crate/memchr/2.8.3/source/COPYING
+memchr	2.8.3	Unlicense OR MIT	T036	0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f	https://docs.rs/crate/memchr/2.8.3/source/LICENSE-MIT
+memchr	2.8.3	Unlicense OR MIT	T037	7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c	https://docs.rs/crate/memchr/2.8.3/source/UNLICENSE
+memmap2	0.9.12	MIT OR Apache-2.0	T164	04ea4849dba9dcae07113850c6f1b1a69052c625210639914eee352023f750ad	https://docs.rs/crate/memmap2/0.9.12/source/LICENSE-APACHE
+memmap2	0.9.12	MIT OR Apache-2.0	T165	0d25d03b5ab49576178ad0cae7a2648d12c17ad0452fe49c07e55e4b59aa5257	https://docs.rs/crate/memmap2/0.9.12/source/LICENSE-MIT
+memoffset	0.9.1	MIT	T166	3234ac55816264ee7b6c7ee27efd61cf0a1fe775806870e3d9b4c41ea73c5cb1	https://docs.rs/crate/memoffset/0.9.1/source/LICENSE
+minimal-lexical	0.2.1	MIT/Apache-2.0	T025	8173d5c29b4f956d532781d2b86e4e30f83e6b7878dce18c919451d6ba707c90	https://docs.rs/crate/minimal-lexical/0.2.1/source/LICENSE-APACHE
+minimal-lexical	0.2.1	MIT/Apache-2.0	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://docs.rs/crate/minimal-lexical/0.2.1/source/LICENSE-MIT
+minimal-lexical	0.2.1	MIT/Apache-2.0	T167	dbe1fff0fb1314b6af94f161511406275cf01c5a32441fbf24528a57a051d599	https://docs.rs/crate/minimal-lexical/0.2.1/source/LICENSE.md
+miniz_oxide	0.8.9	MIT OR Zlib OR Apache-2.0	T168	4108245a1f2df9d4e94df8abed5b4ba0759bb2f9b40a6b939f1be141077ae50b	https://docs.rs/crate/miniz_oxide/0.8.9/source/LICENSE
+miniz_oxide	0.8.9	MIT OR Zlib OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://docs.rs/crate/miniz_oxide/0.8.9/source/LICENSE-APACHE.md
+miniz_oxide	0.8.9	MIT OR Zlib OR Apache-2.0	T169	799e9ca9d179295ef372f25d3769cdda7d25bb2668add6a6a1e22d1e4c678b8d	https://docs.rs/crate/miniz_oxide/0.8.9/source/LICENSE-MIT.md
+miniz_oxide	0.8.9	MIT OR Zlib OR Apache-2.0	T170	0a54e647fe54104658b5e563c04c6f9edf251710e47bce692e0bd990a4ddaa39	https://docs.rs/crate/miniz_oxide/0.8.9/source/LICENSE-ZLIB.md
+miniz_oxide	0.9.1	MIT OR Zlib OR Apache-2.0	T168	4108245a1f2df9d4e94df8abed5b4ba0759bb2f9b40a6b939f1be141077ae50b	https://docs.rs/crate/miniz_oxide/0.9.1/source/LICENSE
+miniz_oxide	0.9.1	MIT OR Zlib OR Apache-2.0	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://docs.rs/crate/miniz_oxide/0.9.1/source/LICENSE-APACHE.md
+miniz_oxide	0.9.1	MIT OR Zlib OR Apache-2.0	T169	799e9ca9d179295ef372f25d3769cdda7d25bb2668add6a6a1e22d1e4c678b8d	https://docs.rs/crate/miniz_oxide/0.9.1/source/LICENSE-MIT.md
+miniz_oxide	0.9.1	MIT OR Zlib OR Apache-2.0	T170	0a54e647fe54104658b5e563c04c6f9edf251710e47bce692e0bd990a4ddaa39	https://docs.rs/crate/miniz_oxide/0.9.1/source/LICENSE-ZLIB.md
+moxcms	0.8.1	BSD-3-Clause OR Apache-2.0	T171	90bf2d659c43045111b65c733ab2a6d4cbcb422a098368c8c58a9ba3db4ed0c5	https://docs.rs/crate/moxcms/0.8.1/source/LICENSE-APACHE.md
+moxcms	0.8.1	BSD-3-Clause OR Apache-2.0	T172	2aa92cada6431e75615e3fe6cb1a9082c98f777d48ae1c087c0da0e37f7b8bff	https://docs.rs/crate/moxcms/0.8.1/source/LICENSE.md
+multiversion	0.8.1	MIT OR Apache-2.0	T097	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30	https://docs.rs/crate/multiversion/0.8.1/source/LICENSE-APACHE
+multiversion	0.8.1	MIT OR Apache-2.0	T173	3c92a19e541755a97e51b4c963aa4335bbf93b64574dfbc36a5636c2899f3ab9	https://docs.rs/crate/multiversion/0.8.1/source/LICENSE-MIT
+multiversion_no_op	1.0.0	Apache-2.0 OR MIT	T174	d2a809eafabba137f508bea16a1b93d8ff24df7da6f38129d830db9bc118bdfe	https://docs.rs/crate/multiversion_no_op/1.0.0/source/COPYRIGHT
+multiversion_no_op	1.0.0	Apache-2.0 OR MIT	T097	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30	https://docs.rs/crate/multiversion_no_op/1.0.0/source/LICENSE-APACHE
+multiversion_no_op	1.0.0	Apache-2.0 OR MIT	T098	3fa4ca83dcc9237839b1bdeb2e6d16bdfb5ec0c5ce42b24694d8bbf0dcbef72c	https://docs.rs/crate/multiversion_no_op/1.0.0/source/LICENSE-MIT
+multiversion-macros	0.8.1	MIT OR Apache-2.0	T097	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30	https://docs.rs/crate/multiversion-macros/0.8.1/source/LICENSE-APACHE
+multiversion-macros	0.8.1	MIT OR Apache-2.0	T173	3c92a19e541755a97e51b4c963aa4335bbf93b64574dfbc36a5636c2899f3ab9	https://docs.rs/crate/multiversion-macros/0.8.1/source/LICENSE-MIT
+naga	30.0.2	MIT OR Apache-2.0	T046	a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9	https://docs.rs/crate/naga/30.0.2/source/LICENSE.APACHE
+naga	30.0.2	MIT OR Apache-2.0	T175	dc0d97139e8205818c703741c7be7cb3b96888bd5917b8d6fc6133731e403c21	https://docs.rs/crate/naga/30.0.2/source/LICENSE.MIT
+naga-types	30.0.1	MIT OR Apache-2.0	T046	a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9	https://docs.rs/crate/naga-types/30.0.1/source/LICENSE.APACHE
+naga-types	30.0.1	MIT OR Apache-2.0	T175	dc0d97139e8205818c703741c7be7cb3b96888bd5917b8d6fc6133731e403c21	https://docs.rs/crate/naga-types/30.0.1/source/LICENSE.MIT
+nohash-hasher	0.2.0	Apache-2.0 OR MIT	T097	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30	https://docs.rs/crate/nohash-hasher/0.2.0/source/LICENSE-APACHE
+nohash-hasher	0.2.0	Apache-2.0 OR MIT	T176	ec353d4fecf7963b4c054384557e5dbc3c7a717997eb4a3815b315721a6aa75a	https://docs.rs/crate/nohash-hasher/0.2.0/source/LICENSE-MIT
+nom	7.1.3	MIT	T177	4dbda04344456f09a7a588140455413a9ac59b6b26a1ef7cdf9c800c012d87f0	https://docs.rs/crate/nom/7.1.3/source/LICENSE
+notify	9.0.0	CC0-1.0	T178	e0456cbab4f7b5e7203e678faff37eadbdfef02e822db3b7a52a1dd9d3dc514a	https://docs.rs/crate/notify/9.0.0/source/LICENSE-CC0
+notify-types	2.3.1	MIT OR Apache-2.0	T179	b5b413d7421d728c14f33d78198d6e255a0018beef717d78c4c3f6188be3dfb4	https://docs.rs/crate/notify-types/2.3.1/source/LICENSE-APACHE
+notify-types	2.3.1	MIT OR Apache-2.0	T180	b63e167d61ced1d872a588c5ac764b0dda477d62209dc4f6b6bfea5517d0a24c	https://docs.rs/crate/notify-types/2.3.1/source/LICENSE-MIT
+ntapi	0.4.3	Apache-2.0 OR MIT	T045	cf90d659de5c1e6418267ab8043b756e65508ee5d8d50b29eb2d2fe444c2c3eb	https://docs.rs/crate/ntapi/0.4.3/source/LICENSE-APACHE
+ntapi	0.4.3	Apache-2.0 OR MIT	T181	11a7964ccc0dd115d16720ab1d826c5d03e52838748ffaba3d21bae8bcacd82a	https://docs.rs/crate/ntapi/0.4.3/source/LICENSE-MIT
+num-traits	0.2.19	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/num-traits/0.2.19/source/LICENSE-APACHE
+num-traits	0.2.19	MIT OR Apache-2.0	T024	6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb	https://docs.rs/crate/num-traits/0.2.19/source/LICENSE-MIT
+oem_cp	2.1.2	MIT	T182	8a4dd47bc0788a042d8b1c8134e052855642a908396782fa20ff79e99bf43ff4	https://docs.rs/crate/oem_cp/2.1.2/source/LICENSE
+once_cell	1.21.4	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/once_cell/1.21.4/source/LICENSE-APACHE
+once_cell	1.21.4	MIT OR Apache-2.0	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://docs.rs/crate/once_cell/1.21.4/source/LICENSE-MIT
+once_cell_polyfill	1.70.2	MIT OR Apache-2.0	T011	c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08	https://docs.rs/crate/once_cell_polyfill/1.70.2/source/LICENSE-APACHE
+once_cell_polyfill	1.70.2	MIT OR Apache-2.0	T012	6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6	https://docs.rs/crate/once_cell_polyfill/1.70.2/source/LICENSE-MIT
+option-ext	0.2.0	MPL-2.0	T183	66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172	https://docs.rs/crate/option-ext/0.2.0/source/LICENSE.txt
+ordered-float	5.5.1	MIT	T184	f7715d38a3fa1b4ac97c5729740752505a39cb92ee83ab5b102aeb5eaa7cdea4	https://docs.rs/crate/ordered-float/5.5.1/source/LICENSE-MIT
+parking_lot	0.12.5	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/parking_lot/0.12.5/source/LICENSE-APACHE
+parking_lot	0.12.5	MIT OR Apache-2.0	T161	c9a75f18b9ab2927829a208fc6aa2cf4e63b8420887ba29cdb265d6619ae82d5	https://docs.rs/crate/parking_lot/0.12.5/source/LICENSE-MIT
+parking_lot_core	0.9.12	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/parking_lot_core/0.9.12/source/LICENSE-APACHE
+parking_lot_core	0.9.12	MIT OR Apache-2.0	T161	c9a75f18b9ab2927829a208fc6aa2cf4e63b8420887ba29cdb265d6619ae82d5	https://docs.rs/crate/parking_lot_core/0.9.12/source/LICENSE-MIT
+pdf-writer	0.15.0	MIT OR Apache-2.0	T003	62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a	https://docs.rs/crate/pdf-writer/0.15.0/source/LICENSE-APACHE
+pdf-writer	0.15.0	MIT OR Apache-2.0	T047	508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1	https://docs.rs/crate/pdf-writer/0.15.0/source/LICENSE-MIT
+pem-rfc7468	1.0.0	Apache-2.0 OR MIT	T021	a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5	https://docs.rs/crate/pem-rfc7468/1.0.0/source/LICENSE-APACHE
+pem-rfc7468	1.0.0	Apache-2.0 OR MIT	T185	4148e7b027fba018131f297b4fe27995386ba317018d6855e182fd0e86cd754f	https://docs.rs/crate/pem-rfc7468/1.0.0/source/LICENSE-MIT
+peniko	0.6.1	Apache-2.0 OR MIT	T097	f9946796a8a5bd5981565142fa42e3b0cc36aef6f80e86beaf5905b3c0fef1b5	https://docs.rs/crate/peniko/0.6.1/source/LICENSE-APACHE
+peniko	0.6.1	Apache-2.0 OR MIT	T111	23c23145f6eac25c28cdcc03d38506a5712a9a8cffb5bd5301457f6173ea696e	https://docs.rs/crate/peniko/0.6.1/source/LICENSE-MIT
+percent-encoding	2.3.2	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/percent-encoding/2.3.2/source/LICENSE-APACHE
+percent-encoding	2.3.2	MIT OR Apache-2.0	T081	b38f11f6096706e6de553dabe2a7ed142d59b6fa8c97e290c67496154745cdd5	https://docs.rs/crate/percent-encoding/2.3.2/source/LICENSE-MIT
+phf	0.11.3	MIT	T186	0ab4d106b6faac07fb6a051815fd1b4d862d730895e2d7d7358c2f13565e7a38	https://docs.rs/crate/phf/0.11.3/source/LICENSE
+phf	0.13.1	MIT	T186	0ab4d106b6faac07fb6a051815fd1b4d862d730895e2d7d7358c2f13565e7a38	https://docs.rs/crate/phf/0.13.1/source/LICENSE
+phf_generator	0.13.1	MIT	T186	0ab4d106b6faac07fb6a051815fd1b4d862d730895e2d7d7358c2f13565e7a38	https://docs.rs/crate/phf_generator/0.13.1/source/LICENSE
+phf_macros	0.13.1	MIT	T186	0ab4d106b6faac07fb6a051815fd1b4d862d730895e2d7d7358c2f13565e7a38	https://docs.rs/crate/phf_macros/0.13.1/source/LICENSE
+phf_shared	0.11.3	MIT	T186	0ab4d106b6faac07fb6a051815fd1b4d862d730895e2d7d7358c2f13565e7a38	https://docs.rs/crate/phf_shared/0.11.3/source/LICENSE
+phf_shared	0.13.1	MIT	T186	0ab4d106b6faac07fb6a051815fd1b4d862d730895e2d7d7358c2f13565e7a38	https://docs.rs/crate/phf_shared/0.13.1/source/LICENSE
+pico-args	0.5.0	MIT	T187	f71452d91682fdae0ca948b18cfed53a953d1237740dd80371c76a5c1c7bbe91	https://docs.rs/crate/pico-args/0.5.0/source/LICENSE
+pin-project-lite	0.2.17	Apache-2.0 OR MIT	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://docs.rs/crate/pin-project-lite/0.2.17/source/LICENSE-APACHE
+pin-project-lite	0.2.17	Apache-2.0 OR MIT	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://docs.rs/crate/pin-project-lite/0.2.17/source/LICENSE-MIT
+pkcs8	0.11.0	Apache-2.0 OR MIT	T021	a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5	https://docs.rs/crate/pkcs8/0.11.0/source/LICENSE-APACHE
+pkcs8	0.11.0	Apache-2.0 OR MIT	T049	73b9dc2e79c7308998dd30296e073aefaefb944a68fb89aa412c23c0edcabcaa	https://docs.rs/crate/pkcs8/0.11.0/source/LICENSE-MIT
+png	0.17.16	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/png/0.17.16/source/LICENSE-APACHE
+png	0.17.16	MIT OR Apache-2.0	T188	eaf40297c75da471f7cda1f3458e8d91b4b2ec866e609527a13acfa93b638652	https://docs.rs/crate/png/0.17.16/source/LICENSE-MIT
+png	0.18.1	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/png/0.18.1/source/LICENSE-APACHE
+png	0.18.1	MIT OR Apache-2.0	T188	eaf40297c75da471f7cda1f3458e8d91b4b2ec866e609527a13acfa93b638652	https://docs.rs/crate/png/0.18.1/source/LICENSE-MIT
+pollster	1.0.3	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/pollster/1.0.3/source/LICENSE-APACHE
+pollster	1.0.3	MIT OR Apache-2.0	T189	cc02a53316678ca2575cc69d12daa7b1833935d4b7742c31fbab7bd74a481077	https://docs.rs/crate/pollster/1.0.3/source/LICENSE-MIT
+polycool	0.4.0	MIT OR Apache-2.0	T097	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30	https://docs.rs/crate/polycool/0.4.0/source/LICENSE-APACHE
+polycool	0.4.0	MIT OR Apache-2.0	T111	23c23145f6eac25c28cdcc03d38506a5712a9a8cffb5bd5301457f6173ea696e	https://docs.rs/crate/polycool/0.4.0/source/LICENSE-MIT
+postcard	1.1.3	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/postcard/1.1.3/source/LICENSE-APACHE
+postcard	1.1.3	MIT OR Apache-2.0	T190	177540cad091a40e8071db310bc3b6115c4e329a92a234609b60c154b008a888	https://docs.rs/crate/postcard/1.1.3/source/LICENSE-MIT
+potential_utf	0.1.6	Unicode-3.0	T112	f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2	https://docs.rs/crate/potential_utf/0.1.6/source/LICENSE
+presser	0.3.1	MIT OR Apache-2.0	T025	8173d5c29b4f956d532781d2b86e4e30f83e6b7878dce18c919451d6ba707c90	https://docs.rs/crate/presser/0.3.1/source/LICENSE-APACHE
+presser	0.3.1	MIT OR Apache-2.0	T191	090a294a492ab2f41388252312a65cf2f0e423330b721a68c6665ac64766753b	https://docs.rs/crate/presser/0.3.1/source/LICENSE-MIT
+proc-macro2	1.0.107	MIT OR Apache-2.0	T003	62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a	https://docs.rs/crate/proc-macro2/1.0.107/source/LICENSE-APACHE
+proc-macro2	1.0.107	MIT OR Apache-2.0	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://docs.rs/crate/proc-macro2/1.0.107/source/LICENSE-MIT
+proc-macro-crate	3.5.0	MIT OR Apache-2.0	T007	8ada45cd9f843acf64e4722ae262c622a2b3b3007c7310ef36ac1061a30f6adb	https://docs.rs/crate/proc-macro-crate/3.5.0/source/LICENSE-APACHE
+proc-macro-crate	3.5.0	MIT OR Apache-2.0	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://docs.rs/crate/proc-macro-crate/3.5.0/source/LICENSE-MIT
+profiling	1.0.18	MIT OR Apache-2.0	T192	10d30a673cd5e9349bdc02aeb48f14b3386d27d0da32df8f0a555d4aa16aa551	https://github.com/aclysma/profiling/blob/8271551172eb6fa4cba47369aedd93790c623df9/LICENSE-APACHE
+profiling	1.0.18	MIT OR Apache-2.0	T193	c8167fdeeed46d3f244d3f85c5bf998ce889343691c32be2c61a8bc4b5c08333	https://github.com/aclysma/profiling/blob/8271551172eb6fa4cba47369aedd93790c623df9/LICENSE-MIT
+pxfm	0.1.30	BSD-3-Clause OR Apache-2.0	T171	90bf2d659c43045111b65c733ab2a6d4cbcb422a098368c8c58a9ba3db4ed0c5	https://docs.rs/crate/pxfm/0.1.30/source/LICENSE-APACHE.md
+pxfm	0.1.30	BSD-3-Clause OR Apache-2.0	T172	2aa92cada6431e75615e3fe6cb1a9082c98f777d48ae1c087c0da0e37f7b8bff	https://docs.rs/crate/pxfm/0.1.30/source/LICENSE.md
+qoi	0.4.1	MIT/Apache-2.0	T025	8173d5c29b4f956d532781d2b86e4e30f83e6b7878dce18c919451d6ba707c90	https://docs.rs/crate/qoi/0.4.1/source/LICENSE-APACHE
+qoi	0.4.1	MIT/Apache-2.0	T194	45adbcb6d50e4b2875f22f2b997bbf6689c6825fbf7e8285a29ed35896dbfa21	https://docs.rs/crate/qoi/0.4.1/source/LICENSE-MIT
+quick-error	2.0.1	MIT/Apache-2.0	T011	c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08	https://docs.rs/crate/quick-error/2.0.1/source/LICENSE-APACHE
+quick-error	2.0.1	MIT/Apache-2.0	T195	058f01fe181608d027fcde7e528fc03ea3cf90f30903c407644b0a9bbc54f500	https://docs.rs/crate/quick-error/2.0.1/source/LICENSE-MIT
+quick-xml	0.41.0	MIT	T196	5b2c207dcf571267ebe0bbdd5bf321f561ddc22ff597e7b363e96f4539507a29	https://docs.rs/crate/quick-xml/0.41.0/source/LICENSE-MIT.md
+quote	1.0.47	MIT OR Apache-2.0	T003	62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a	https://docs.rs/crate/quote/1.0.47/source/LICENSE-APACHE
+quote	1.0.47	MIT OR Apache-2.0	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://docs.rs/crate/quote/1.0.47/source/LICENSE-MIT
+range-alloc	0.1.5	MIT OR Apache-2.0	T046	a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9	https://docs.rs/crate/range-alloc/0.1.5/source/LICENSE.APACHE
+range-alloc	0.1.5	MIT OR Apache-2.0	T197	ba00052102ed87948bb8822d6e1c496260c83042887b22bb5caad922ec025a60	https://docs.rs/crate/range-alloc/0.1.5/source/LICENSE.MIT
+raw-window-handle	0.6.2	MIT OR Apache-2.0 OR Zlib	T013	0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594	https://docs.rs/crate/raw-window-handle/0.6.2/source/LICENSE-APACHE.md
+raw-window-handle	0.6.2	MIT OR Apache-2.0 OR Zlib	T198	9c5a80639a57c1c945570e7ebbca0706305849ce3c098021325cca9db2f7acc4	https://docs.rs/crate/raw-window-handle/0.6.2/source/LICENSE-MIT.md
+raw-window-handle	0.6.2	MIT OR Apache-2.0 OR Zlib	T199	ae895c8576e682f310fb70d93d9f99b1dd82872094c54a8f6cdfe2ca5c2d6ecb	https://docs.rs/crate/raw-window-handle/0.6.2/source/LICENSE-ZLIB.md
+rayon	1.12.0	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/rayon/1.12.0/source/LICENSE-APACHE
+rayon	1.12.0	MIT OR Apache-2.0	T200	0621878e61f0d0fda054bcbe02df75192c28bde1ecc8289cbd86aeba2dd72720	https://docs.rs/crate/rayon/1.12.0/source/LICENSE-MIT
+rayon-core	1.13.0	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/rayon-core/1.13.0/source/LICENSE-APACHE
+rayon-core	1.13.0	MIT OR Apache-2.0	T200	0621878e61f0d0fda054bcbe02df75192c28bde1ecc8289cbd86aeba2dd72720	https://docs.rs/crate/rayon-core/1.13.0/source/LICENSE-MIT
+read-fonts	0.39.2	MIT OR Apache-2.0	T117	a14f7d685a79c0f4fb64aee305527a6d5fa55f2401f4e6d688d7b1301868e6c0	https://docs.rs/crate/read-fonts/0.39.2/source/LICENSE-APACHE
+read-fonts	0.39.2	MIT OR Apache-2.0	T118	8a62fa27ffdccc3df19dce90f8bb3d572e27aecffc1a383d0c2601834dcec434	https://docs.rs/crate/read-fonts/0.39.2/source/LICENSE-MIT
+read-fonts	0.41.0	MIT OR Apache-2.0	T119	eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0	https://docs.rs/crate/read-fonts/0.41.0/source/LICENSE-APACHE
+read-fonts	0.41.0	MIT OR Apache-2.0	T120	7b4c9a3946dfcea7967582760e963e27799e225dcf20565c8ef55324bb017427	https://docs.rs/crate/read-fonts/0.41.0/source/LICENSE-MIT
+read-fonts	0.43.3	MIT OR Apache-2.0	T119	eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0	https://docs.rs/crate/read-fonts/0.43.3/source/LICENSE-APACHE
+read-fonts	0.43.3	MIT OR Apache-2.0	T120	7b4c9a3946dfcea7967582760e963e27799e225dcf20565c8ef55324bb017427	https://docs.rs/crate/read-fonts/0.43.3/source/LICENSE-MIT
+read-fonts	0.44.0	MIT OR Apache-2.0	T119	eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0	https://docs.rs/crate/read-fonts/0.44.0/source/LICENSE-APACHE
+read-fonts	0.44.0	MIT OR Apache-2.0	T120	7b4c9a3946dfcea7967582760e963e27799e225dcf20565c8ef55324bb017427	https://docs.rs/crate/read-fonts/0.44.0/source/LICENSE-MIT
+read-fonts	0.47.0	MIT OR Apache-2.0	T119	eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0	https://docs.rs/crate/read-fonts/0.47.0/source/LICENSE-APACHE
+read-fonts	0.47.0	MIT OR Apache-2.0	T120	7b4c9a3946dfcea7967582760e963e27799e225dcf20565c8ef55324bb017427	https://docs.rs/crate/read-fonts/0.47.0/source/LICENSE-MIT
+renderdoc-sys	1.1.0	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/renderdoc-sys/1.1.0/source/LICENSE-APACHE
+renderdoc-sys	1.1.0	MIT OR Apache-2.0	T201	24b2f2eff5a7622e87162823e260f00c6dfbce0e26d585d3d28c785f1edc80ed	https://docs.rs/crate/renderdoc-sys/1.1.0/source/LICENSE-MIT
+resvg	0.48.1	Apache-2.0 OR MIT	T046	a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9	https://docs.rs/crate/resvg/0.48.1/source/LICENSE-APACHE
+resvg	0.48.1	Apache-2.0 OR MIT	T202	f5d934dc281b44e0003ee461ac740b18b6629a454decd872c774d34e4ee0b21d	https://docs.rs/crate/resvg/0.48.1/source/LICENSE-MIT
+rfd	0.18.0	MIT	T203	65fc947f4bac882a2cd104ef73c246b1b037059df9f2b3a58b7f77f0b9e56071	https://docs.rs/crate/rfd/0.18.0/source/LICENSE
+rfd	0.18.0	MIT	T204	ae26bc7b1bc91fb8648f6a298decbb1a77090a56c9d04e2c23b8365e5f54acb5	https://docs.rs/crate/rfd/0.18.0/source/src/backend/xdg_desktop_portal/window_identifier/LICENSE
+rgb	0.8.53	MIT	T205	457b464bc0fba8a3d67d2458569104f5611869f0c1563a1a12d9c51a0bca9261	https://docs.rs/crate/rgb/0.8.53/source/LICENSE
+ring	0.17.14	Apache-2.0 AND ISC	T206	b3d734001a94efff3579978d953391aa7115f877657d25eb54037a43875d078a	https://docs.rs/crate/ring/0.17.14/source/LICENSE
+ring	0.17.14	Apache-2.0 AND ISC	T207	005fc765ddc5115da796cca915baa9557abae13ff35e0a47c47affc56f6c414d	https://docs.rs/crate/ring/0.17.14/source/LICENSE-BoringSSL
+ring	0.17.14	Apache-2.0 AND ISC	T208	f025ccfb7dfb6bdfedc75ca0f67acc69e6fb4998143d834f7c2f38a29989680f	https://docs.rs/crate/ring/0.17.14/source/LICENSE-other-bits
+ring	0.17.14	Apache-2.0 AND ISC	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/ring/0.17.14/source/src/polyfill/once_cell/LICENSE-APACHE
+ring	0.17.14	Apache-2.0 AND ISC	T209	6ee2ed6c77710de911761acd5fc1ad1da00f476beb1a7ef27e78c2d1858deafc	https://docs.rs/crate/ring/0.17.14/source/src/polyfill/once_cell/LICENSE-MIT
+ring	0.17.14	Apache-2.0 AND ISC	T210	9eacbcb81be660840c714a560a9d65ba07913db98dd4baf969f78dd499fdd60f	https://docs.rs/crate/ring/0.17.14/source/third_party/fiat/LICENSE
+ron	0.12.3	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/ron/0.12.3/source/LICENSE-APACHE
+ron	0.12.3	MIT OR Apache-2.0	T211	fa0598d520497731445a5bc89a2b3d47896d95568bd2be255b7bc43d771b9994	https://docs.rs/crate/ron/0.12.3/source/LICENSE-MIT
+roxmltree	0.21.2	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/roxmltree/0.21.2/source/LICENSE-APACHE
+roxmltree	0.21.2	MIT OR Apache-2.0	T212	fffe218c1e349e1d482a05677f2ce850502f88298174d77f6ac7c04821db7899	https://docs.rs/crate/roxmltree/0.21.2/source/LICENSE-MIT
+rstar	0.14.0	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://github.com/georust/rstar/blob/8094985a951e62ba6a5e9db4ee2efde2a674f11a/LICENSE-APACHE
+rstar	0.14.0	MIT OR Apache-2.0	T213	9b3a76c27bac8f3e0ff2d1f64f65941c50310ae3ff69318cea230bd4a36822c5	https://github.com/georust/rstar/blob/8094985a951e62ba6a5e9db4ee2efde2a674f11a/LICENSE-MIT
+rustc-hash	1.1.0	Apache-2.0/MIT	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/rustc-hash/1.1.0/source/LICENSE-APACHE
+rustc-hash	1.1.0	Apache-2.0/MIT	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://docs.rs/crate/rustc-hash/1.1.0/source/LICENSE-MIT
+rustc-hash	2.1.3	Apache-2.0 OR MIT	T003	95bd3988beee069fa2848f648dab43cc6e0b2add2ad6bcb17360caf749802bcc	https://docs.rs/crate/rustc-hash/2.1.3/source/LICENSE-APACHE
+rustc-hash	2.1.3	Apache-2.0 OR MIT	T004	30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652	https://docs.rs/crate/rustc-hash/2.1.3/source/LICENSE-MIT
+rustls	0.23.46	Apache-2.0 OR ISC OR MIT	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/rustls/0.23.46/source/LICENSE-APACHE
+rustls	0.23.46	Apache-2.0 OR ISC OR MIT	T214	7cfafc877eccc46c0e346ccbaa5c51bb6b894d2b818e617d970211e232785ad4	https://docs.rs/crate/rustls/0.23.46/source/LICENSE-ISC
+rustls	0.23.46	Apache-2.0 OR ISC OR MIT	T215	709e3175b4212f7b13aa93971c9f62ff8c69ec45ad8c6532a7e0c41d7a7d6f8c	https://docs.rs/crate/rustls/0.23.46/source/LICENSE-MIT
+rustls-pki-types	1.15.1	MIT OR Apache-2.0	T216	45fd05c4865e7c350b98ad7ac50e1b15462d49af4a91e9b0c9dd933dc9a69742	https://docs.rs/crate/rustls-pki-types/1.15.1/source/LICENSE-APACHE
+rustls-pki-types	1.15.1	MIT OR Apache-2.0	T217	9117d922e667125508dde62b02c1f57ed22f5ad21eb536aa2e2d99e1c796e639	https://docs.rs/crate/rustls-pki-types/1.15.1/source/LICENSE-MIT
+rustls-platform-verifier	0.7.1	MIT OR Apache-2.0	T045	c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4	https://docs.rs/crate/rustls-platform-verifier/0.7.1/source/LICENSE-APACHE
+rustls-platform-verifier	0.7.1	MIT OR Apache-2.0	T218	1c7cf76689c837a68ed8d704994e52a0f2940c087958f860d17f3186afbdcc0c	https://docs.rs/crate/rustls-platform-verifier/0.7.1/source/LICENSE-MIT
+rustls-webpki	0.103.16	ISC	T219	5b698ca13897be3afdb7174256fa1574f8c6892b8bea1a66dd6469d3fe27885a	https://docs.rs/crate/rustls-webpki/0.103.16/source/LICENSE
+ryu	1.0.23	Apache-2.0 OR BSL-1.0	T003	62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a	https://docs.rs/crate/ryu/1.0.23/source/LICENSE-APACHE
+ryu	1.0.23	Apache-2.0 OR BSL-1.0	T043	c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566	https://docs.rs/crate/ryu/1.0.23/source/LICENSE-BOOST
+same-file	1.0.6	Unlicense/MIT	T035	01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f	https://docs.rs/crate/same-file/1.0.6/source/COPYING
+same-file	1.0.6	Unlicense/MIT	T220	cb3c929a05e6cbc9de9ab06a4c57eeb60ca8c724bef6c138c87d3a577e27aa14	https://docs.rs/crate/same-file/1.0.6/source/LICENSE-MIT
+same-file	1.0.6	Unlicense/MIT	T037	7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c	https://docs.rs/crate/same-file/1.0.6/source/UNLICENSE
+scoped-tls	1.0.1	MIT/Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/scoped-tls/1.0.1/source/LICENSE-APACHE
+scoped-tls	1.0.1	MIT/Apache-2.0	T040	378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397	https://docs.rs/crate/scoped-tls/1.0.1/source/LICENSE-MIT
+scopeguard	1.2.0	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/scopeguard/1.2.0/source/LICENSE-APACHE
+scopeguard	1.2.0	MIT OR Apache-2.0	T221	fb77f0a9c53e473abe5103c8632ef9f0f2874d4fb3f17cb2d8c661aab9cee9d7	https://docs.rs/crate/scopeguard/1.2.0/source/LICENSE-MIT
+self_cell	1.3.0	Apache-2.0 OR GPL-2.0-only	T045	c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4	https://docs.rs/crate/self_cell/1.3.0/source/LICENSE-APACHE
+semver	1.0.28	MIT OR Apache-2.0	T003	62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a	https://docs.rs/crate/semver/1.0.28/source/LICENSE-APACHE
+semver	1.0.28	MIT OR Apache-2.0	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://docs.rs/crate/semver/1.0.28/source/LICENSE-MIT
+serde	1.0.229	MIT OR Apache-2.0	T003	62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a	https://docs.rs/crate/serde/1.0.229/source/LICENSE-APACHE
+serde	1.0.229	MIT OR Apache-2.0	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://docs.rs/crate/serde/1.0.229/source/LICENSE-MIT
+serde_core	1.0.229	MIT OR Apache-2.0	T003	62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a	https://docs.rs/crate/serde_core/1.0.229/source/LICENSE-APACHE
+serde_core	1.0.229	MIT OR Apache-2.0	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://docs.rs/crate/serde_core/1.0.229/source/LICENSE-MIT
+serde_derive	1.0.229	MIT OR Apache-2.0	T003	62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a	https://docs.rs/crate/serde_derive/1.0.229/source/LICENSE-APACHE
+serde_derive	1.0.229	MIT OR Apache-2.0	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://docs.rs/crate/serde_derive/1.0.229/source/LICENSE-MIT
+serde_json	1.0.154	MIT OR Apache-2.0	T003	62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a	https://docs.rs/crate/serde_json/1.0.154/source/LICENSE-APACHE
+serde_json	1.0.154	MIT OR Apache-2.0	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://docs.rs/crate/serde_json/1.0.154/source/LICENSE-MIT
+serde_spanned	1.1.2	MIT OR Apache-2.0	T042	249fdb6694467dd615b259f7ddde07be3f8ae5a72cecebb0e24f6629af4215fe	https://docs.rs/crate/serde_spanned/1.1.2/source/LICENSE-APACHE
+serde_spanned	1.1.2	MIT OR Apache-2.0	T012	6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6	https://docs.rs/crate/serde_spanned/1.1.2/source/LICENSE-MIT
+sha2	0.10.9	MIT OR Apache-2.0	T021	a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5	https://docs.rs/crate/sha2/0.10.9/source/LICENSE-APACHE
+sha2	0.10.9	MIT OR Apache-2.0	T222	b4eb00df6e2a4d22518fcaa6a2b4646f249b3a3c9814509b22bd2091f1392ff1	https://docs.rs/crate/sha2/0.10.9/source/LICENSE-MIT
+sha2	0.11.3	MIT OR Apache-2.0	T021	a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5	https://docs.rs/crate/sha2/0.11.3/source/LICENSE-APACHE
+sha2	0.11.3	MIT OR Apache-2.0	T223	831e0f43ad0bf014c1c4fec5767aae470434c1d66d6e671be2d823e729063e25	https://docs.rs/crate/sha2/0.11.3/source/LICENSE-MIT
+signature	3.0.0	Apache-2.0 OR MIT	T021	a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5	https://docs.rs/crate/signature/3.0.0/source/LICENSE-APACHE
+signature	3.0.0	Apache-2.0 OR MIT	T093	9aa4f92bfcde293ebeca9e2379fa18d1d61f000977da144c7b74c2986c9b6466	https://docs.rs/crate/signature/3.0.0/source/LICENSE-MIT
+simd-adler32	0.3.10	MIT	T224	42a35170233e83e18856792e748de4c1ce4a63b2afce9a370c89ef3fe23f9f2d	https://docs.rs/crate/simd-adler32/0.3.10/source/LICENSE.md
+simdutf8	0.1.5	MIT OR Apache-2.0	T013	0cec06e0e55fbc3dc5cee4fca9b607f66cb8f4e4dbcf3b3c013594dd156732e9	https://docs.rs/crate/simdutf8/0.1.5/source/LICENSE-Apache
+simdutf8	0.1.5	MIT OR Apache-2.0	T047	1847e0e0698142ed4347c1441a9fa81c8fbddd44b1d8bbcd5e3647f991759d7f	https://docs.rs/crate/simdutf8/0.1.5/source/LICENSE-MIT
+simplecss	0.2.2	Apache-2.0 OR MIT	T225	29b6467090ed36f94401083b58f40565571e9849047e8059f320a1b877304910	https://docs.rs/crate/simplecss/0.2.2/source/AUTHORS
+simplecss	0.2.2	Apache-2.0 OR MIT	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/simplecss/0.2.2/source/LICENSE-APACHE
+simplecss	0.2.2	Apache-2.0 OR MIT	T226	0b5f24524360e15bcf9fb79bca875f5aa62f01f94f2988e23238c7ec0e6e8784	https://docs.rs/crate/simplecss/0.2.2/source/LICENSE-MIT
+siphasher	1.0.4	MIT OR Apache-2.0	T227	c962ee4d1d05ddc138b202b2540219ebc57893fcf97b364852094a9a94ce1365	https://docs.rs/crate/siphasher/1.0.4/source/COPYING
+siphasher	1.0.4	MIT OR Apache-2.0	T097	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30	https://docs.rs/crate/siphasher/1.0.4/source/LICENSE-APACHE
+siphasher	1.0.4	MIT OR Apache-2.0	T228	f9c4c77baa3828004ee54b8a4f2db2e88ed44a6237a493965bf551fac0fcb62d	https://docs.rs/crate/siphasher/1.0.4/source/LICENSE-MIT
+skrifa	0.42.1	MIT OR Apache-2.0	T117	a14f7d685a79c0f4fb64aee305527a6d5fa55f2401f4e6d688d7b1301868e6c0	https://docs.rs/crate/skrifa/0.42.1/source/LICENSE-APACHE
+skrifa	0.42.1	MIT OR Apache-2.0	T118	8a62fa27ffdccc3df19dce90f8bb3d572e27aecffc1a383d0c2601834dcec434	https://docs.rs/crate/skrifa/0.42.1/source/LICENSE-MIT
+skrifa	0.44.0	MIT OR Apache-2.0	T119	eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0	https://docs.rs/crate/skrifa/0.44.0/source/LICENSE-APACHE
+skrifa	0.44.0	MIT OR Apache-2.0	T120	7b4c9a3946dfcea7967582760e963e27799e225dcf20565c8ef55324bb017427	https://docs.rs/crate/skrifa/0.44.0/source/LICENSE-MIT
+skrifa	0.47.0	MIT OR Apache-2.0	T119	eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0	https://docs.rs/crate/skrifa/0.47.0/source/LICENSE-APACHE
+skrifa	0.47.0	MIT OR Apache-2.0	T120	7b4c9a3946dfcea7967582760e963e27799e225dcf20565c8ef55324bb017427	https://docs.rs/crate/skrifa/0.47.0/source/LICENSE-MIT
+skrifa	0.50.0	MIT OR Apache-2.0	T119	eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0	https://docs.rs/crate/skrifa/0.50.0/source/LICENSE-APACHE
+skrifa	0.50.0	MIT OR Apache-2.0	T120	7b4c9a3946dfcea7967582760e963e27799e225dcf20565c8ef55324bb017427	https://docs.rs/crate/skrifa/0.50.0/source/LICENSE-MIT
+smallvec	1.16.4	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/smallvec/1.16.4/source/LICENSE-APACHE
+smallvec	1.16.4	MIT OR Apache-2.0	T229	0b28172679e0009b655da42797c03fd163a3379d5cfa67ba1f1655e974a2a1a9	https://docs.rs/crate/smallvec/1.16.4/source/LICENSE-MIT
+smol_str	0.2.2	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/smol_str/0.2.2/source/LICENSE-APACHE
+smol_str	0.2.2	MIT OR Apache-2.0	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://docs.rs/crate/smol_str/0.2.2/source/LICENSE-MIT
+spirv	0.4.0+sdk-1.4.341.0	Apache-2.0	T097	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30	https://github.com/gfx-rs/rspirv/blob/8afc3d0ac8e158128cd1410bb2e4b4c26ab11bb4/LICENSE
+spki	0.8.1	Apache-2.0 OR MIT	T021	a9040321c3712d8fd0b09cf52b17445de04a23a10165049ae187cd39e5c86be5	https://docs.rs/crate/spki/0.8.1/source/LICENSE-APACHE
+spki	0.8.1	Apache-2.0 OR MIT	T230	57a4d75c1d095bb94754a478f3cd15e60ac66a5c5627d844be01a918eea5fe88	https://docs.rs/crate/spki/0.8.1/source/LICENSE-MIT
+stable_deref_trait	1.2.1	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/stable_deref_trait/1.2.1/source/LICENSE-APACHE
+stable_deref_trait	1.2.1	MIT OR Apache-2.0	T231	5e05b024f653a5ce199e77cbbbd42fb5553562ec714b819421ed0c3e552a75d7	https://docs.rs/crate/stable_deref_trait/1.2.1/source/LICENSE-MIT
+static_assertions	1.1.0	MIT OR Apache-2.0	T097	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30	https://docs.rs/crate/static_assertions/1.1.0/source/LICENSE-APACHE
+static_assertions	1.1.0	MIT OR Apache-2.0	T232	ea084a2373ebc1f0902c09266e7bf25a05ab3814c1805bb017ffa7308f90c061	https://docs.rs/crate/static_assertions/1.1.0/source/LICENSE-MIT
+strict-num	0.1.1	MIT	T233	3085885678bb161f6c472bbd331f66a2550b555eb76128f7f8247779128199c0	https://docs.rs/crate/strict-num/0.1.1/source/LICENSE
+stringprep	0.1.5	MIT/Apache-2.0	T011	c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08	https://docs.rs/crate/stringprep/0.1.5/source/LICENSE-APACHE
+stringprep	0.1.5	MIT/Apache-2.0	T234	a07450fd4496cb8b58466e6d529f1f502444eee4a235659337e9194d694739d6	https://docs.rs/crate/stringprep/0.1.5/source/LICENSE-MIT
+strsim	0.11.1	MIT	T235	1e697ce8d21401fbf1bddd9b5c3fd4c4c79ae1e3bdf51f81761c85e11d5a89cd	https://docs.rs/crate/strsim/0.11.1/source/LICENSE
+subsetter	0.2.6	MIT OR Apache-2.0	T003	62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a	https://docs.rs/crate/subsetter/0.2.6/source/LICENSE-APACHE
+subsetter	0.2.6	MIT OR Apache-2.0	T047	508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1	https://docs.rs/crate/subsetter/0.2.6/source/LICENSE-MIT
+subsetter	0.2.6	MIT OR Apache-2.0	T236	756e3179c6911701fb3fd41e5a364a7fe38360670955444aab40a0070a512c27	https://docs.rs/crate/subsetter/0.2.6/source/NOTICE
+subtle	2.6.1	BSD-3-Clause	T237	d1fc1bc0d155df60b2e7705b6b2ae02a05c96f948e1cec6e2fb86360b09f346b	https://docs.rs/crate/subtle/2.6.1/source/LICENSE
+svgtypes	0.16.2	Apache-2.0 OR MIT	T238	f49d7e15695022ed1dcd72eb88adf16c9e3fa7f2de63cd71963ba233d3d51264	https://docs.rs/crate/svgtypes/0.16.2/source/AUTHORS
+svgtypes	0.16.2	Apache-2.0 OR MIT	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/svgtypes/0.16.2/source/LICENSE-APACHE
+svgtypes	0.16.2	Apache-2.0 OR MIT	T239	f3c9fe731c701ed77fd5fbaac573872af04dc5869385eb9bd5e3c73c42713814	https://docs.rs/crate/svgtypes/0.16.2/source/LICENSE-MIT
+syn	2.0.119	MIT OR Apache-2.0	T003	62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a	https://docs.rs/crate/syn/2.0.119/source/LICENSE-APACHE
+syn	2.0.119	MIT OR Apache-2.0	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://docs.rs/crate/syn/2.0.119/source/LICENSE-MIT
+syn	3.0.10	MIT OR Apache-2.0	T003	62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a	https://docs.rs/crate/syn/3.0.10/source/LICENSE-APACHE
+syn	3.0.10	MIT OR Apache-2.0	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://docs.rs/crate/syn/3.0.10/source/LICENSE-MIT
+synstructure	0.14.0	MIT	T240	219920e865eee70b7dcfc948a86b099e7f4fe2de01bcca2ca9a20c0a033f2b59	https://docs.rs/crate/synstructure/0.14.0/source/LICENSE
+sysinfo	0.39.6	MIT	T241	1f14f9ce70a5fdedab449bb32cd7d3f20e6e9d18c2a2b74221fc203db8684d43	https://docs.rs/crate/sysinfo/0.39.6/source/LICENSE
+sys-locale	0.3.2	MIT OR Apache-2.0	T045	c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4	https://docs.rs/crate/sys-locale/0.3.2/source/LICENSE-APACHE
+sys-locale	0.3.2	MIT OR Apache-2.0	T242	5cc390ab5e5e6507f467368cbab1297552d64bfd863f4b496c7928508bcfefd8	https://docs.rs/crate/sys-locale/0.3.2/source/LICENSE-MIT
+target-features	0.1.6	MIT OR Apache-2.0	T097	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30	https://docs.rs/crate/target-features/0.1.6/source/LICENSE-APACHE
+target-features	0.1.6	MIT OR Apache-2.0	T243	6cfe51b21bd30814a17d34967ae9372bd7ec3ea043afafbf2f0ec0fc6371d7a1	https://docs.rs/crate/target-features/0.1.6/source/LICENSE-MIT
+tempfile	3.27.0	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/tempfile/3.27.0/source/LICENSE-APACHE
+tempfile	3.27.0	MIT OR Apache-2.0	T244	8b427f5bc501764575e52ba4f9d95673cf8f6d80a86d0d06599852e1a9a20a36	https://docs.rs/crate/tempfile/3.27.0/source/LICENSE-MIT
+thiserror	2.0.21	MIT OR Apache-2.0	T003	62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a	https://docs.rs/crate/thiserror/2.0.21/source/LICENSE-APACHE
+thiserror	2.0.21	MIT OR Apache-2.0	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://docs.rs/crate/thiserror/2.0.21/source/LICENSE-MIT
+thiserror-impl	2.0.21	MIT OR Apache-2.0	T003	62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a	https://docs.rs/crate/thiserror-impl/2.0.21/source/LICENSE-APACHE
+thiserror-impl	2.0.21	MIT OR Apache-2.0	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://docs.rs/crate/thiserror-impl/2.0.21/source/LICENSE-MIT
+tiff	0.11.3	MIT	T245	20c097d0de27e2adc179140a3d542091951a030699c7e1c78655f2a2d08d4e3e	https://docs.rs/crate/tiff/0.11.3/source/LICENSE
+tiny-skia	0.12.0	BSD-3-Clause	T246	6d41e05f1d54fe726997cb0334ec539f1dff50600b1d5d90462ec2b392770ced	https://docs.rs/crate/tiny-skia/0.12.0/source/LICENSE
+tiny-skia-path	0.12.0	BSD-3-Clause	T246	6d41e05f1d54fe726997cb0334ec539f1dff50600b1d5d90462ec2b392770ced	https://docs.rs/crate/tiny-skia-path/0.12.0/source/LICENSE
+tinystr	0.8.5	Unicode-3.0	T112	f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2	https://docs.rs/crate/tinystr/0.8.5/source/LICENSE
+tinyvec	1.13.3	Zlib OR Apache-2.0 OR MIT	T097	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30	https://docs.rs/crate/tinyvec/1.13.3/source/LICENSE-APACHE.md
+tinyvec	1.13.3	Zlib OR Apache-2.0 OR MIT	T247	fd80a26fbb3f644af1fa994134446702932968519797227e07a1368dea80f0bc	https://docs.rs/crate/tinyvec/1.13.3/source/LICENSE-MIT.md
+tinyvec	1.13.3	Zlib OR Apache-2.0 OR MIT	T034	84b34dd7608f7fb9b17bd588a6bf392bf7de504e2716f024a77d89f1b145a151	https://docs.rs/crate/tinyvec/1.13.3/source/LICENSE-ZLIB.md
+toml	1.1.8+spec-1.1.0	MIT OR Apache-2.0	T042	249fdb6694467dd615b259f7ddde07be3f8ae5a72cecebb0e24f6629af4215fe	https://docs.rs/crate/toml/1.1.8+spec-1.1.0/source/LICENSE-APACHE
+toml	1.1.8+spec-1.1.0	MIT OR Apache-2.0	T012	6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6	https://docs.rs/crate/toml/1.1.8+spec-1.1.0/source/LICENSE-MIT
+toml_datetime	1.1.2+spec-1.1.0	MIT OR Apache-2.0	T042	249fdb6694467dd615b259f7ddde07be3f8ae5a72cecebb0e24f6629af4215fe	https://docs.rs/crate/toml_datetime/1.1.2+spec-1.1.0/source/LICENSE-APACHE
+toml_datetime	1.1.2+spec-1.1.0	MIT OR Apache-2.0	T012	6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6	https://docs.rs/crate/toml_datetime/1.1.2+spec-1.1.0/source/LICENSE-MIT
+toml_edit	0.25.17+spec-1.1.0	MIT OR Apache-2.0	T042	249fdb6694467dd615b259f7ddde07be3f8ae5a72cecebb0e24f6629af4215fe	https://docs.rs/crate/toml_edit/0.25.17+spec-1.1.0/source/LICENSE-APACHE
+toml_edit	0.25.17+spec-1.1.0	MIT OR Apache-2.0	T012	6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6	https://docs.rs/crate/toml_edit/0.25.17+spec-1.1.0/source/LICENSE-MIT
+toml_parser	1.1.5+spec-1.1.0	MIT OR Apache-2.0	T042	249fdb6694467dd615b259f7ddde07be3f8ae5a72cecebb0e24f6629af4215fe	https://docs.rs/crate/toml_parser/1.1.5+spec-1.1.0/source/LICENSE-APACHE
+toml_parser	1.1.5+spec-1.1.0	MIT OR Apache-2.0	T012	6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6	https://docs.rs/crate/toml_parser/1.1.5+spec-1.1.0/source/LICENSE-MIT
+toml_writer	1.1.3+spec-1.1.0	MIT OR Apache-2.0	T042	249fdb6694467dd615b259f7ddde07be3f8ae5a72cecebb0e24f6629af4215fe	https://docs.rs/crate/toml_writer/1.1.3+spec-1.1.0/source/LICENSE-APACHE
+toml_writer	1.1.3+spec-1.1.0	MIT OR Apache-2.0	T012	6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6	https://docs.rs/crate/toml_writer/1.1.3+spec-1.1.0/source/LICENSE-MIT
+tracing	0.1.44	MIT	T248	898b1ae9821e98daf8964c8d6c7f61641f5f5aa78ad500020771c0939ee0dea1	https://docs.rs/crate/tracing/0.1.44/source/LICENSE
+tracing-core	0.1.36	MIT	T248	898b1ae9821e98daf8964c8d6c7f61641f5f5aa78ad500020771c0939ee0dea1	https://docs.rs/crate/tracing-core/0.1.36/source/LICENSE
+tracing-core	0.1.36	MIT	T249	58545fed1565e42d687aecec6897d35c6d37ccb71479a137c0deb2203e125c79	https://docs.rs/crate/tracing-core/0.1.36/source/src/spin/LICENSE
+typed-path	0.13.0	MIT OR Apache-2.0	T003	62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a	https://docs.rs/crate/typed-path/0.13.0/source/LICENSE-APACHE
+typed-path	0.13.0	MIT OR Apache-2.0	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://docs.rs/crate/typed-path/0.13.0/source/LICENSE-MIT
+typeid	1.0.3	MIT OR Apache-2.0	T003	62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a	https://docs.rs/crate/typeid/1.0.3/source/LICENSE-APACHE
+typeid	1.0.3	MIT OR Apache-2.0	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://docs.rs/crate/typeid/1.0.3/source/LICENSE-MIT
+type-map	0.5.1	MIT/Apache-2.0	T250	f70ebc7cddd5befd46ce2aa9a8782deb7b59ac9fd55e8c0e10647d1ac66cecd1	https://docs.rs/crate/type-map/0.5.1/source/LICENSE-APACHE
+type-map	0.5.1	MIT/Apache-2.0	T251	b47fb719a40d9ef9c8e3be525c41ce129c46d613cfc96a91bddd7c19dcebf7a1	https://docs.rs/crate/type-map/0.5.1/source/LICENSE-MIT
+typenum	1.20.1	MIT OR Apache-2.0	T252	db11fec9946737df39ca3898d9cd8c10ec6f6c3a884a6802b0ad0b81b4e8f23a	https://docs.rs/crate/typenum/1.20.1/source/LICENSE
+typenum	1.20.1	MIT OR Apache-2.0	T253	516b24e051bf5630880ebbd55c40a25ce9552ebaf8970a53e8976eb70e522406	https://docs.rs/crate/typenum/1.20.1/source/LICENSE-APACHE
+typenum	1.20.1	MIT OR Apache-2.0	T254	a825bd853ab71619a4923d7b4311221427848070ff44d990da39b0b274c1683f	https://docs.rs/crate/typenum/1.20.1/source/LICENSE-MIT
+uds_windows	1.2.1	MIT	T255	27ebda9d51f0a56b7e281ccd8230a27236dcb51c05f64b07869ecf6e965d68b0	https://docs.rs/crate/uds_windows/1.2.1/source/LICENSE
+unicode-bidi	0.3.18	MIT OR Apache-2.0	T256	1ff3a7c8519b29544bb28ba9b1e7502df0cb764051fb9a1172e60006aa2b8dcc	https://docs.rs/crate/unicode-bidi/0.3.18/source/AUTHORS
+unicode-bidi	0.3.18	MIT OR Apache-2.0	T257	edb20b474f6cbd4f4db066b54a9e0f687d0009d309412a63431189b59b8e2a07	https://docs.rs/crate/unicode-bidi/0.3.18/source/COPYRIGHT
+unicode-bidi	0.3.18	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/unicode-bidi/0.3.18/source/LICENSE-APACHE
+unicode-bidi	0.3.18	MIT OR Apache-2.0	T139	7b63ecd5f1902af1b63729947373683c32745c16a10e8e6292e2e2dcd7e90ae0	https://docs.rs/crate/unicode-bidi/0.3.18/source/LICENSE-MIT
+unicode-general-category	1.1.0	Apache-2.0	T011	b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1	https://docs.rs/crate/unicode-general-category/1.1.0/source/LICENSE
+unicode-ident	1.0.27	(MIT OR Apache-2.0) AND Unicode-3.0	T003	62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a	https://docs.rs/crate/unicode-ident/1.0.27/source/LICENSE-APACHE
+unicode-ident	1.0.27	(MIT OR Apache-2.0) AND Unicode-3.0	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://docs.rs/crate/unicode-ident/1.0.27/source/LICENSE-MIT
+unicode-ident	1.0.27	(MIT OR Apache-2.0) AND Unicode-3.0	T258	f7db81051789b729fea528a63ec4c938fdcb93d9d61d97dc8cc2e9df6d47f2a1	https://docs.rs/crate/unicode-ident/1.0.27/source/LICENSE-UNICODE
+unicode-normalization	0.1.26	(MIT OR Apache-2.0) AND Unicode-3.0	T259	23860c2a7b5d96b21569afedf033469bab9fe14a1b24a35068b8641c578ce24d	https://docs.rs/crate/unicode-normalization/0.1.26/source/COPYRIGHT
+unicode-normalization	0.1.26	(MIT OR Apache-2.0) AND Unicode-3.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/unicode-normalization/0.1.26/source/LICENSE-APACHE
+unicode-normalization	0.1.26	(MIT OR Apache-2.0) AND Unicode-3.0	T139	7b63ecd5f1902af1b63729947373683c32745c16a10e8e6292e2e2dcd7e90ae0	https://docs.rs/crate/unicode-normalization/0.1.26/source/LICENSE-MIT
+unicode-normalization	0.1.26	(MIT OR Apache-2.0) AND Unicode-3.0	T258	f7db81051789b729fea528a63ec4c938fdcb93d9d61d97dc8cc2e9df6d47f2a1	https://docs.rs/crate/unicode-normalization/0.1.26/source/LICENSE-UNICODE
+unicode-properties	0.1.4	MIT/Apache-2.0	T259	23860c2a7b5d96b21569afedf033469bab9fe14a1b24a35068b8641c578ce24d	https://docs.rs/crate/unicode-properties/0.1.4/source/COPYRIGHT
+unicode-properties	0.1.4	MIT/Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/unicode-properties/0.1.4/source/LICENSE-APACHE
+unicode-properties	0.1.4	MIT/Apache-2.0	T139	7b63ecd5f1902af1b63729947373683c32745c16a10e8e6292e2e2dcd7e90ae0	https://docs.rs/crate/unicode-properties/0.1.4/source/LICENSE-MIT
+unicode-segmentation	1.13.3	MIT OR Apache-2.0	T259	23860c2a7b5d96b21569afedf033469bab9fe14a1b24a35068b8641c578ce24d	https://docs.rs/crate/unicode-segmentation/1.13.3/source/COPYRIGHT
+unicode-segmentation	1.13.3	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/unicode-segmentation/1.13.3/source/LICENSE-APACHE
+unicode-segmentation	1.13.3	MIT OR Apache-2.0	T139	7b63ecd5f1902af1b63729947373683c32745c16a10e8e6292e2e2dcd7e90ae0	https://docs.rs/crate/unicode-segmentation/1.13.3/source/LICENSE-MIT
+unicode-width	0.2.2	MIT OR Apache-2.0	T259	23860c2a7b5d96b21569afedf033469bab9fe14a1b24a35068b8641c578ce24d	https://docs.rs/crate/unicode-width/0.2.2/source/COPYRIGHT
+unicode-width	0.2.2	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/unicode-width/0.2.2/source/LICENSE-APACHE
+unicode-width	0.2.2	MIT OR Apache-2.0	T139	7b63ecd5f1902af1b63729947373683c32745c16a10e8e6292e2e2dcd7e90ae0	https://docs.rs/crate/unicode-width/0.2.2/source/LICENSE-MIT
+untrusted	0.9.0	ISC	T260	7abd9b6960dcf7d4d0a48606a5b71bfe37d472db68d70637f3a58a56785f1621	https://docs.rs/crate/untrusted/0.9.0/source/LICENSE.txt
+ureq	3.5.0	MIT OR Apache-2.0	T045	c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4	https://docs.rs/crate/ureq/3.5.0/source/LICENSE-APACHE
+ureq	3.5.0	MIT OR Apache-2.0	T261	7e5886959f67f8c75063a9d55cd3cb08c5a8cbea9a944fa1df2d4ae038f53721	https://docs.rs/crate/ureq/3.5.0/source/LICENSE-MIT
+ureq-proto	0.6.5	MIT OR Apache-2.0	T097	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30	https://docs.rs/crate/ureq-proto/0.6.5/source/LICENSE-APACHE.txt
+ureq-proto	0.6.5	MIT OR Apache-2.0	T262	5b460f37be48ac4cf2181596181cc6cae432fc2caae05944873f380730829a4b	https://docs.rs/crate/ureq-proto/0.6.5/source/LICENSE-MIT.txt
+url	2.5.9	MIT OR Apache-2.0	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/url/2.5.9/source/LICENSE-APACHE
+url	2.5.9	MIT OR Apache-2.0	T081	b38f11f6096706e6de553dabe2a7ed142d59b6fa8c97e290c67496154745cdd5	https://docs.rs/crate/url/2.5.9/source/LICENSE-MIT
+usvg	0.48.1	Apache-2.0 OR MIT	T046	a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9	https://docs.rs/crate/usvg/0.48.1/source/LICENSE-APACHE
+usvg	0.48.1	Apache-2.0 OR MIT	T202	f5d934dc281b44e0003ee461ac740b18b6629a454decd872c774d34e4ee0b21d	https://docs.rs/crate/usvg/0.48.1/source/LICENSE-MIT
+utf16_iter	1.0.5	Apache-2.0 OR MIT	T263	b84efe109a420fa3ca98be33f4227327af7ffa426195812c270feb1268bc2426	https://docs.rs/crate/utf16_iter/1.0.5/source/COPYRIGHT
+utf16_iter	1.0.5	Apache-2.0 OR MIT	T097	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30	https://docs.rs/crate/utf16_iter/1.0.5/source/LICENSE-APACHE
+utf16_iter	1.0.5	Apache-2.0 OR MIT	T098	3fa4ca83dcc9237839b1bdeb2e6d16bdfb5ec0c5ce42b24694d8bbf0dcbef72c	https://docs.rs/crate/utf16_iter/1.0.5/source/LICENSE-MIT
+utf8_iter	1.0.4	Apache-2.0 OR MIT	T264	c30152c94a6d75e021adbc52b3a52470366a46edb917e17deae3259251af244c	https://docs.rs/crate/utf8_iter/1.0.4/source/COPYRIGHT
+utf8_iter	1.0.4	Apache-2.0 OR MIT	T097	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30	https://docs.rs/crate/utf8_iter/1.0.4/source/LICENSE-APACHE
+utf8_iter	1.0.4	Apache-2.0 OR MIT	T098	3fa4ca83dcc9237839b1bdeb2e6d16bdfb5ec0c5ce42b24694d8bbf0dcbef72c	https://docs.rs/crate/utf8_iter/1.0.4/source/LICENSE-MIT
+utf8parse	0.2.2	Apache-2.0 OR MIT	T003	62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a	https://docs.rs/crate/utf8parse/0.2.2/source/LICENSE-APACHE
+utf8parse	0.2.2	Apache-2.0 OR MIT	T265	e4c9b06fa850cb9b540a5e400e9f6394cf15efcf4098144de477d1d3dae10150	https://docs.rs/crate/utf8parse/0.2.2/source/LICENSE-MIT
+utf8-zero	0.8.1	MIT OR Apache-2.0	T003	62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a	https://docs.rs/crate/utf8-zero/0.8.1/source/LICENSE-APACHE
+utf8-zero	0.8.1	MIT OR Apache-2.0	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://docs.rs/crate/utf8-zero/0.8.1/source/LICENSE-MIT
+uuid	1.29.0	Apache-2.0 OR MIT	T008	a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2	https://docs.rs/crate/uuid/1.29.0/source/LICENSE-APACHE
+uuid	1.29.0	Apache-2.0 OR MIT	T266	436bc5a105d8e57dcd8778730f3754f7bf39c14d2f530e4cde4bd2d17a83ec3d	https://docs.rs/crate/uuid/1.29.0/source/LICENSE-MIT
+vello_common	0.2.0	Apache-2.0 OR MIT	T046	a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9	https://docs.rs/crate/vello_common/0.2.0/source/LICENSE-APACHE
+vello_common	0.2.0	Apache-2.0 OR MIT	T267	adf157330f722fe7cfd5964a2a6974eff851b718228c6735724a11706e6f4dec	https://docs.rs/crate/vello_common/0.2.0/source/LICENSE-MIT
+vello_cpu	0.2.0	Apache-2.0 OR MIT	T046	a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9	https://docs.rs/crate/vello_cpu/0.2.0/source/LICENSE-APACHE
+vello_cpu	0.2.0	Apache-2.0 OR MIT	T267	adf157330f722fe7cfd5964a2a6974eff851b718228c6735724a11706e6f4dec	https://docs.rs/crate/vello_cpu/0.2.0/source/LICENSE-MIT
+verifysign	1.0.1	BSD-3-Clause	T268	ae8e95d4cb44989521fbe6fdaa75af6b250b1ba84df065c6fc40d8ad4675cfcd	https://docs.rs/crate/verifysign/1.0.1/source/LICENSE
+walkdir	2.5.0	Unlicense/MIT	T035	01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f	https://docs.rs/crate/walkdir/2.5.0/source/COPYING
+walkdir	2.5.0	Unlicense/MIT	T036	0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f	https://docs.rs/crate/walkdir/2.5.0/source/LICENSE-MIT
+walkdir	2.5.0	Unlicense/MIT	T037	7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c	https://docs.rs/crate/walkdir/2.5.0/source/UNLICENSE
+webbrowser	1.2.5	MIT OR Apache-2.0	T269	b0f7d40eaa9577d99132579866bf1eaf448577dc737582b8a34f1b3e7fab8994	https://docs.rs/crate/webbrowser/1.2.5/source/LICENSE-APACHE
+webbrowser	1.2.5	MIT OR Apache-2.0	T270	7f0f4f8802c102d35110806d1755b7681127575b644f64750810cc47fa78df5b	https://docs.rs/crate/webbrowser/1.2.5/source/LICENSE-MIT
+web-time	1.1.0	MIT OR Apache-2.0	T271	54a744942eb3fa63a74d8d359989ed6962c04f3f10ff20cfa08ff8aa7efbe4e6	https://docs.rs/crate/web-time/1.1.0/source/LICENSE-APACHE
+web-time	1.1.0	MIT OR Apache-2.0	T272	f428305bbf2e70fbd807af0f3c7ac1b7acfb95311640f451e9d2e48db6d7e96b	https://docs.rs/crate/web-time/1.1.0/source/LICENSE-MIT
+weezl	0.1.12	MIT OR Apache-2.0	T008	769f80b5bcb42ed0af4e4d2fd74e1ac9bf843cb80c5a29219d1ef3544428a6bb	https://docs.rs/crate/weezl/0.1.12/source/LICENSE-APACHE
+weezl	0.1.12	MIT OR Apache-2.0	T273	573f5227db835cd30bbdd3aed3f82615f80119a4d5c82b4daf642dbfe2b6afde	https://docs.rs/crate/weezl/0.1.12/source/LICENSE-MIT
+wgpu	30.0.1	MIT OR Apache-2.0	T046	a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9	https://docs.rs/crate/wgpu/30.0.1/source/LICENSE.APACHE
+wgpu	30.0.1	MIT OR Apache-2.0	T175	dc0d97139e8205818c703741c7be7cb3b96888bd5917b8d6fc6133731e403c21	https://docs.rs/crate/wgpu/30.0.1/source/LICENSE.MIT
+wgpu-core	30.0.1	MIT OR Apache-2.0	T046	a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9	https://docs.rs/crate/wgpu-core/30.0.1/source/LICENSE.APACHE
+wgpu-core	30.0.1	MIT OR Apache-2.0	T175	dc0d97139e8205818c703741c7be7cb3b96888bd5917b8d6fc6133731e403c21	https://docs.rs/crate/wgpu-core/30.0.1/source/LICENSE.MIT
+wgpu-core-deps-windows-linux-android	30.0.1	MIT OR Apache-2.0	T046	a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9	https://docs.rs/crate/wgpu-core-deps-windows-linux-android/30.0.1/source/LICENSE.APACHE
+wgpu-core-deps-windows-linux-android	30.0.1	MIT OR Apache-2.0	T175	dc0d97139e8205818c703741c7be7cb3b96888bd5917b8d6fc6133731e403c21	https://docs.rs/crate/wgpu-core-deps-windows-linux-android/30.0.1/source/LICENSE.MIT
+wgpu-hal	30.0.1	MIT OR Apache-2.0	T046	6d1d968fb225eca367cb7f0b8831ab012a35d92b547e945e17ef8e7b05c3e5cc	vendor/wgpu-hal/LICENSE.APACHE
+wgpu-hal	30.0.1	MIT OR Apache-2.0	T175	2f388b63a5061c4e62e1bf8a1873fd6179cf9220183688a4f928e017fffb0f2a	vendor/wgpu-hal/LICENSE.MIT
+wgpu-naga-bridge	30.0.1	MIT OR Apache-2.0	T046	a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9	https://docs.rs/crate/wgpu-naga-bridge/30.0.1/source/LICENSE.APACHE
+wgpu-naga-bridge	30.0.1	MIT OR Apache-2.0	T175	dc0d97139e8205818c703741c7be7cb3b96888bd5917b8d6fc6133731e403c21	https://docs.rs/crate/wgpu-naga-bridge/30.0.1/source/LICENSE.MIT
+wgpu-types	30.0.1	MIT OR Apache-2.0	T046	a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9	https://docs.rs/crate/wgpu-types/30.0.1/source/LICENSE.APACHE
+wgpu-types	30.0.1	MIT OR Apache-2.0	T175	dc0d97139e8205818c703741c7be7cb3b96888bd5917b8d6fc6133731e403c21	https://docs.rs/crate/wgpu-types/30.0.1/source/LICENSE.MIT
+whichever	0.7.3	MIT OR Apache-2.0	T274	c5335d8bf432d8e4829dfed74267a6dc6cba708ec66a554674307f50966e72fc	https://docs.rs/crate/whichever/0.7.3/source/ACKNOWLEDGEMENTS.md
+whichever	0.7.3	MIT OR Apache-2.0	T275	d7cca2b44aea15f6e55d20542d918ae96f8a660f664b0ada83b289f97a8e6f33	https://docs.rs/crate/whichever/0.7.3/source/LICENSE-APACHE
+whichever	0.7.3	MIT OR Apache-2.0	T276	b70ae25d103a4c0044a8640796305958ac40b374cc9d7ac7c03ce103f09ce681	https://docs.rs/crate/whichever/0.7.3/source/LICENSE-MIT
+whichever-macros	0.7.3	MIT OR Apache-2.0	T275	d7cca2b44aea15f6e55d20542d918ae96f8a660f664b0ada83b289f97a8e6f33	https://github.com/shergin/whichever/blob/d52e9a2b88ee2fbd47157340ae271435ba3de897/LICENSE-APACHE
+whichever-macros	0.7.3	MIT OR Apache-2.0	T276	b70ae25d103a4c0044a8640796305958ac40b374cc9d7ac7c03ce103f09ce681	https://github.com/shergin/whichever/blob/d52e9a2b88ee2fbd47157340ae271435ba3de897/LICENSE-MIT
+winapi	0.3.9	MIT/Apache-2.0	T011	b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1	https://docs.rs/crate/winapi/0.3.9/source/LICENSE-APACHE
+winapi	0.3.9	MIT/Apache-2.0	T277	ce7bc3499fee93d5022ef430d5e4201e79a6d9154f3974e42f41349f0569e09b	https://docs.rs/crate/winapi/0.3.9/source/LICENSE-MIT
+winapi-util	0.1.11	Unlicense OR MIT	T035	01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f	https://docs.rs/crate/winapi-util/0.1.11/source/COPYING
+winapi-util	0.1.11	Unlicense OR MIT	T220	cb3c929a05e6cbc9de9ab06a4c57eeb60ca8c724bef6c138c87d3a577e27aa14	https://docs.rs/crate/winapi-util/0.1.11/source/LICENSE-MIT
+winapi-util	0.1.11	Unlicense OR MIT	T037	7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c	https://docs.rs/crate/winapi-util/0.1.11/source/UNLICENSE
+windows	0.101.0	MIT OR Apache-2.0	T278	c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b	https://docs.rs/crate/windows/0.101.0/source/license-apache-2.0
+windows	0.101.0	MIT OR Apache-2.0	T279	c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383	https://docs.rs/crate/windows/0.101.0/source/license-mit
+windows	0.62.2	MIT OR Apache-2.0	T278	c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b	https://docs.rs/crate/windows/0.62.2/source/license-apache-2.0
+windows	0.62.2	MIT OR Apache-2.0	T279	c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383	https://docs.rs/crate/windows/0.62.2/source/license-mit
+windows_x86_64_msvc	0.52.6	MIT OR Apache-2.0	T278	c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b	https://docs.rs/crate/windows_x86_64_msvc/0.52.6/source/license-apache-2.0
+windows_x86_64_msvc	0.52.6	MIT OR Apache-2.0	T279	c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383	https://docs.rs/crate/windows_x86_64_msvc/0.52.6/source/license-mit
+windows-collections	0.101.0	MIT OR Apache-2.0	T278	c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b	https://docs.rs/crate/windows-collections/0.101.0/source/license-apache-2.0
+windows-collections	0.101.0	MIT OR Apache-2.0	T279	c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383	https://docs.rs/crate/windows-collections/0.101.0/source/license-mit
+windows-collections	0.3.2	MIT OR Apache-2.0	T278	c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b	https://docs.rs/crate/windows-collections/0.3.2/source/license-apache-2.0
+windows-collections	0.3.2	MIT OR Apache-2.0	T279	c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383	https://docs.rs/crate/windows-collections/0.3.2/source/license-mit
+windows-core	0.101.0	MIT OR Apache-2.0	T278	c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b	https://docs.rs/crate/windows-core/0.101.0/source/license-apache-2.0
+windows-core	0.101.0	MIT OR Apache-2.0	T279	c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383	https://docs.rs/crate/windows-core/0.101.0/source/license-mit
+windows-core	0.62.2	MIT OR Apache-2.0	T278	c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b	https://docs.rs/crate/windows-core/0.62.2/source/license-apache-2.0
+windows-core	0.62.2	MIT OR Apache-2.0	T279	c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383	https://docs.rs/crate/windows-core/0.62.2/source/license-mit
+windows-future	0.101.0	MIT OR Apache-2.0	T278	c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b	https://docs.rs/crate/windows-future/0.101.0/source/license-apache-2.0
+windows-future	0.101.0	MIT OR Apache-2.0	T279	c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383	https://docs.rs/crate/windows-future/0.101.0/source/license-mit
+windows-future	0.3.2	MIT OR Apache-2.0	T278	c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b	https://docs.rs/crate/windows-future/0.3.2/source/license-apache-2.0
+windows-future	0.3.2	MIT OR Apache-2.0	T279	c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383	https://docs.rs/crate/windows-future/0.3.2/source/license-mit
+windows-implement	0.101.0	MIT OR Apache-2.0	T278	c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b	https://docs.rs/crate/windows-implement/0.101.0/source/license-apache-2.0
+windows-implement	0.101.0	MIT OR Apache-2.0	T279	c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383	https://docs.rs/crate/windows-implement/0.101.0/source/license-mit
+windows-implement	0.60.2	MIT OR Apache-2.0	T278	c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b	https://docs.rs/crate/windows-implement/0.60.2/source/license-apache-2.0
+windows-implement	0.60.2	MIT OR Apache-2.0	T279	c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383	https://docs.rs/crate/windows-implement/0.60.2/source/license-mit
+windows-interface	0.101.0	MIT OR Apache-2.0	T278	c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b	https://docs.rs/crate/windows-interface/0.101.0/source/license-apache-2.0
+windows-interface	0.101.0	MIT OR Apache-2.0	T279	c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383	https://docs.rs/crate/windows-interface/0.101.0/source/license-mit
+windows-interface	0.59.3	MIT OR Apache-2.0	T278	c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b	https://docs.rs/crate/windows-interface/0.59.3/source/license-apache-2.0
+windows-interface	0.59.3	MIT OR Apache-2.0	T279	c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383	https://docs.rs/crate/windows-interface/0.59.3/source/license-mit
+windows-link	0.101.0	MIT OR Apache-2.0	T278	c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b	https://docs.rs/crate/windows-link/0.101.0/source/license-apache-2.0
+windows-link	0.101.0	MIT OR Apache-2.0	T279	c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383	https://docs.rs/crate/windows-link/0.101.0/source/license-mit
+windows-link	0.2.1	MIT OR Apache-2.0	T278	c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b	https://docs.rs/crate/windows-link/0.2.1/source/license-apache-2.0
+windows-link	0.2.1	MIT OR Apache-2.0	T279	c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383	https://docs.rs/crate/windows-link/0.2.1/source/license-mit
+windows-numerics	0.101.0	MIT OR Apache-2.0	T278	c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b	https://docs.rs/crate/windows-numerics/0.101.0/source/license-apache-2.0
+windows-numerics	0.101.0	MIT OR Apache-2.0	T279	c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383	https://docs.rs/crate/windows-numerics/0.101.0/source/license-mit
+windows-numerics	0.3.1	MIT OR Apache-2.0	T278	c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b	https://docs.rs/crate/windows-numerics/0.3.1/source/license-apache-2.0
+windows-numerics	0.3.1	MIT OR Apache-2.0	T279	c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383	https://docs.rs/crate/windows-numerics/0.3.1/source/license-mit
+windows-reference	0.101.0	MIT OR Apache-2.0	T278	c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b	https://docs.rs/crate/windows-reference/0.101.0/source/license-apache-2.0
+windows-reference	0.101.0	MIT OR Apache-2.0	T279	c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383	https://docs.rs/crate/windows-reference/0.101.0/source/license-mit
+windows-registry	0.6.1	MIT OR Apache-2.0	T278	c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b	https://docs.rs/crate/windows-registry/0.6.1/source/license-apache-2.0
+windows-registry	0.6.1	MIT OR Apache-2.0	T279	c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383	https://docs.rs/crate/windows-registry/0.6.1/source/license-mit
+windows-result	0.101.0	MIT OR Apache-2.0	T278	c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b	https://docs.rs/crate/windows-result/0.101.0/source/license-apache-2.0
+windows-result	0.101.0	MIT OR Apache-2.0	T279	c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383	https://docs.rs/crate/windows-result/0.101.0/source/license-mit
+windows-result	0.4.1	MIT OR Apache-2.0	T278	c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b	https://docs.rs/crate/windows-result/0.4.1/source/license-apache-2.0
+windows-result	0.4.1	MIT OR Apache-2.0	T279	c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383	https://docs.rs/crate/windows-result/0.4.1/source/license-mit
+windows-strings	0.101.0	MIT OR Apache-2.0	T278	c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b	https://docs.rs/crate/windows-strings/0.101.0/source/license-apache-2.0
+windows-strings	0.101.0	MIT OR Apache-2.0	T279	c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383	https://docs.rs/crate/windows-strings/0.101.0/source/license-mit
+windows-strings	0.5.1	MIT OR Apache-2.0	T278	c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b	https://docs.rs/crate/windows-strings/0.5.1/source/license-apache-2.0
+windows-strings	0.5.1	MIT OR Apache-2.0	T279	c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383	https://docs.rs/crate/windows-strings/0.5.1/source/license-mit
+windows-sys	0.52.0	MIT OR Apache-2.0	T278	c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b	https://docs.rs/crate/windows-sys/0.52.0/source/license-apache-2.0
+windows-sys	0.52.0	MIT OR Apache-2.0	T279	c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383	https://docs.rs/crate/windows-sys/0.52.0/source/license-mit
+windows-sys	0.59.0	MIT OR Apache-2.0	T278	c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b	https://docs.rs/crate/windows-sys/0.59.0/source/license-apache-2.0
+windows-sys	0.59.0	MIT OR Apache-2.0	T279	c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383	https://docs.rs/crate/windows-sys/0.59.0/source/license-mit
+windows-sys	0.61.2	MIT OR Apache-2.0	T278	c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b	https://docs.rs/crate/windows-sys/0.61.2/source/license-apache-2.0
+windows-sys	0.61.2	MIT OR Apache-2.0	T279	c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383	https://docs.rs/crate/windows-sys/0.61.2/source/license-mit
+windows-targets	0.52.6	MIT OR Apache-2.0	T278	c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b	https://docs.rs/crate/windows-targets/0.52.6/source/license-apache-2.0
+windows-targets	0.52.6	MIT OR Apache-2.0	T279	c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383	https://docs.rs/crate/windows-targets/0.52.6/source/license-mit
+windows-threading	0.101.0	MIT OR Apache-2.0	T278	c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b	https://docs.rs/crate/windows-threading/0.101.0/source/license-apache-2.0
+windows-threading	0.101.0	MIT OR Apache-2.0	T279	c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383	https://docs.rs/crate/windows-threading/0.101.0/source/license-mit
+windows-threading	0.2.1	MIT OR Apache-2.0	T278	c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b	https://docs.rs/crate/windows-threading/0.2.1/source/license-apache-2.0
+windows-threading	0.2.1	MIT OR Apache-2.0	T279	c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383	https://docs.rs/crate/windows-threading/0.2.1/source/license-mit
+windows-time	0.101.0	MIT OR Apache-2.0	T278	c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b	https://docs.rs/crate/windows-time/0.101.0/source/license-apache-2.0
+windows-time	0.101.0	MIT OR Apache-2.0	T279	c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383	https://docs.rs/crate/windows-time/0.101.0/source/license-mit
+winit	0.30.13	Apache-2.0	T088	de556eb1415648cc1bba68d1e602d8a54e3e5b3592770df34d863449e8f0303c	https://github.com/storytold/winit/blob/e5ef8d206d4534296b198ea1299011910e785874/LICENSE
+winit	0.30.13	Apache-2.0	T280	1e881ecf2862d01e6e5bc2b861e46886d2a6fb01499c0c508a209a7271b13cf2	https://github.com/storytold/winit/blob/e5ef8d206d4534296b198ea1299011910e785874/dpi/LICENSE
+winnow	1.0.4	MIT	T281	cb5aedb296c5246d1f22e9099f925a65146f9f0d6b4eebba97fd27a6cdbbab2d	https://docs.rs/crate/winnow/1.0.4/source/LICENSE-MIT
+winreg	0.55.0	MIT	T282	ea021d8c6383c84d19c15ce90d3b1602cf448fdcc0bf3772c98e43c7bf1bf1d1	https://docs.rs/crate/winreg/0.55.0/source/LICENSE
+winsafe	0.0.29	MIT	T283	3ee62f0338e87ec3b8c1730c9d2d1ccbb169b8b869924511681833599cfb8a3d	https://docs.rs/crate/winsafe/0.0.29/source/LICENSE.md
+write16	1.0.0	Apache-2.0 OR MIT	T284	3210be7332b5bdf48eb24a945258b9f38616a2cceb0dfc06e3c3c7e9740475a0	https://docs.rs/crate/write16/1.0.0/source/COPYRIGHT
+write16	1.0.0	Apache-2.0 OR MIT	T097	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30	https://docs.rs/crate/write16/1.0.0/source/LICENSE-APACHE
+write16	1.0.0	Apache-2.0 OR MIT	T098	3fa4ca83dcc9237839b1bdeb2e6d16bdfb5ec0c5ce42b24694d8bbf0dcbef72c	https://docs.rs/crate/write16/1.0.0/source/LICENSE-MIT
+writeable	0.6.4	Unicode-3.0	T112	f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2	https://docs.rs/crate/writeable/0.6.4/source/LICENSE
+write-fonts	0.48.1	MIT OR Apache-2.0	T117	a14f7d685a79c0f4fb64aee305527a6d5fa55f2401f4e6d688d7b1301868e6c0	https://docs.rs/crate/write-fonts/0.48.1/source/LICENSE-APACHE
+write-fonts	0.48.1	MIT OR Apache-2.0	T118	8a62fa27ffdccc3df19dce90f8bb3d572e27aecffc1a383d0c2601834dcec434	https://docs.rs/crate/write-fonts/0.48.1/source/LICENSE-MIT
+xmp-writer	0.3.3	MIT OR Apache-2.0	T003	62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a	https://docs.rs/crate/xmp-writer/0.3.3/source/LICENSE-APACHE
+xmp-writer	0.3.3	MIT OR Apache-2.0	T047	508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1	https://docs.rs/crate/xmp-writer/0.3.3/source/LICENSE-MIT
+xxhash-rust	0.8.21	BSL-1.0	T043	c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566	https://docs.rs/crate/xxhash-rust/0.8.21/source/LICENSE
+yoke	0.8.4	Unicode-3.0	T112	f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2	https://docs.rs/crate/yoke/0.8.4/source/LICENSE
+yoke-derive	0.8.4	Unicode-3.0	T112	f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2	https://docs.rs/crate/yoke-derive/0.8.4/source/LICENSE
+zerocopy	0.8.63	BSD-2-Clause OR Apache-2.0 OR MIT	T285	9d185ac6703c4b0453974c0d85e9eee43e6941009296bb1f5eb0b54e2329e9f3	https://docs.rs/crate/zerocopy/0.8.63/source/LICENSE-APACHE
+zerocopy	0.8.63	BSD-2-Clause OR Apache-2.0 OR MIT	T286	83c1763356e822adde0a2cae748d938a73fdc263849ccff6b27776dff213bd32	https://docs.rs/crate/zerocopy/0.8.63/source/LICENSE-BSD
+zerocopy	0.8.63	BSD-2-Clause OR Apache-2.0 OR MIT	T287	1a2f5c12ddc934d58956aa5dbdd3255fe55fd957633ab7d0d39e4f0daa73f7df	https://docs.rs/crate/zerocopy/0.8.63/source/LICENSE-MIT
+zerocopy-derive	0.8.63	BSD-2-Clause OR Apache-2.0 OR MIT	T285	9d185ac6703c4b0453974c0d85e9eee43e6941009296bb1f5eb0b54e2329e9f3	https://docs.rs/crate/zerocopy-derive/0.8.63/source/LICENSE-APACHE
+zerocopy-derive	0.8.63	BSD-2-Clause OR Apache-2.0 OR MIT	T286	83c1763356e822adde0a2cae748d938a73fdc263849ccff6b27776dff213bd32	https://docs.rs/crate/zerocopy-derive/0.8.63/source/LICENSE-BSD
+zerocopy-derive	0.8.63	BSD-2-Clause OR Apache-2.0 OR MIT	T287	1a2f5c12ddc934d58956aa5dbdd3255fe55fd957633ab7d0d39e4f0daa73f7df	https://docs.rs/crate/zerocopy-derive/0.8.63/source/LICENSE-MIT
+zerofrom	0.1.8	Unicode-3.0	T112	f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2	https://docs.rs/crate/zerofrom/0.1.8/source/LICENSE
+zerofrom-derive	0.1.8	Unicode-3.0	T112	f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2	https://docs.rs/crate/zerofrom-derive/0.1.8/source/LICENSE
+zeroize	1.9.1	Apache-2.0 OR MIT	T097	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30	https://docs.rs/crate/zeroize/1.9.1/source/LICENSE-APACHE
+zeroize	1.9.1	Apache-2.0 OR MIT	T288	8c7516d4b27b1e495be5e38b612298b63de48d05f49cdac94f70f3cd70f8864b	https://docs.rs/crate/zeroize/1.9.1/source/LICENSE-MIT
+zerotrie	0.2.5	Unicode-3.0	T112	f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2	https://docs.rs/crate/zerotrie/0.2.5/source/LICENSE
+zerovec	0.11.9	Unicode-3.0	T112	f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2	https://docs.rs/crate/zerovec/0.11.9/source/LICENSE
+zerovec-derive	0.11.7	Unicode-3.0	T112	f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2	https://docs.rs/crate/zerovec-derive/0.11.7/source/LICENSE
+zip	9.1.3	MIT	T249	58545fed1565e42d687aecec6897d35c6d37ccb71479a137c0deb2203e125c79	https://docs.rs/crate/zip/9.1.3/source/LICENSE
+zlib-rs	0.6.8	Zlib	T289	e72111c52b7d96ebe25348dee19f0744f444d3c95ae6b1ecb6ccaecc5bce05ba	https://docs.rs/crate/zlib-rs/0.6.8/source/LICENSE
+zmij	1.0.23	MIT	T004	23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3	https://docs.rs/crate/zmij/1.0.23/source/LICENSE-MIT
+zune-core	0.5.3	MIT OR Apache-2.0 OR Zlib	T045	c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4	https://docs.rs/crate/zune-core/0.5.3/source/LICENSE-APACHE
+zune-core	0.5.3	MIT OR Apache-2.0 OR Zlib	T290	d30047bca3b516639339a3c279bb84c3483124fb5a9dafe3c75056a85090e745	https://docs.rs/crate/zune-core/0.5.3/source/LICENSE-MIT
+zune-core	0.5.3	MIT OR Apache-2.0 OR Zlib	T291	d201d14804d3bcd3b944147173175e4abfbd838b7c8069b6bd3452496bf13e6c	https://docs.rs/crate/zune-core/0.5.3/source/LICENSE-ZLIB
+zune-inflate	0.2.54	MIT OR Apache-2.0 OR Zlib	T292	7fa429541e55b1509909e058f2d21a37467e4958ec713b357f6e0cf9dc4ee352	https://github.com/etemesi254/zune-image/blob/69502ce83fdfecdd0beefd677e2abb3781b29d98/LICENSE-ZLIB
+zune-inflate	0.2.54	MIT OR Apache-2.0 OR Zlib	T293	e870d7fd7819a9f0453c62798cb52ae95d148a8c91dc2de1d983f997143c72de	https://github.com/etemesi254/zune-image/blob/69502ce83fdfecdd0beefd677e2abb3781b29d98/LICENSE.md
+zune-jpeg	0.5.15	MIT OR Apache-2.0 OR Zlib	T045	c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4	https://docs.rs/crate/zune-jpeg/0.5.15/source/LICENSE-APACHE
+zune-jpeg	0.5.15	MIT OR Apache-2.0 OR Zlib	T290	d30047bca3b516639339a3c279bb84c3483124fb5a9dafe3c75056a85090e745	https://docs.rs/crate/zune-jpeg/0.5.15/source/LICENSE-MIT
+zune-jpeg	0.5.15	MIT OR Apache-2.0 OR Zlib	T291	d201d14804d3bcd3b944147173175e4abfbd838b7c8069b6bd3452496bf13e6c	https://docs.rs/crate/zune-jpeg/0.5.15/source/LICENSE-ZLIB
+zune-jpegxl	0.5.2	MIT OR Apache-2.0 OR Zlib	T045	c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4	https://docs.rs/crate/zune-jpegxl/0.5.2/source/LICENSE-APACHE
+zune-jpegxl	0.5.2	MIT OR Apache-2.0 OR Zlib	T290	d30047bca3b516639339a3c279bb84c3483124fb5a9dafe3c75056a85090e745	https://docs.rs/crate/zune-jpegxl/0.5.2/source/LICENSE-MIT
+zune-jpegxl	0.5.2	MIT OR Apache-2.0 OR Zlib	T291	d201d14804d3bcd3b944147173175e4abfbd838b7c8069b6bd3452496bf13e6c	https://docs.rs/crate/zune-jpegxl/0.5.2/source/LICENSE-ZLIB

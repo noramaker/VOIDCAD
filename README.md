@@ -1,3 +1,5 @@
+> Modified by the VOIDCAD project from CADCraft v0.22.0 (8273ef22).
+
 <p align="center"><img src="assets/voidcad/logo-light.png" width="480" alt="VOIDCAD"></p>
 
 # VOIDCAD（ボイドキャド）
@@ -5,6 +7,14 @@
 VOIDCAD は CADCraft v0.22.0（[8273ef22](https://github.com/storytold/cadcraft/tree/8273ef22)）の日本語改良版（b7417e1e）から派生した独立プロジェクトです。初回公開予定版は **v0.1.0-alpha** です。製品バージョンは [VOIDCAD_VERSION](VOIDCAD_VERSION) で管理し、Cargo のパッケージ名とワークスペースのバージョンは元のまま維持しています。
 
 VOIDCAD is an independent fork of CADCraft by the ArtCraft team and contributors. See [credits and attribution](ATTRIBUTION.md), [MIT](LICENSE-MIT) and [Apache-2.0](LICENSE-APACHE).
+
+## ライセンスと出典
+
+VOIDCAD のコードは [MIT](LICENSE-MIT) または [Apache-2.0](LICENSE-APACHE) を選択できます。各条件に従って個人利用、商用利用、改変、再配布が可能です。第三者のコード、フォント、画像には個別の条件があります。名称・ロゴに関する [ブランド利用方針案](BRAND-GUIDELINES.md) は未採択です。
+
+- [著作権・帰属表示](NOTICE) と [素材・翻訳の出典](ATTRIBUTION.md)
+- [Windows 版の第三者通知](THIRD-PARTY-NOTICES.txt) と [MPL 対象ソースの入手方法](SOURCE-CODE.md)
+- [配布時の確認項目と対象範囲](docs/voidcad-distribution.md)
 
 ## Windows デスクトップ版
 

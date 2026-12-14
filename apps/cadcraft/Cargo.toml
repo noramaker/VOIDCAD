@@ -1,3 +1,4 @@
+# Modified by the VOIDCAD project from CADCraft v0.22.0 (8273ef22).
 [package]
 name = "cadcraft"
 description = "VOIDCAD desktop app based on CADCraft"

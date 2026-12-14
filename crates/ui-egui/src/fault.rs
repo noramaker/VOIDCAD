@@ -1,3 +1,4 @@
+// Modified by the VOIDCAD project from CADCraft v0.22.0 (8273ef22).
 //! What happens when the interface panics. Commands already run under their own guard
 //! (`cadcraft_engine::guard`); this one covers the rest of the frame, so a panic in a panel keeps
 //! the user's work: every drawing with unsaved changes is autosaved at once and the app says so.

@@ -1,3 +1,4 @@
+// Modified by the VOIDCAD project from CADCraft v0.22.0 (8273ef22).
 //! The Properties palette rows the engine describes (`properties.describe`): text, mtext and
 //! dimensions, for one object or many of the same type, with *VARIES*, values in the drawing's
 //! units, and dimension variables the dimension overrides.

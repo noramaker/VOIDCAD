@@ -1,3 +1,4 @@
+// Modified by the VOIDCAD project from CADCraft v0.22.0 (8273ef22).
 //! Window chrome: title and tool bar, file tabs, status bar and the Start page.
 
 use craft_behavior::fit::{FitItem, FitKeep};

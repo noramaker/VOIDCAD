@@ -1,3 +1,4 @@
+// Modified by the VOIDCAD project from CADCraft v0.22.0 (8273ef22).
 //! Style and settings dialogs opened from the menus: Linetype Manager, Point Style, Text Style,
 //! Dimension Style, Table Style, Multileader Style, Page Setup Manager, Plot, Constraint Settings and Named
 //! Viewports.

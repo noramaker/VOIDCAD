@@ -1,3 +1,36 @@
+VOIDCAD v0.1.0-alpha
+Modified by the VOIDCAD project from CADCraft v0.22.0 (8273ef22).
+The original CADCraft NOTICE follows this supplement without changes.
+
+VOIDCAD is an independent derivative of CADCraft by the ArtCraft Team
+and CADCraft contributors. It adds Japanese localization and font handling,
+changes the product identity and isolates user settings. The project code
+is offered under MIT OR Apache-2.0. Third-party materials retain their own
+terms. No upstream endorsement is implied.
+
+The following supplements apply to the Windows desktop dependency inventory.
+The historical versions and paths in the original notices are retained for
+attribution. Consult THIRD-PARTY-NOTICES.txt and licenses/windows-manifest.tsv
+for the locked packages, original notices and source locations.
+
+* Both acadrust 0.6.9 and option-ext 0.2.0 are MPL-2.0 dependencies.
+  Obtain their corresponding source code under MPL-2.0 at
+  https://github.com/storytold/acadrust/tree/468b9d8e317755209020d5d3f2f1c8a76210c47f
+  https://static.crates.io/crates/option-ext/option-ext-0.2.0.crate
+  See SOURCE-CODE.md for download instructions and scope.
+* The current jpeg-encoder version is 0.7.1. Its MIT, Apache and IJG
+  documents appear in THIRD-PARTY-NOTICES.txt. This software is based in
+  part on the work of the Independent JPEG Group.
+* The egui revision is c81dc5608eb54a4c3ab3894ac1bc4401a1c1befe.
+  See licenses/fonts/ for the embedded font notices, including Hack,
+  Noto Emoji, Ubuntu Light and the two John Slegers icon fonts.
+* The ArtCraft brand images referred to below are absent from the current
+  source tree. Their terms and original attribution have been retained.
+  The VOIDCAD artwork was generated using ChatGPT, with vector conversion
+  and exports by OpenAI Codex. See ATTRIBUTION.md for provenance.
+
+---------------- Original CADCraft NOTICE ----------------
+
 CADCraft
 Copyright (c) 2026 ArtCraft Team and the CADCraft contributors.
 Licensed under the MIT License or the Apache License, Version 2.0, at your option

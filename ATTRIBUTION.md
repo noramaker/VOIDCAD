@@ -1,14 +1,22 @@
+> Modified by the VOIDCAD project from CADCraft v0.22.0 (8273ef22).
+
 # Asset attribution
 
 ## VOIDCAD artwork
 
-The VOIDCAD project supplied `voidcad-logo.webp` and `voidcad-icon.png` as its official artwork for this fork. No individual designer or separate redistribution licence was specified. Confirm these details before public distribution. The SVG outlines and exports were prepared by OpenAI Codex from these originals. The ArtCraft image entries below document the upstream files only. VOIDCAD removed those eight images while retaining the attribution and brand terms.
+The project provider reports creating both original files, `voidcad-logo.webp` and `voidcad-icon.png`, using ChatGPT image generation. No individual copyright ownership, exclusivity or separate redistribution licence has been verified. See the [draft brand guidelines](BRAND-GUIDELINES.md). The SVG outlines and exports were prepared by OpenAI Codex from these originals. The ArtCraft image entries below document the upstream files only. VOIDCAD removed those eight images while retaining the attribution and brand terms.
 
 | Source | Derived files |
 |---|---|
 | `voidcad-logo.webp` | `assets/voidcad/voidcad-logo.svg`, `assets/voidcad/voidcad-logo.png`, `assets/voidcad/logo-light.png` |
 | `voidcad-icon.png` | `assets/voidcad/voidcad-icon.svg`, `assets/voidcad/voidcad-icon.png`, `assets/voidcad/app-128.png`, `assets/voidcad/app-256.png`, `assets/voidcad/app-512.png`, `assets/voidcad/voidcad.ico`, `assets/voidcad/favicon.ico` |
 | Export notes | `assets/voidcad/README.md` |
+
+## VOIDCAD Windows distribution
+
+- [Embedded font notices and file hashes](licenses/fonts/README.md) cover the five epaint_default_fonts faces from egui at `c81dc5608eb54a4c3ab3894ac1bc4401a1c1befe`. The optional craft-fonts input and fonts selected from the user's operating system are separate.
+- [Third-party texts](THIRD-PARTY-NOTICES.txt) and [source manifest](licenses/windows-manifest.tsv) document the locked desktop dependency set. This includes jpeg-encoder 0.7.1, craft-libs at `85856141f16244b6487273426b6b72973bc1225c`, and the [MPL source locations](SOURCE-CODE.md).
+- The original CADCraft records below retain older revisions and notices, including jpeg-encoder 0.6.1. These historical references do not identify the current executable.
 
 ## Upstream CADCraft asset records
 

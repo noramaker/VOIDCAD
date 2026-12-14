@@ -1,3 +1,4 @@
+// Modified by the VOIDCAD project from CADCraft v0.22.0 (8273ef22).
 //! Browser panel layout storage, independent of drawings and native workspace files.
 
 use cadcraft_ui_egui::{UiState, docking};

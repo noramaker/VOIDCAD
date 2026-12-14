@@ -1,3 +1,4 @@
+// Modified by the VOIDCAD project from CADCraft v0.22.0 (8273ef22).
 //! The Options dialog. It reads the engine's settings and the interface state, and changes them
 //! only through the OPTIONS JSON form (`app.run("options", …)`), so the dialog, scripts and the
 //! control channel share one path. Changes apply at once.

@@ -1,3 +1,4 @@
+// Modified by the VOIDCAD project from CADCraft v0.22.0 (8273ef22).
 //! Tool Sets (left) and the Layers / Properties palettes (right).
 
 use cadcraft_color::{Color, Rgb};

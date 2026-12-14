@@ -1,3 +1,4 @@
+// Modified by the VOIDCAD project from CADCraft v0.22.0 (8273ef22).
 //! The QuickCalc palette: a thin face on the engine's CAL command. Expressions, conversions and
 //! variables are evaluated by `cal`; values are read from the drawing by `quickcalc.pick`, whose
 //! point prompts run on the command line like any other command.

@@ -1,3 +1,4 @@
+// Modified by the VOIDCAD project from CADCraft v0.22.0 (8273ef22).
 //! The `CADCRAFT_*` variables of the desktop app, read once at startup into [`Env`] and passed on
 //! from there; no library crate reads them. `--help` lists them from [`VARS`]. `--control`'s
 //! fallback, `CADCRAFT_CONTROL_PORT`, is clap's (see `launch_args`).

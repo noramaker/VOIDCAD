@@ -1,3 +1,4 @@
+// Modified by the VOIDCAD project from CADCraft v0.22.0 (8273ef22).
 //! The build-time nightly identity shared by the build script and its pure regression tests.
 pub fn is_nightly_version(version: &str) -> bool {
     let Some((base, suffix)) = version.split_once("-nightly.") else { return false };

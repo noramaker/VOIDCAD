@@ -1,3 +1,4 @@
+// Modified by the VOIDCAD project from CADCraft v0.22.0 (8273ef22).
 //! The Dimension Style Manager (DIMSTYLE): the drawing's dimension styles with a preview, Set
 //! Current, New, Modify, Override, Compare, Rename and Delete. Modify, Override and New edit every
 //! style variable in AutoCAD's tabs (Lines, Symbols and Arrows, Text, Fit, Primary Units,

@@ -1,3 +1,4 @@
+// Modified by the VOIDCAD project from CADCraft v0.22.0 (8273ef22).
 //! Nightly-v1 bootstrap powered by `craft-nightly`: selected before logging, updates, fonts, or
 //! saved state. Direct nightly launches self-isolate into `craft_nightly::canonical_profile_root`,
 //! while explicit `--launch-profile nightly-v1 --profile-root <dir>` invocations keep their
