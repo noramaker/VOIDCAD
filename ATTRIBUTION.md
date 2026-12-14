@@ -1,5 +1,17 @@
 # Asset attribution
 
+## VOIDCAD artwork
+
+The VOIDCAD project supplied `voidcad-logo.webp` and `voidcad-icon.png` as its official artwork for this fork. No individual designer or separate redistribution licence was specified. Confirm these details before public distribution. The SVG outlines and exports were prepared by OpenAI Codex from these originals. The ArtCraft image entries below document the upstream files only. VOIDCAD removed those eight images while retaining the attribution and brand terms.
+
+| Source | Derived files |
+|---|---|
+| `voidcad-logo.webp` | `assets/voidcad/voidcad-logo.svg`, `assets/voidcad/voidcad-logo.png`, `assets/voidcad/logo-light.png` |
+| `voidcad-icon.png` | `assets/voidcad/voidcad-icon.svg`, `assets/voidcad/voidcad-icon.png`, `assets/voidcad/app-128.png`, `assets/voidcad/app-256.png`, `assets/voidcad/app-512.png`, `assets/voidcad/voidcad.ico`, `assets/voidcad/favicon.ico` |
+| Export notes | `assets/voidcad/README.md` |
+
+## Upstream CADCraft asset records
+
 Every non-code asset in this repository (images, icons, fonts, example drawings, presets) is listed
 here with its author, source and licence. `cargo xtask assets` (part of `cargo xtask ci`) fails if
 an asset file is missing from this table.

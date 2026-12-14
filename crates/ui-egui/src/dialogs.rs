@@ -371,6 +371,9 @@ fn about(ctx: &egui::Context, open: &mut bool) {
                 1 => crate::credits::contributors_ui(ui),
                 2 => crate::credits::models_ui(ui),
                 _ => {
+                    let width = ui.available_width().min(300.0);
+                    let (rect, _) = ui.allocate_exact_size(vec2(width, width / 3.0), egui::Sense::hover());
+                    crate::chrome::paint_brand(ui, rect, true);
                     // The channel name, so a Nightly bug report names the channel it came from.
                     ui.heading(crate::os_window::drawn_name());
                     if crate::i18n::is_japanese() {

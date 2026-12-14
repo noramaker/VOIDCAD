@@ -394,9 +394,9 @@ fn window_options(restoring: bool, stencil: u8, frame: Option<&cadcraft_ui_egui:
 const WINDOW_KEY: &str = "window";
 
 #[cfg(target_os = "macos")]
-const APP_ICON_PNG: &[u8] = include_bytes!("../../../assets/app-icon/cadcraft-macos-512.png");
+const APP_ICON_PNG: &[u8] = include_bytes!("../../../assets/voidcad/app-512.png");
 #[cfg(not(target_os = "macos"))]
-const APP_ICON_PNG: &[u8] = include_bytes!("../../../assets/app-icon/cadcraft-256.png");
+const APP_ICON_PNG: &[u8] = include_bytes!("../../../assets/voidcad/app-256.png");
 
 fn app_icon() -> Option<egui::IconData> {
     eframe::icon_data::from_png_bytes(APP_ICON_PNG).map_err(|e| log::warn!("app icon: {e}")).ok()
@@ -745,6 +745,7 @@ fn main() -> eframe::Result {
             {
                 app.services.start_pick = Some(start_pick(cc.egui_ctx.clone()));
             }
+            let welcome = restored.is_none() && !sample && files.is_empty() && control_port.is_none() && !previous_unclean;
             if let Some(ui) = restored {
                 app.ui = ui;
             }
@@ -818,7 +819,12 @@ fn main() -> eframe::Result {
                 apple_events::poll(&inbox, &mut app, &cc.egui_ctx);
                 inbox
             };
+            // Show the branded Start tab on first launch only. Keep the new drawing open beside it.
+            let welcome = welcome && app.session.docs.is_empty() && !app.opening.busy();
             first_drawing(&mut app);
+            if welcome {
+                app.ui.start_tab = true;
+            }
             if let Some(server) = &instance {
                 let ctx = cc.egui_ctx.clone();
                 server.set_wake(move || ctx.request_repaint());

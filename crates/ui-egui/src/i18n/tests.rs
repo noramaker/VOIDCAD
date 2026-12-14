@@ -1133,3 +1133,24 @@ fn voidcad_start_and_about_show_the_fork_version_and_origin() {
     let about = render(&mut app, &ctx);
     assert!(about.contains("About VOIDCAD") && about.contains(concat!("Based on CADCraft v", env!("CARGO_PKG_VERSION"))), "{about}");
 }
+
+#[test]
+fn voidcad_artwork_has_matching_png_and_multi_size_icons() {
+    let logo = image::load_from_memory(include_bytes!("../../../../assets/voidcad/logo-light.png")).unwrap();
+    assert_eq!(logo.width(), 3 * logo.height());
+    let ico = include_bytes!("../../../../assets/voidcad/voidcad.ico");
+    assert_eq!(ico, include_bytes!("../../../../assets/voidcad/favicon.ico"));
+    assert_eq!(&ico[..6], &[0, 0, 1, 0, 6, 0]);
+    for (index, size) in [16, 32, 48, 64, 128, 256].into_iter().enumerate() {
+        let entry = &ico[6 + index * 16..][..16];
+        assert_eq!(&entry[..2], &[size as u8; 2]);
+        let len = u32::from_le_bytes(entry[8..12].try_into().unwrap()) as usize;
+        let offset = u32::from_le_bytes(entry[12..16].try_into().unwrap()) as usize;
+        let png = &ico[offset..offset + len];
+        let icon = image::load_from_memory(png).unwrap();
+        assert_eq!((icon.width(), icon.height()), (size, size));
+        if size == 256 {
+            assert_eq!(png, include_bytes!("../../../../assets/voidcad/app-256.png"));
+        }
+    }
+}

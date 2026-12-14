@@ -83,7 +83,7 @@ pub fn install_headless(ctx: &egui::Context) {
 pub(crate) fn host() -> Arc<Host> {
     Arc::new(
         Host::builder(AppInfo { id: "voidcad", name: "VOIDCAD", version: crate::dialogs::build_version() })
-            .icon_png(include_bytes!("../../../assets/app-icon/hicolor/128x128/apps/ai.storyteller.cadcraft.png"))
+            .icon_png(include_bytes!("../../../assets/voidcad/app-128.png"))
             .build(),
     )
 }

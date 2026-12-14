@@ -10,8 +10,7 @@ mod build_channel;
 fn main() {
     println!("cargo:rerun-if-changed=build.rs");
     println!("cargo:rerun-if-changed=src/build_channel.rs");
-    println!("cargo:rerun-if-changed=../../assets/app-icon/cadcraft.ico");
-    println!("cargo:rerun-if-changed=../../assets/app-icon/cadcraft-nightly.ico");
+    println!("cargo:rerun-if-changed=../../assets/voidcad/voidcad.ico");
     println!("cargo:rerun-if-env-changed=CADCRAFT_REQUIRE_WINRES");
     println!("cargo:rerun-if-env-changed=CADCRAFT_BUILD_SHA");
     println!("cargo:rerun-if-env-changed=CADCRAFT_BUILD_CHANNEL");

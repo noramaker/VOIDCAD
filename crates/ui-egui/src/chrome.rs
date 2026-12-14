@@ -83,6 +83,10 @@ pub fn title_and_toolbar(app: &mut CadApp, ui: &mut egui::Ui) {
         if tb_h > 0.0 {
             let row = Rect::from_min_size(pos2(r.left(), r.top() + title_h), vec2(r.width(), tb_h));
             let mut x = r.left() + if app.integrated_titlebar && mac { 120.0 } else { 12.0 };
+            if row.width() > 220.0 {
+                paint_brand(ui, Rect::from_min_size(pos2(x, row.center().y - 12.0), vec2(24.0, 24.0)), false);
+                x += 34.0;
+            }
             let size = 26.0;
             let mut clicked = None;
             let widths: Vec<_> = TOOLBAR.iter().map(|group| group.len() as f32 * (size + 6.0) - 6.0).collect();
@@ -528,6 +532,25 @@ pub fn status_bar(app: &mut CadApp, ui: &mut egui::Ui) {
     });
 }
 
+/// Keep one texture per egui context, shared by Start, About and the toolbar.
+pub(crate) fn paint_brand(ui: &egui::Ui, rect: Rect, wordmark: bool) {
+    let (key, bytes): (&str, &[u8]) = if wordmark {
+        ("voidcad-wordmark", include_bytes!("../../../assets/voidcad/logo-light.png"))
+    } else {
+        ("voidcad-symbol", include_bytes!("../../../assets/voidcad/app-128.png"))
+    };
+    let id = egui::Id::unique(key);
+    let cached = ui.data(|m| m.get_temp::<egui::TextureHandle>(id));
+    let texture = cached.unwrap_or_else(|| {
+        let image = image::load_from_memory(bytes).expect("embedded VOIDCAD artwork").into_rgba8();
+        let size = [image.width() as usize, image.height() as usize];
+        let texture = ui.ctx().load_texture(key, egui::ColorImage::from_rgba_unmultiplied(size, &image), egui::TextureOptions::LINEAR);
+        ui.data_mut(|m| m.insert_temp(id, texture.clone()));
+        texture
+    });
+    ui.painter().image(texture.id(), rect, Rect::from_min_max(egui::Pos2::ZERO, pos2(1.0, 1.0)), egui::Color32::WHITE);
+}
+
 /// The Start page (no drawing open, or the Start tab).
 pub fn start_page(app: &mut CadApp, ui: &mut egui::Ui) {
     let t = Tokens::get();
@@ -536,22 +559,16 @@ pub fn start_page(app: &mut CadApp, ui: &mut egui::Ui) {
     let left = Rect::from_min_size(r.min, vec2(300.0, r.height()));
     p.rect_filled(left, 0.0, t.chrome_dark);
     p.rect_filled(Rect::from_min_max(pos2(left.right(), r.top()), r.max), 0.0, t.chrome);
-    p.text(
-        pos2(left.left() + 34.0, left.top() + 70.0),
-        egui::Align2::LEFT_CENTER,
-        crate::os_window::drawn_name(),
-        egui::FontId::proportional(28.0),
-        t.text,
-    );
+    paint_brand(ui, Rect::from_min_size(left.min + vec2(34.0, 16.0), vec2(228.0, 76.0)), true);
     // A downstream build can add a long `+label`: keep the line inside this column, elided, and
     // show the whole version on hover (About shows it in full too).
-    let version = crate::tf!("Version {version}", version = crate::dialogs::build_version());
+    let version = format!("{}  {}", crate::os_window::drawn_name(), crate::tf!("Version {version}", version = crate::dialogs::build_version()));
     let mut job = egui::text::LayoutJob::simple_singleline(version.clone(), crate::theme::small(), t.text_faint);
     job.wrap.max_width = left.width() - 34.0 - 16.0;
     job.wrap.max_rows = 1;
     job.wrap.break_anywhere = true;
     let galley = p.layout_job(job);
-    let version_rect = Rect::from_min_size(pos2(left.left() + 34.0, left.top() + 98.0 - galley.size().y / 2.0), galley.size());
+    let version_rect = Rect::from_min_size(pos2(left.left() + 34.0, left.top() + 111.0 - galley.size().y / 2.0), galley.size());
     p.galley(version_rect.min, galley, t.text_faint);
     ui.interact(version_rect, ui.scope_id().with("start_version"), Sense::hover()).on_hover_text(version);
     let mut y = left.top() + 140.0;
