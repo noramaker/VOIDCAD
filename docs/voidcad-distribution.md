@@ -6,7 +6,7 @@ VOIDCAD は CADCraft v0.22.0（8273ef22d6170d81c2aeec8bcf5d53d9f8c02ff0）から
 
 - 元の著作権表示、ライセンス、[NOTICE](../NOTICE)、[帰属表示](../ATTRIBUTION.md) を維持します。Apache-2.0 第4条に沿って、上流から変更した既存ファイルに変更表示を残し、以後の改変でも対象ファイルを点検します。日本語化で参照した PR #1822 の記録は帰属表示にあります。
 - Git 履歴を維持します。先端で削除した ArtCraft 画像8点も過去のコミットから取得できます。[旧ブランド条件](brand/LICENSE-brand.txt) の Forks and modified versions と履歴公開の関係は未確認です。履歴を含む公開の可否を権利者に書面で確認してから公開します。
-- [ブランド利用方針案](../BRAND-GUIDELINES.md) は未採択です。ロゴ画像の再配布条件と名称の使用可否を確認し、利用者に明示します。
+- [ブランド利用方針](../BRAND-GUIDELINES.md) に沿って、公式配布物と改変版の識別を確認します。第三者の権利や先行商標の確認は別途必要です。
 
 ## Windows ZIP の同梱チェック
 
@@ -16,7 +16,7 @@ VOIDCAD は CADCraft v0.22.0（8273ef22d6170d81c2aeec8bcf5d53d9f8c02ff0）から
 - LICENSE-MIT、LICENSE-APACHE、NOTICE、ATTRIBUTION.md
 - [THIRD-PARTY-NOTICES.txt](../THIRD-PARTY-NOTICES.txt)、[SOURCE-CODE.md](../SOURCE-CODE.md)、licenses/ 一式（[フォント](../licenses/fonts/README.md)、DWG 関連、依存関係の索引、旧版の帰属資料を含む）
 - vendor/wgpu-hal/ の LICENSE.MIT、LICENSE.APACHE、CADCRAFT.md と docs/brand/LICENSE-brand.txt
-- 確定後のブランド利用条件
+- BRAND-GUIDELINES.md
 
 既存の packaging/windows/package.ps1 は CADCraft 用です。上記の同梱は自動化されていません。旧実行ファイル、開発用キャッシュ、OS のフォントを入れず、展開した ZIP で文書の可読性と MPL 対象ソースの取得可否を確認します。依存先の公開が停止した場合に備えて対応ソースを保管し、必要に応じて提供先を更新します。
 
@@ -32,7 +32,7 @@ cargo tree --locked --offline -p cadcraft --target x86_64-pc-windows-msvc -e nor
 
 この一覧にはマクロ等も含まれ、実行ファイルのリンク結果とは一致しない場合があります。依存、機能、対象環境を変更した場合は一覧を再取得し、各パッケージ内の個別素材、ネイティブ部品、追加 DLL、フォント、ソース提供先を再点検します。Web 版、他 OS、CLI の配布は別途確認が必要です。
 
-## 今回の変更表示と配布文書の対象ファイル
+## a114a504 で変更表示と配布文書を整備したファイル
 
 ```text
 ATTRIBUTION.md

@@ -8,9 +8,16 @@ VOIDCAD は CADCraft v0.22.0（[8273ef22](https://github.com/storytold/cadcraft/
 
 VOIDCAD is an independent fork of CADCraft by the ArtCraft team and contributors. See [credits and attribution](ATTRIBUTION.md), [MIT](LICENSE-MIT) and [Apache-2.0](LICENSE-APACHE).
 
+## VOIDCAD プロジェクト創設者・管理者
+
+**Kazuhiko Ohira** ([@noramaker](https://github.com/noramaker)) — VOIDCAD Project Founder & Maintainer
+
+VOIDCAD の GitHub Issues で不具合報告・機能提案を、Pull Requests でコードや文書の改良を受け付けます。
+See [参加方法 / Contributing](CONTRIBUTING.md) for bug reports, feature requests and pull requests.
+
 ## ライセンスと出典
 
-VOIDCAD のコードは [MIT](LICENSE-MIT) または [Apache-2.0](LICENSE-APACHE) を選択できます。各条件に従って個人利用、商用利用、改変、再配布が可能です。第三者のコード、フォント、画像には個別の条件があります。名称・ロゴに関する [ブランド利用方針案](BRAND-GUIDELINES.md) は未採択です。
+VOIDCAD のコードは [MIT](LICENSE-MIT) または [Apache-2.0](LICENSE-APACHE) を選択できます。各条件に従って個人利用、商用利用、改変、再配布が可能です。第三者のコード、フォント、画像には個別の条件があります。名称・ロゴには [VOIDCAD ブランド利用方針](BRAND-GUIDELINES.md) が適用されます。
 
 - [著作権・帰属表示](NOTICE) と [素材・翻訳の出典](ATTRIBUTION.md)
 - [Windows 版の第三者通知](THIRD-PARTY-NOTICES.txt) と [MPL 対象ソースの入手方法](SOURCE-CODE.md)

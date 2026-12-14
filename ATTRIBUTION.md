@@ -2,9 +2,15 @@
 
 # Asset attribution
 
+## VOIDCAD project leadership
+
+**Kazuhiko Ohira** ([@noramaker](https://github.com/noramaker)) — Project Founder & Maintainer of VOIDCAD. He initiated VOIDCAD and leads project planning, development direction and project management. This role applies only to VOIDCAD, the independent derivative of CADCraft.
+
+Kazuhiko Ohira は VOIDCAD の創設者・管理者として、企画、開発方針の策定、プロジェクト管理を担当しています。
+
 ## VOIDCAD artwork
 
-The project provider reports creating both original files, `voidcad-logo.webp` and `voidcad-icon.png`, using ChatGPT image generation. No individual copyright ownership, exclusivity or separate redistribution licence has been verified. See the [draft brand guidelines](BRAND-GUIDELINES.md). The SVG outlines and exports were prepared by OpenAI Codex from these originals. The ArtCraft image entries below document the upstream files only. VOIDCAD removed those eight images while retaining the attribution and brand terms.
+The project provider reports creating both original files, `voidcad-logo.webp` and `voidcad-icon.png`, using ChatGPT image generation. Individual copyright ownership and exclusivity remain unverified. See the [VOIDCAD brand policy](BRAND-GUIDELINES.md). The SVG outlines and exports were prepared by OpenAI Codex from these originals. The ArtCraft image entries below document the upstream files only. VOIDCAD removed those eight images while retaining the attribution and brand terms.
 
 | Source | Derived files |
 |---|---|
