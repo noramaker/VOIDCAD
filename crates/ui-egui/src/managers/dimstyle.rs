@@ -418,7 +418,7 @@ fn description(d: &Drawing, selected: &str, current: &str, overrides: &Map<Strin
 fn shown(p: &DimProp, values: &Value) -> String {
     let v = dim_value(p, values);
     if let Some(o) = p.kind.options().into_iter().find(|o| o.value == v) {
-        return crate::i18n::t(&o.label).to_string();
+        return crate::i18n::in_context("dimension", &o.label).to_string();
     }
     match v {
         Value::String(s) => crate::i18n::t(&s).to_string(),
@@ -654,7 +654,7 @@ fn fields(ui: &mut egui::Ui, d: &Drawing, st: &mut State) {
                 combo(ui, egui::Id::unique(id), &cur, names)
             }
             _ => {
-                let options = p.kind.options().into_iter().map(|o| (o.value, crate::i18n::t(&o.label).to_string())).collect();
+                let options = p.kind.options().into_iter().map(|o| (o.value, crate::i18n::in_context("dimension", &o.label).to_string())).collect();
                 combo(ui, egui::Id::unique(id), &cur, options)
             }
         });

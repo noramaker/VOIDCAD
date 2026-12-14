@@ -134,8 +134,8 @@ impl NativeMenu {
         let language = app.language();
         if self.language != language {
             self.language = language;
-            for (_, label, item) in self.items.values() {
-                item.set_text(i18n::tr(language, label));
+            for (id, label, item) in self.items.values() {
+                item.set_text(i18n::tr_command(language, id, label));
             }
             for (label, item) in &self.predefined {
                 item.set_text(i18n::tr(language, label));
@@ -189,7 +189,7 @@ fn build(
             Entry::Item { label, id, shortcut, enabled } => {
                 *counter += 1;
                 let mid = format!("cc{counter}");
-                let i = MenuItem::with_id(mid.clone(), i18n::tr(language, label), *enabled, shortcut.as_deref().and_then(accel));
+                let i = MenuItem::with_id(mid.clone(), i18n::tr_command(language, id, label), *enabled, shortcut.as_deref().and_then(accel));
                 let _ = parent.append(&i);
                 items.insert(mid, (id.clone(), label.clone(), i));
             }

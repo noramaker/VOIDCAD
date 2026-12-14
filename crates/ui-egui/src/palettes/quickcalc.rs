@@ -382,7 +382,9 @@ pub fn show(app: &mut CadApp, ui: &mut egui::Ui) {
                 });
                 ui.end_row();
                 let list = tables.get(st.kind).map(|(_, l)| l.clone()).unwrap_or_default();
-                for (label, salt, which) in [(crate::tl!("From"), "qc-from", 0), (crate::tl!("To"), "qc-to", 1)] {
+                for (label, salt, which) in
+                    [(crate::i18n::in_context("conversion", "From"), "qc-from", 0), (crate::i18n::in_context("conversion", "To"), "qc-to", 1)]
+                {
                     ui.label(label);
                     let sel = if which == 0 { &mut st.from } else { &mut st.to };
                     let shown = list.get(*sel).map(|u| u.1.clone()).unwrap_or_default();

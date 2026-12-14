@@ -218,7 +218,7 @@ pub fn toolsets(app: &mut CadApp, ui: &mut egui::Ui) {
                         ui.label(crate::tl!("Show in Tool Sets"));
                         for (_, cmd, tip) in large.iter().chain(small.iter()) {
                             let mut shown = !hidden(cmd);
-                            if ui.checkbox(&mut shown, *tip).changed() {
+                            if ui.checkbox(&mut shown, crate::i18n::command(cmd, tip)).changed() {
                                 tool_visible = Some((cmd.to_string(), shown));
                             }
                         }
@@ -238,7 +238,7 @@ pub fn toolsets(app: &mut CadApp, ui: &mut egui::Ui) {
                                         continue;
                                     }
                                     ui.add_enabled_ui(command_known(cmd), |ui| {
-                                        if icons::button(ui, *icon, 40.0, tip, false).clicked() {
+                                        if icons::button(ui, *icon, 40.0, crate::i18n::command(cmd, tip), false).clicked() {
                                             clicked = Some(cmd);
                                         }
                                     });
@@ -254,7 +254,7 @@ pub fn toolsets(app: &mut CadApp, ui: &mut egui::Ui) {
                                 ui.spacing_mut().item_spacing = vec2(2.0, 0.0);
                                 for (icon, cmd, tip) in row.iter() {
                                     ui.add_enabled_ui(command_known(cmd), |ui| {
-                                        if icons::button(ui, *icon, 23.0, tip, false).clicked() {
+                                        if icons::button(ui, *icon, 23.0, crate::i18n::command(cmd, tip), false).clicked() {
                                             clicked = Some(cmd);
                                         }
                                     });
@@ -581,7 +581,7 @@ pub(crate) fn layers_section(app: &mut CadApp, ui: &mut egui::Ui) {
 
 /// Properties row: a right-aligned translated label in a 106-point layout box that exposes a Label node to accessibility and names the control added by `add`.
 fn prop_row(ui: &mut egui::Ui, label: &str, add: impl FnOnce(&mut egui::Ui)) {
-    data_row(ui, crate::i18n::t(label), add);
+    data_row(ui, crate::i18n::in_context("property", label), add);
 }
 
 /// A Properties row labelled with the drawing's own text (an attribute tag), shown as it is: a
@@ -589,7 +589,15 @@ fn prop_row(ui: &mut egui::Ui, label: &str, add: impl FnOnce(&mut egui::Ui)) {
 fn data_row(ui: &mut egui::Ui, label: &str, add: impl FnOnce(&mut egui::Ui)) {
     let t = Tokens::get();
     ui.horizontal(|ui| {
-        let mut job = egui::text::LayoutJob::simple(label.to_string(), crate::theme::body(), t.text_dim, 106.0);
+        let mut font = crate::theme::body();
+        // Fit a short Japanese caption on one line when possible. Longer text still wraps.
+        if label.chars().any(crate::theme::is_japanese_ui_char) {
+            let width = ui.painter().layout_no_wrap(label.to_owned(), font.clone(), t.text_dim).size().x;
+            if width > 106.0 {
+                font.size *= (105.0 / width).max(0.90);
+            }
+        }
+        let mut job = egui::text::LayoutJob::simple(label.to_string(), font, t.text_dim, 106.0);
         job.halign = egui::Align::RIGHT;
         let galley = ui.painter().layout_job(job);
         let (lr, label_response) = ui.allocate_exact_size(vec2(118.0, galley.size().y.max(22.0)), Sense::hover());
@@ -744,6 +752,10 @@ fn report_bad(app: &mut CadApp, bad: Option<String>) {
 fn pick_menu(ui: &mut egui::Ui, current: &str, items: impl IntoIterator<Item = String>) -> Option<String> {
     // Names are the drawing's own; only the ByLayer/ByBlock keywords are translated.
     let shown = |s: &str| if ["ByLayer", "ByBlock"].contains(&s) { crate::i18n::t(s).to_string() } else { s.to_string() };
+    pick_display_menu(ui, current, items, shown)
+}
+
+fn pick_display_menu(ui: &mut egui::Ui, current: &str, items: impl IntoIterator<Item = String>, shown: impl Fn(&str) -> String) -> Option<String> {
     let mut out = None;
     ui.menu_button(shown(current), |ui| {
         // A drawing can have more layers or linetypes than fit on the screen (#3400).
@@ -986,7 +998,7 @@ fn plot_style_table_row(
         let shown = if current.is_empty() { "None".to_string() } else { current.to_string() };
         let new_item = crate::tl!("New...").to_string();
         let items = std::iter::once("None".to_string()).chain(cadcraft_doc::plot_style_table_names(d)).chain(std::iter::once(new_item.clone()));
-        match pick_menu(ui, &shown, items) {
+        match pick_display_menu(ui, &shown, items, |s| if s == "None" { crate::tl!("None").to_owned() } else { s.to_owned() }) {
             Some(n) if n == new_item => manager = Some((None, Some(crate::plotstyles::Assign::Page(sheet.to_string())))),
             Some(n) => act("pagesetup", json!({ "layout": sheet, "plotStyleTable": n })),
             None => {}

@@ -20,7 +20,10 @@ fn catalog_is_valid_and_preserves_placeholders_and_ellipses() {
         let (catalog, errors) = parse(language.source);
         assert!(errors.is_empty(), "{}: {errors:?}", language.code);
         for ((context, key), value) in catalog {
-            assert!(["", "menu", "@plural"].contains(&context), "unknown context: {context}");
+            assert!(
+                ["", "menu", "@plural", "dimension", "constraint", "command", "property", "conversion", "symbol", "plot"].contains(&context),
+                "unknown context: {context}"
+            );
             let forms: Vec<_> = if context == "@plural" { value.split('|').collect() } else { vec![value] };
             if context == "@plural" {
                 assert_eq!(forms.len(), language.plural_forms, "{}: {key}", language.code);
@@ -85,6 +88,46 @@ fn japanese_interface_and_command_prompts() {
     });
     assert_eq!(prompt("Enter new value for DIMTXT"), "Enter new value for DIMTXT");
     assert_eq!(tr("en", "Layer"), "Layer");
+}
+
+#[test]
+fn japanese_contexts_keep_user_input_and_command_ids() {
+    with_language("ja", || {
+        assert_eq!(command("zoom.in", "In"), "拡大");
+        assert_eq!(command("zoom.out", "Out"), "縮小");
+        assert_eq!(command("scale", "Scale"), "尺度変更");
+        assert_eq!(t("Scale"), "尺度");
+        assert_eq!(command("_from", "From"), "基点設定");
+        assert_eq!(in_context("conversion", "From"), "変換元");
+        assert_eq!(in_context("symbol", "Degree"), "度記号");
+        assert_eq!(in_context("plot", "Window"), "窓");
+        assert_eq!(t("Window"), "ウィンドウ");
+        assert_eq!(t("Perpendicular"), "垂線");
+        assert_eq!(command("gcperpendicular", "Perpendicular"), "直交");
+        assert_eq!(in_context("dimension", "Top"), "上");
+        assert_eq!(t("Top"), "上面");
+        assert_eq!(command("type:Open", "Open"), "Open");
+        assert_eq!(command("keyword:Scale", "Scale"), "Scale");
+        assert_eq!(command("dimstyle:Standard", "Standard"), "Standard");
+        assert_eq!(prompt("Enter new value for dimension variable DIMTXT"), "寸法変数DIMTXTの新しい値を入力");
+        assert_eq!(prompt("Enter value for 柱{value}"), "柱{value}の値を入力");
+        assert_eq!(prompt("Enter value for "), "Enter value for ");
+    });
+    for lang in ["en", "fr", "ko", "zh"] {
+        assert_eq!(tr_command(lang, "scale", "Scale"), tr(lang, "Scale"));
+    }
+}
+
+#[test]
+fn japanese_font_gate_keeps_the_preference() {
+    let mut app = CadApp::new(Session::new(), Services::default());
+    let reply = app.run("ui.language", json!({"lang":"ja"})).unwrap();
+    let available = crate::theme::can_show("ja");
+    assert_eq!(reply["shown"], if available { "ja" } else { "en" });
+    assert_eq!(app.ui.interface_language, Preference::Japanese);
+    if !available {
+        assert!(app.status.as_ref().is_some_and(|(s, _)| s.contains("No font covers the Japanese interface")));
+    }
 }
 
 #[test]
@@ -345,7 +388,7 @@ fn assert_additional_locale_aliases() {
     for (code, tags) in [
         ("cs", &["cs", "cs-CZ", "cs_CZ.UTF-8", "CS-cz", " cs-CZ ", "cs_CZ@euro"][..]),
         ("it", &["it", "it-IT", "it_IT.UTF-8", "IT-ch", " it-CH ", "it_IT@euro"]),
-        ("ja", &["ja", "ja-JP", "ja_JP.UTF-8", "JA-jp"]),
+        ("ja", &["ja", "ja-JP", "ja_JP.UTF-8", "JA-jp", " ja-JP ", "ja_JP@euro"]),
         ("ko", &["ko", "ko-KR", "ko_KR.UTF-8", "KO-kr", " ko-KR ", "ko_KR@euro"]),
         ("sv", &["sv", "sv-SE", "sv_SE.UTF-8", "SV-se", " sv-SE ", "sv-FI"]),
         ("hu", &["hu", "hu-HU", "hu_HU.UTF-8", "HU-hu", " hu-HU "]),
@@ -596,7 +639,7 @@ fn live_switch_translates_the_shell_without_mutating_drawing_or_automation() {
         assert_eq!(app.language(), shown);
     }
     // The general ui.set route saves the same preference and installs the same fonts.
-    for code in ["ko", "zh", "en"] {
+    for code in ["ja", "ko", "zh", "en"] {
         let (request, _) = crate::ControlRequest::new("ui.set", json!({ "interfaceLanguage": code }));
         let _ = crate::control::handle(&mut app, &ctx, &request);
         assert_eq!(app.ui.interface_language, Preference::parse(code).unwrap());

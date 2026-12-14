@@ -1,7 +1,7 @@
 # Interface languages
 
 Choose **Edit → Interface Language** and select **Auto (system language)**, **English**,
-**Українська**, **Português (Brasil)**, **Deutsch**, **Español**, **Čeština** (Czech), **Русский**, **Français**, **简体中文**, **Italiano**, **한국어** (Korean), **Svenska** (Swedish), **العربية** (Arabic), **עברית** (Hebrew), **Magyar** (Hungarian), **Türkçe** (Turkish), **Ελληνικά** (Greek), **Bosanski** (Bosnian), **ქართული** (Georgian), **Tiếng Việt** (Vietnamese), **தமிழ்** (Tamil), **Nederlands** (Dutch), **Português (Portugal)** (European Portuguese), or **Suomi** (Finnish).
+**Українська**, **Português (Brasil)**, **Deutsch**, **Español**, **Čeština** (Czech), **Русский**, **Français**, **简体中文**, **Italiano**, **한국어** (Korean), **日本語** (Japanese), **Svenska** (Swedish), **العربية** (Arabic), **עברית** (Hebrew), **Magyar** (Hungarian), **Türkçe** (Turkish), **Ελληνικά** (Greek), **Bosanski** (Bosnian), **ქართული** (Georgian), **Tiếng Việt** (Vietnamese), **தமிழ்** (Tamil), **Nederlands** (Dutch), **Português (Portugal)** (European Portuguese), or **Suomi** (Finnish).
 The interface updates without restarting, including the native macOS menus.
 The choice is saved with the other interface preferences (`cadcraft.prefs`, beside the theme):
 eframe storage on the desktop, browser local storage on the web. Installations without a saved
@@ -10,7 +10,7 @@ choice use Auto.
 Auto uses the first supported language in the operating system's preferred locales, or the
 browser's `navigator.languages` on the web. BCP 47 and POSIX tags match an exact `<language>-<region>` catalog first (e.g. `pt-PT`) and otherwise select their primary language:
 `uk-UA` → `uk`, `de_AT.UTF-8` → `de`, `es-MX` → `es`, `pt_BR.UTF-8` → `pt-BR`,
-`cs-CZ` and `cs_CZ.UTF-8` → `cs`, `it-IT` and `it_CH.UTF-8` → `it`, `ko-KR` and `ko_KR.UTF-8` → `ko`,
+`cs-CZ` and `cs_CZ.UTF-8` → `cs`, `it-IT` and `it_CH.UTF-8` → `it`, `ko-KR` and `ko_KR.UTF-8` → `ko`, `ja-JP` and `ja_JP.UTF-8` → `ja`,
 `sv-SE`, `sv-FI` and `sv_SE.UTF-8` → `sv`, `he-IL` and `iw-IL` → `he`, `hu-HU` and `hu_HU.UTF-8` → `hu`, `tr-TR` and `tr_TR.UTF-8` → `tr`, `ka-GE` and `ka_GE.UTF-8` → `ka`, `ta-IN`, `ta-LK` and `ta_IN.UTF-8` → `ta`, `fi-FI` and `fi_FI.UTF-8` → `fi`, `nl-NL`, `nl-BE` and `nl_NL.UTF-8` → `nl`, `pt-PT`, `pt_PT.UTF-8` and `pt-Latn-PT` → `pt-PT` (extension/private-use tags like `pt-x-pt` fall back to `pt-BR`). Until CADCraft embeds the `nl` and `pt-PT` catalogs from `storytold/craft-i18n`, `Auto` skips empty catalogs so existing translated fallbacks stay intact (`nl-NL, de-DE` → `de`; `pt-PT` → `pt-BR`), while explicitly selecting `nl` or `pt-PT` saves the preference and displays English.
 Set `CADCRAFT_LOCALE=cs-CZ` to override the desktop's locale for a launch.
 An explicit saved language choice takes precedence over that override.
@@ -22,8 +22,12 @@ Automation can select the language through the existing control channel:
 ```
 
 The `ui.set` method also accepts `{"interfaceLanguage":"cs"}`. Supported values are `auto`,
-`en`, `uk`, `pt-BR`, `de`, `es`, `cs`, `ru`, `fr`, `zh`, `it`, `ko`, `sv`, `ar`, `he`, `hu`, `tr`, `bs`, `el`, `ka`, `vi`, `ta`, `nl`, `pt-PT`, and `fi`; invalid values are rejected without changing the current
+`en`, `uk`, `pt-BR`, `de`, `es`, `cs`, `ru`, `fr`, `zh`, `it`, `ko`, `ja`, `sv`, `ar`, `he`, `hu`, `tr`, `bs`, `el`, `ka`, `vi`, `ta`, `nl`, `pt-PT`, and `fi`; invalid values are rejected without changing the current
 selection. Resetting palettes keeps the language choice.
+
+## Japanese (ja)
+
+See [日本語版の仕様と制限](localization-ja.md) for the local Japanese catalog, terminology, context keys, font coverage, source credits and test instructions. The language choice is preserved if no suitable font is available.
 
 ## Translation coverage
 
@@ -211,7 +215,7 @@ The implementation follows the display-time catalog pattern used by
 - `@plural` entries hold the language's forms for integer counts: Ukrainian `one|few|many`,
   German and Spanish `one|other`, Brazilian Portuguese `one|other` (0 and 1 are `one`),
   Czech `one|few|other` (1; 2–4; everything else, including 0, 11, 21 and 22).
-  Korean and Hungarian have one form (`other`) for all integer counts.
+  Japanese, Korean and Hungarian have one form (`other`) for all integer counts.
   The API takes `u64`, so fractional counts are not accepted.
 - Register a new catalog in `i18n::LANGUAGES`, add its preference variant and code/name,
   and set its integer plural rule and form count on the `Language` row.

@@ -347,7 +347,7 @@ fn toolbar(ui: &mut egui::Ui, st: &mut State, base_h: f64) {
             insert(st, "\t");
             refocus = true;
         }
-        for (glyph, tip, code) in [("°", crate::tl!("Degree"), "°"), ("±", crate::tl!("Plus/minus"), "±")] {
+        for (glyph, tip, code) in [("°", crate::i18n::in_context("symbol", "Degree"), "°"), ("±", crate::tl!("Plus/minus"), "±")] {
             if ui.button(glyph).on_hover_text(tip).clicked() {
                 insert(st, code);
                 refocus = true;

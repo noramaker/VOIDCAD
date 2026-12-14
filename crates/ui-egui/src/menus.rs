@@ -366,7 +366,7 @@ fn run_language_command(app: &mut CadApp, id: &str, params: &Value) -> Option<Re
     let shown = app.language();
     if shown != preference.resolve(&app.system_languages) {
         app.set_status(match preference.resolve(&app.system_languages) {
-            "ja" => "No Japanese font found. Install Yu Gothic, Meiryo or Noto Sans CJK to display Japanese.",
+            "ja" => "No font covers the Japanese interface. English is shown until a suitable Japanese font is available (Yu Gothic, Meiryo or Noto Sans CJK JP).",
             "ko" => {
                 "No font covers the Korean interface, so it stays in English. Install a Hangul font (Malgun Gothic or Nanum Gothic), or build with a Hang/Kore craft-fonts face."
             }
@@ -818,7 +818,7 @@ pub(crate) fn shortcut_label(s: &str, mac: bool) -> String {
 pub(crate) fn entry_ui(ui: &mut egui::Ui, e: &Entry, clicked: &mut Option<String>) {
     match e {
         Entry::Item { label, id, shortcut, enabled } => {
-            let mut b = egui::Button::new(crate::i18n::t(label));
+            let mut b = egui::Button::new(crate::i18n::command(id, label));
             if let Some(s) = shortcut {
                 b = b.shortcut_text(shortcut_label(s, ui.ctx().os().is_mac()));
             }

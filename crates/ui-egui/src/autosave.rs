@@ -311,7 +311,9 @@ pub fn failure_notice(app: &mut CadApp, ctx: &egui::Context) {
         .show(ctx, |ui| {
             ui.set_width(440.0);
             ui.label(crate::tl!("CADCraft could not write a recovery copy, so recent changes would be lost if the app stopped now."));
-            ui.label(RichText::new(crate::tl!("Save your work. Autosave tries again after the SAVETIME interval; its folder is in Options.")).strong());
+            ui.label(
+                RichText::new(crate::tl!("Save your work. Autosave tries again after the SAVETIME interval; its folder is in Options.")).strong(),
+            );
             ui.add_space(4.0);
             ui.collapsing("Details", |ui| {
                 ui.label(RichText::new(&n.message).color(t.text_dim).monospace());

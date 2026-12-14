@@ -293,7 +293,7 @@ fn ucs_menu(app: &mut CadApp, popup: egui::Popup<'_>) {
             }
         }
         if !u.is_world() && current.is_empty() {
-            let _ = ui.radio(true, "Unnamed");
+            let _ = ui.radio(true, crate::tl!("Unnamed"));
         }
         ui.separator();
         if ui.button(crate::tl!("Hide UCS Icon")).clicked() {

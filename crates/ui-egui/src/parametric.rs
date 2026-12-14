@@ -422,7 +422,7 @@ fn draw_dimensional_constraints(frame: DimensionalContext<'_>) -> Option<Act> {
         }
         resp.on_hover_text(crate::tf!(
             "{kind} constraint {name} = {expression}  (double-click to edit)",
-            kind = crate::i18n::t(c.kind.name()),
+            kind = crate::i18n::in_context("constraint", c.kind.name()),
             name = c.name,
             expression = c.expr
         ));
@@ -500,7 +500,7 @@ fn draw_geometric_constraints(app: &CadApp, ui: &mut egui::Ui, painter: &egui::P
                 painter.rect_filled(cr.shrink(1.0), 3.0, Color32::from_rgb(0xf2, 0xf4, 0xf7));
             }
             paint_glyph(painter, cr.shrink(2.0), kind, Color32::from_rgb(0x26, 0x2b, 0x33));
-            resp.on_hover_text(crate::tf!("{kind} (constraint {id})", kind = crate::i18n::t(kind), id = id));
+            resp.on_hover_text(crate::tf!("{kind} (constraint {id})", kind = crate::i18n::in_context("constraint", kind), id = id));
         }
         // The object's constraint state: a coloured strip at the end of its bar.
         if let Some((text, col)) = status {

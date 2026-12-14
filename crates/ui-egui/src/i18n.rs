@@ -175,7 +175,13 @@ impl Preference {
             Self::French => "Français",
             Self::Chinese => "简体中文",
             Self::Italian => "Italiano",
-            Self::Japanese => if crate::theme::can_show("ja") { "日本語" } else { "Japanese" },
+            Self::Japanese => {
+                if crate::theme::shows_japanese(CURRENT.with(Cell::get)) {
+                    "日本語"
+                } else {
+                    "Japanese"
+                }
+            }
             Self::Korean => {
                 if crate::theme::shows_hangul(CURRENT.with(Cell::get)) {
                     "한국어"
@@ -479,6 +485,28 @@ pub fn t(source: &str) -> &str {
     CURRENT.with(|l| tr(l.get(), source))
 }
 
+/// A missing contextual label uses the ordinary catalog entry, then the source.
+fn contextual<'a>(lang: &str, context: &str, source: &'a str) -> &'a str {
+    catalog(lang).and_then(|c| c.get(&(context, source))).copied().unwrap_or_else(|| tr(lang, source))
+}
+
+pub(crate) fn in_context<'a>(context: &str, source: &'a str) -> &'a str {
+    CURRENT.with(|lang| contextual(lang.get(), context, source))
+}
+
+/// Command labels are presentation only. Keywords, history and user styles stay verbatim.
+pub fn tr_command<'a>(lang: &str, id: &str, source: &'a str) -> &'a str {
+    use crate::context_menu::{DIM_STYLE, KEYWORD, TYPE};
+    if [TYPE, KEYWORD, DIM_STYLE].iter().any(|prefix| id.starts_with(prefix)) {
+        return source;
+    }
+    contextual(lang, if id.starts_with("gc") { "constraint" } else { "command" }, source)
+}
+
+pub(crate) fn command<'a>(id: &str, source: &'a str) -> &'a str {
+    CURRENT.with(|lang| tr_command(lang.get(), id, source))
+}
+
 /// Keep engine prompts and user data intact. Look up exact labels first, then
 /// interpolate a single opaque value for prompts assembled by the engine.
 pub fn prompt(source: &str) -> std::borrow::Cow<'_, str> {
@@ -521,7 +549,7 @@ pub fn prompt(source: &str) -> std::borrow::Cow<'_, str> {
 /// Menu headings can differ from command or object labels (e.g. Czech Kótování / Kóta).
 /// Catalogs without a `menu` entry retain their ordinary translation.
 pub fn tr_menu<'a>(language: &str, source: &'a str) -> &'a str {
-    catalog(language).and_then(|c| c.get(&("menu", source))).copied().unwrap_or_else(|| tr(language, source))
+    contextual(language, "menu", source)
 }
 
 pub fn menu(source: &str) -> &str {
